@@ -16,6 +16,6 @@ python3 src/build.py
 
 ## Publikacja
 
-Strona działa pod adresem https://sisterhood-bp.netlify.app (Netlify).
+Strona działa pod adresem https://sisterhoodbp.pl (Netlify, domena w nazwa.pl).
 Przy publikacji do Netlify wysyłany jest `index.html` razem z plikami z folderu `deploy/`
-(`robots.txt`, `sitemap.xml`, `_headers`, `favicon.svg`).
+(`robots.txt`, `sitemap.xml`, `_headers`, `_redirects`, `favicon.svg`).

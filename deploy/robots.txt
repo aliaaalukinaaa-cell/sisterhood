@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://sisterhood-bp.netlify.app/sitemap.xml
+Sitemap: https://sisterhoodbp.pl/sitemap.xml
