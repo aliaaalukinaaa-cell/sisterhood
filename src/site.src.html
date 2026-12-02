@@ -1,3 +1,8 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>SISTERHOOD · salon beauty Biała Podlaska</title>
 <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTYiIGZpbGw9IiNFNEE0QkQiLz48dGV4dCB4PSIzMSIgeT0iNDUiIGZvbnQtZmFtaWx5PSJBcmlhbCBCbGFjayxBcmlhbCxzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iOTAwIiBmb250LXNpemU9IjQwIiBmaWxsPSIjZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5zPC90ZXh0PjxjaXJjbGUgY3g9IjQ5IiBjeT0iNDMiIHI9IjUiIGZpbGw9IiNmZmYiLz48L3N2Zz4=">
 <meta name="theme-color" content="#E4A4BD">
@@ -1190,6 +1195,45 @@ html{scroll-behavior:smooth;scroll-padding-top:76px}
 .wmore2{display:inline-block;background:var(--pink);padding:10px 18px;border-radius:999px}
 .cookie .btn.o,.cookie .btn.o:hover{background:#fff;color:var(--pink);border:1px solid var(--pink);text-shadow:none}
 .cookie .btn.o:hover{background:var(--pink);color:#fff}
+/* mobile comfort (phones only) */
+@media(max-width:700px){
+#cats .cat{flex-basis:86vw}
+.catl{padding:20px 20px 6px}
+.catl h3{font-size:21px!important}
+.cat p{font-size:13.5px!important}
+.cms{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 8px;padding:10px 14px 20px}
+.cm{min-width:0;flex:none;padding:4px 0;min-height:44px}
+.cm .ms{height:86px!important;width:auto!important;max-width:100%!important;max-height:none!important}
+.cm span,.cat:hover .cm span{font-size:11.5px!important;padding:3px 9px!important;white-space:nowrap}
+.cnav button{width:52px;height:52px}
+.ralt .btn,.ralt .btn.o{min-height:64px;font-size:12px}
+.ralt .btn em{font-size:11px}
+.olab{flex-wrap:wrap;gap:8px}
+.olab span{white-space:nowrap;font-size:11px}
+.olab i{font-size:13px}
+.wmore2{display:block;border-radius:22px;padding:14px 18px;font-size:13px!important;line-height:1.9}
+.wmore2 a{display:inline-block;padding:6px 2px}
+.info .v a{display:inline-block;padding:10px 0}
+.rc .more{min-height:40px;padding:10px 0;font-size:12px}
+.rc blockquote{font-size:14.5px!important}
+.dul a{min-height:44px;display:inline-flex;align-items:center;padding:10px 16px;font-size:13px}
+.du{flex-direction:column;align-items:flex-start;padding:20px}
+.du img{flex-basis:auto;width:84px;height:84px}
+.du b{font-size:24px}.du i{font-size:14px}.du em{font-size:13px}
+.perk p{font-size:13.5px!important}
+.cell p,.lcs li{font-size:14px!important}
+.cell.lc .lcn,.cell.bb .bbn{font-size:13px!important}
+.cell.lc .stamp.free{font-size:9px}
+.bbm span{font-size:10.5px}.bbm b{font-size:13px}
+.faq summary{font-size:14.5px;min-height:60px}
+.faq p{font-size:14px!important}
+footer nav{display:flex;flex-wrap:wrap;gap:4px 18px}
+footer nav a{display:inline-block;padding:10px 0;font-size:13px}
+.bar a{font-size:11.5px}
+.wd i{font-size:12px}
+.alead,.chead p{font-size:15px!important}
+}
+@media(max-width:700px){.bar a{white-space:nowrap;font-size:11px}}
 /* cookies + policy */
 .cookie{position:fixed;z-index:80;left:0;right:0;bottom:calc(var(--bar) + env(safe-area-inset-bottom,0px));background:rgba(255,255,255,.96);border-top:1px solid var(--rule);padding:14px max(20px,env(safe-area-inset-right,0px)) 14px max(20px,env(safe-area-inset-left,0px));display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between}
 .cookie p{font-size:12.5px;font-weight:600;text-transform:uppercase;letter-spacing:.03em;color:var(--pink);max-width:70ch}
