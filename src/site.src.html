@@ -1134,6 +1134,38 @@ html{scroll-behavior:smooth;scroll-padding-top:76px}
 .dul{flex-wrap:wrap;gap:6px 8px!important}
 .dul a{color:#fff;border:1px solid rgba(255,255,255,.9);border-radius:999px;padding:7px 13px;transition:background .3s,color .3s}
 .dul a:hover{background:#fff;color:var(--pink)}
+/* glass style reused */
+#prace{background:var(--chrome-bg)!important}
+#prace .chead h2,#prace .olab i,.wmore2,.wmore2 a{text-shadow:0 1px 8px rgba(80,85,95,.85)}
+#prace .orb{background:rgba(228,164,189,.55);border:1px solid rgba(255,255,255,.9);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);box-shadow:0 26px 40px -26px rgba(90,60,75,.7),inset 0 1px 0 rgba(255,255,255,.7);border-radius:34px;max-width:1200px;width:calc(100% - 40px);margin:14px auto 0!important;overflow:hidden}
+#prace .orb.sm{height:clamp(330px,36vw,500px)}
+#prace .orb:not(.sm){height:clamp(350px,40vw,540px)}
+#prace .orb .ob,.orb.sm .ob{width:clamp(130px,16vw,215px);box-shadow:0 22px 30px -18px rgba(70,60,70,.75)}
+.olab span{background:var(--pink);text-shadow:none}
+.olab{margin-top:26px}
+.frame.faq{background:rgba(228,164,189,.55);border:1px solid rgba(255,255,255,.9);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);box-shadow:0 26px 40px -26px rgba(90,60,75,.7),inset 0 1px 0 rgba(255,255,255,.7)}
+.rc{background:rgba(228,164,189,.55);border:1px solid rgba(255,255,255,.9);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);box-shadow:0 26px 40px -26px rgba(90,60,75,.7),inset 0 1px 0 rgba(255,255,255,.7)}
+.rc *{text-shadow:0 1px 6px rgba(150,80,110,.5)}
+.map .mcard{background:rgba(228,164,189,.8)!important;border:1px solid rgba(255,255,255,.9);text-shadow:none!important;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.ob{top:47%}
+.bonf{perspective:1200px;width:100%;aspect-ratio:1191/528;margin-bottom:6px;cursor:pointer;outline:0;rotate:-2deg;transition:rotate .4s}
+.boni{position:relative;width:100%;height:100%;transform-style:preserve-3d;transition:transform .9s cubic-bezier(.3,.9,.3,1)}
+.bonf:hover .boni,.bonf:focus .boni,.bonf.on .boni{transform:rotateY(180deg)}
+.bonf:hover{rotate:0deg}
+.bf,.bb2{position:absolute;inset:0;width:100%;height:100%;border-radius:10px;backface-visibility:hidden;-webkit-backface-visibility:hidden;box-shadow:0 22px 36px -20px rgba(90,60,75,.7);overflow:hidden}
+.bf{object-fit:cover;display:block}
+.bb2{transform:rotateY(180deg);display:flex;background:linear-gradient(120deg,#E9BFD0,#DDA0B8);color:#fff;container-type:inline-size}
+.bst{flex:0 0 21%;background:var(--chrome-bg);border-right:2px dashed #fff;display:flex;align-items:center;justify-content:center;gap:4%;writing-mode:vertical-rl;rotate:180deg;text-shadow:0 1px 6px rgba(80,85,95,.8)}
+.bst b{font:700 7.2cqw var(--fd);letter-spacing:-.03em}
+.bst i{font:400 2.4cqw var(--fd);font-style:normal}
+.bbd{flex:1;display:grid;align-content:center;gap:5cqw;padding:0 8% 0 9%;text-shadow:none!important}
+.bbd p{display:flex;align-items:flex-end;gap:6%;margin:0;font:400 2.6cqw var(--fd)!important;line-height:1!important;color:#fff;text-transform:lowercase!important}
+.bbd span{flex:0 0 34%}
+.bbd u{flex:1;border-bottom:1px dashed #fff;text-decoration:none}
+.bbd small{justify-self:end;text-align:right;font:400 2.3cqw/1.4 var(--fd);margin-top:-1cqw}
+@media(prefers-reduced-motion:reduce){.boni{transition:none}}
+.bst{border-right:0;flex-direction:row;gap:6%}.bst b{font-size:5cqw;white-space:nowrap}.bst i{font-size:2.1cqw;white-space:nowrap}.bbd{border-left:2px dashed #fff;gap:4.2cqw}.bbd span{flex:0 0 auto;white-space:nowrap;min-width:30%}.bbd p{font-size:2.5cqw!important}
+.bst{position:relative;writing-mode:horizontal-tb;rotate:0deg;display:block}.bst b,.bst i{position:absolute;top:50%;transform:translate(-50%,-50%) rotate(-90deg);line-height:1}.bst b{left:40%}.bst i{left:72%}
 /* cookies + policy */
 .cookie{position:fixed;z-index:80;left:0;right:0;bottom:calc(var(--bar) + env(safe-area-inset-bottom,0px));background:rgba(255,255,255,.96);border-top:1px solid var(--rule);padding:14px max(20px,env(safe-area-inset-right,0px)) 14px max(20px,env(safe-area-inset-left,0px));display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between}
 .cookie p{font-size:12.5px;font-weight:600;text-transform:uppercase;letter-spacing:.03em;color:var(--pink);max-width:70ch}
@@ -1239,7 +1271,7 @@ html{scroll-behavior:smooth;scroll-padding-top:76px}
         <div class="lcb pop"><span><b data-i18n="lc1">10 pieczątek</b><i data-i18n="lc2">usługa w prezencie</i></span><strong>do 150 zł</strong></div>
         <ol class="lcs"><li><i>1</i><span data-i18n="lc3">umawiasz wizytę w aplikacji Booksy</span></li><li><i>2</i><span data-i18n="lc4">za wizytę od 120 zł dostajesz 1 pieczątkę</span></li><li><i>3</i><span data-i18n="lc5">10 pieczątek i odbierasz usługę w prezencie</span></li></ol>
         <p class="lcn" data-i18n="lc6">Karta ważna 6 miesięcy od ostatniej wizyty. Nagroda nie łączy się z innymi promocjami; przy droższej usłudze dopłacasz różnicę.</p></div>
-      <div class="cell gift"><img class="bon pop" src="__W30__" alt="Bon podarunkowy SISTERHOOD: różowo-srebrny voucher z napisem shine, sister" loading="lazy" width="1191" height="528"><span class="cap" data-i18n="g0">Bon podarunkowy</span><h3 data-i18n="g1">Podaruj jej chwilę dla siebie</h3><p data-i18n="g2">Dowolna kwota albo konkretna usługa. Kupisz w salonie i w Booksy.</p></div>
+      <div class="cell gift"><div class="bonf pop" tabindex="0" role="img" aria-label="Bon podarunkowy SISTERHOOD, przód i tył"><div class="boni"><img class="bf" src="__W30__" alt="Bon podarunkowy SISTERHOOD: różowo-srebrny voucher z napisem shine, sister" loading="lazy" width="1191" height="528"><div class="bb2" aria-hidden="true"><div class="bst"><b>sisterhood</b><i>włącz tryb blasku ✦</i></div><div class="bbd"><p><span>data wystawienia</span><u></u></p><p><span>nr certyfikatu</span><u></u></p><p><span>na usługę</span><u></u></p><small>ważny 3 miesiące<br>od daty wystawienia</small></div></div></div></div><span class="cap" data-i18n="g0">Bon podarunkowy</span><h3 data-i18n="g1">Podaruj jej chwilę dla siebie</h3><p data-i18n="g2">Dowolna kwota albo konkretna usługa. Kupisz w salonie i w Booksy.</p></div>
       <div class="cell bb"><h3>beauty balance</h3><p data-i18n="bbP">Doładuj swoje konto, a my dodajemy bonus od salonu. Zyskujesz więcej na wszystkie usługi, z których chcesz skorzystać.</p>
         <div class="bbc pop"><div class="r"><span data-i18n="bb1">wpłacasz</span><b>1000 zł</b></div><div class="r"><span data-i18n="bb2">bonus od salonu</span><b>+100 zł</b></div><div class="r t"><span data-i18n="bb3">do wykorzystania</span><b>1100 zł</b></div></div>
         <div class="bbm"><div><span data-i18n="bb4">ważność</span><b data-i18n="bb5">8 miesięcy od zakupu</b></div><div><span data-i18n="bb6">zakres</span><b data-i18n="bb7">wszystkie usługi w salonie</b></div></div>
@@ -1419,8 +1451,8 @@ document.querySelectorAll('[data-n]').forEach(function(el){io.observe(el)})})();
 document.querySelectorAll('.orb').forEach(function(o){var it=[].slice.call(o.querySelectorAll('.ob')),n=it.length,dir=+o.dataset.dir||1,base=.12*dir,ang=0,spd=base,tgt=base,last=0,vis=true,hv=null;
 if('IntersectionObserver' in window)new IntersectionObserver(function(e){vis=e[0].isIntersecting}).observe(o);
 it.forEach(function(f){f.addEventListener('pointerenter',function(){hv=f;tgt=0});f.addEventListener('pointerleave',function(){if(hv===f)hv=null;tgt=base});f.addEventListener('click',function(){hv=hv===f?null:f;tgt=hv?0:base})});
-function draw(){var w=o.clientWidth,h=o.clientHeight,R=Math.min(w*.44,560),T=h*.2;
-for(var i=0;i<n;i++){var a=ang+i/n*6.28318,x=Math.sin(a)*R,z=Math.cos(a),y=z*T,sc=(.42+.63*(z+1)/2)*(it[i]===hv?1.55:1);
+function draw(){var w=o.clientWidth,h=o.clientHeight,R=Math.min(w*.38,480),T=h*.23;
+for(var i=0;i<n;i++){var a=ang+i/n*6.28318,x=Math.sin(a)*R,z=Math.cos(a),y=z*T,sc=(.4+.58*(z+1)/2)*(it[i]===hv?1.55:1);
 var s=it[i].style;s.transform='translate(-50%,-50%) translate3d('+x.toFixed(1)+'px,'+y.toFixed(1)+'px,0) scale('+sc.toFixed(3)+')';s.zIndex=it[i]===hv?2000:Math.round(500+z*400)}}
 function fr(t){var dt=Math.min((t-last)/1000,.05);last=t;if(vis){spd+=(tgt-spd)*.05;ang+=spd*dt;draw()}requestAnimationFrame(fr)}
 draw();if(!rm)requestAnimationFrame(fr);window.addEventListener('resize',draw)})})();</script>
@@ -1432,3 +1464,4 @@ var bs=document.querySelectorAll('.jro button'),m=document.getElementById('jmsg'
 function set(){var L=document.documentElement.lang==='uk'?'uk':'pl';m.textContent=M[L][cur];m.classList.remove('sw');void m.offsetWidth;m.classList.add('sw')}
 bs.forEach(function(b){b.addEventListener('click',function(){cur=b.dataset.k;bs.forEach(function(x){x.setAttribute('aria-pressed',x===b)});set()})});
 ['l-pl','l-ua'].forEach(function(id){var e=document.getElementById(id);if(e)e.addEventListener('click',function(){setTimeout(set,0)})});if(document.documentElement.lang==='uk')set()})();</script>
+<script>(function(){var b=document.querySelector('.bonf');if(b)b.addEventListener('click',function(){b.classList.toggle('on')})})();</script>
