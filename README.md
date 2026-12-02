@@ -13,3 +13,9 @@ Przebudowa po zmianach w `src/`:
 ```bash
 python3 src/build.py
 ```
+
+## Publikacja
+
+Strona działa pod adresem https://sisterhood-bp.netlify.app (Netlify).
+Przy publikacji do Netlify wysyłany jest `index.html` razem z plikami z folderu `deploy/`
+(`robots.txt`, `sitemap.xml`, `_headers`, `favicon.svg`).
