@@ -725,6 +725,300 @@ body{color:var(--pink)}
 #uslugi{overflow-x:clip}
 #cats{box-shadow:none!important;background:none!important}
 .cm span{opacity:1;font-size:11px;box-shadow:0 4px 8px -4px rgba(90,60,75,.6)}
+.wks{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:12px;border:0;padding-bottom:22px}
+.wk{border:0;padding:0;border-radius:20px;overflow:hidden;background:var(--pink);box-shadow:0 18px 28px -20px rgba(90,60,75,.7)}
+.wk:hover{background:var(--pink)}
+.wk img{aspect-ratio:3/4}
+.wk:hover img{transform:scale(1.07)}
+.wk:nth-child(even){translate:0 22px}
+@media(max-width:900px){.wks{display:grid;overflow:visible;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-right:0;padding-right:0}.wk{flex:none;border:0;border-radius:14px}.wk:nth-child(even){translate:none}.wk:nth-child(3n+2){translate:0 16px}}
+.wks{row-gap:34px}
+@media(max-width:900px){.wks{row-gap:24px}}
+.ab2{grid-template-columns:1fr!important}
+.aboutx .ab2 .big{max-width:20ch}
+.alead{max-width:60ch}
+#uslugi .head .cap{display:block;margin-bottom:10px;color:var(--pink)}
+.ralt{display:flex;flex-wrap:wrap;align-items:center;gap:12px 14px;margin-top:4px;font:500 13px var(--fd);text-transform:lowercase;color:var(--pink)}
+.ralt>span{margin-right:auto}
+.wks{grid-template-columns:repeat(7,minmax(0,1fr))}
+.job{background:#fff;padding:84px 0;border-top:1px solid var(--pink)}
+.jobin{display:grid;gap:24px;align-items:start}
+@media(min-width:900px){.jobin{grid-template-columns:1fr 1.1fr;gap:60px}}
+.job .cap{color:var(--pink);display:block;margin-bottom:12px}
+.job h2{font:700 clamp(30px,4.4vw,56px)/1 var(--fd);letter-spacing:-.03em;text-transform:lowercase;margin:0;color:var(--pink)}
+.job h2::after{content:"."}
+.jtx{display:grid;gap:18px;justify-items:start}
+.jtx p{margin:0;font-size:17px;line-height:1.55;font-weight:500;color:var(--pink);max-width:52ch}
+.jch{display:flex;flex-wrap:wrap;gap:8px}
+.jch span{background:var(--pink);color:#fff;border-radius:999px;padding:8px 16px;font:500 12px var(--fd);text-transform:lowercase}
+@media(max-width:899px){.job{padding:56px 0}}
+#cats .cat,#cats .cat:hover{background:var(--chrome-bg);color:#fff;box-shadow:0 26px 40px -26px rgba(70,75,83,.85),inset 0 1px 0 rgba(255,255,255,.9)}
+#cats .cat h3,#cats .cat p,#cats .cat:hover h3,#cats .cat:hover p{color:#fff;text-shadow:0 1px 8px rgba(80,85,95,.9)}
+#cats .cat .n,#cats .cat:hover .n{background:var(--pink);color:#fff;text-shadow:none}
+#cats .cat .b{color:#fff}
+#cats .cat{transition:translate .35s cubic-bezier(.2,.8,.2,1)}
+#cats .cat:hover{translate:0 -6px}
+.cm .ms{filter:drop-shadow(0 3px 0 var(--pink)) drop-shadow(0 10px 8px rgba(70,75,83,.45))}
+.cm span,.cat:hover .cm span{background:var(--pink)!important;color:#fff!important}
+#uslugi .head>div{position:relative}
+.rstk{position:absolute;right:-18px;bottom:-22px;background:var(--chrome);color:#fff;text-shadow:0 1px 6px rgba(80,85,95,.9);font:600 12px var(--fd);text-transform:lowercase;padding:9px 16px;border-radius:999px;rotate:-5deg;box-shadow:0 14px 22px -12px rgba(70,75,83,.8),inset 0 1px 0 rgba(255,255,255,.9);white-space:nowrap}
+@media(max-width:700px){.rstk{position:static;display:inline-block;margin-top:12px;rotate:-3deg}}
+/* no pink text on white */
+#uslugi,#prace,.job{background:var(--chrome-bg)!important}
+#uslugi .head .cap,#uslugi .head p,.ralt,.ralt>span,#prace .head h2,#prace .head p,.wmore,.wmore span,.job .cap,.job h2,.jtx p{color:#fff;text-shadow:0 1px 8px rgba(80,85,95,.85)}
+#cats .cat,#cats .cat:hover{background:rgba(255,255,255,.24);border:1px solid rgba(255,255,255,.85);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);box-shadow:0 26px 40px -26px rgba(70,75,83,.7),inset 0 1px 0 rgba(255,255,255,.9)}
+.btn.o{background:transparent;color:#fff;border-color:#fff;text-shadow:0 1px 6px rgba(80,85,95,.7)}
+.btn.o:hover{background:#fff;color:var(--pink);text-shadow:none}
+.job{border-top:1px solid #fff}
+.frame.faq{background:var(--pink);border-color:#fff}
+.frame.faq h2,.faq summary,.faq p,.faq summary::after{color:#fff}
+.faq details,.faq details:last-child,.frame.faq>.row{border-color:rgba(255,255,255,.7)}
+#kontakt{background:var(--pink)}
+#kontakt .head h2,#kontakt .info .k,#kontakt .info .v{color:#fff}
+#kontakt .info,#kontakt .info div{border-color:#fff}
+#kontakt .btn{background:#fff;color:var(--pink);border-color:#fff}
+#kontakt .btn.o{background:transparent;color:#fff;text-shadow:none}
+#kontakt .map{border-color:#fff}
+#kontakt .map .mcard{background:var(--chrome);color:#fff;text-shadow:0 1px 8px rgba(80,85,95,.85)}
+.cell.gift{background:var(--chrome-bg);border-color:#fff}
+.cell.gift .cap,.cell.gift h3,.cell.gift p{color:#fff;text-shadow:0 1px 8px rgba(80,85,95,.85)}
+nav.top .links a,.logo,.lang button{font-weight:600}
+#uslugi .head p,#uslugi .head .cap,footer,footer *{color:#fff!important;text-shadow:0 1px 8px rgba(80,85,95,.85)}
+.wchipz{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:34px;max-width:860px}
+.wd{display:grid;gap:6px;align-content:center;justify-items:start;background:var(--chrome-bg);color:#fff;border-radius:22px;padding:18px 20px;box-shadow:0 22px 34px -22px rgba(90,60,75,.8),inset 0 1px 0 rgba(255,255,255,.9);text-shadow:0 1px 8px rgba(80,85,95,.9);transition:translate .35s cubic-bezier(.34,1.56,.64,1),rotate .35s cubic-bezier(.34,1.56,.64,1)}
+.wd:hover{translate:0 -6px;rotate:-2deg}
+.wd b{font-size:clamp(26px,3.2vw,40px);font-weight:700;line-height:1;font-variant-numeric:tabular-nums}
+.wd i{font-size:12px;font-weight:500}
+@media(max-width:700px){.wchipz{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.wd{border-radius:18px;padding:14px 16px}}
+.decks{display:grid;gap:26px;padding:44px 0 84px;overflow:hidden}
+.deck{display:flex;justify-content:center;padding:14px 20px}
+.dk{margin:0 0 0 -92px;flex:0 0 clamp(150px,18vw,236px);aspect-ratio:4/5;border-radius:22px;overflow:hidden;border:3px solid #fff;box-shadow:-14px 18px 30px -18px rgba(90,60,75,.85);rotate:var(--r,0deg);position:relative;cursor:pointer;outline:0;transition:translate .5s cubic-bezier(.34,1.4,.64,1),rotate .5s cubic-bezier(.34,1.4,.64,1),scale .5s cubic-bezier(.34,1.4,.64,1),box-shadow .4s}
+.dk:first-child{margin-left:0}
+.dk:nth-child(4n+1){--r:-5deg}.dk:nth-child(4n+2){--r:3deg}.dk:nth-child(4n+3){--r:-2deg}.dk:nth-child(4n){--r:5deg}
+.deck:nth-child(2) .dk:nth-child(odd){--r:4deg}.deck:nth-child(2) .dk:nth-child(even){--r:-4deg}
+.dk img{width:100%;height:100%;object-fit:cover;display:block}
+.dk:hover,.dk:focus{rotate:0deg;translate:0 -22px;scale:1.16;z-index:5;box-shadow:0 34px 44px -20px rgba(90,60,75,.9)}
+.dk:hover~.dk,.dk:focus~.dk{translate:70px 0}
+.anim .dk.pop{opacity:0;transform:translateY(60px) rotate(8deg)}
+.anim .dk.pop.in{opacity:1;transform:none;transition:opacity .5s ease,transform .8s cubic-bezier(.34,1.56,.64,1),translate .5s cubic-bezier(.34,1.4,.64,1),rotate .5s cubic-bezier(.34,1.4,.64,1),scale .5s cubic-bezier(.34,1.4,.64,1);transition-delay:calc(var(--d,0)*70ms),calc(var(--d,0)*70ms),0s,0s,0s}
+@media(max-width:1100px){.dk{margin-left:-11vw}}
+@media(max-width:800px){.decks{padding:26px 0 56px;gap:8px}.deck{justify-content:flex-start;overflow-x:auto;scrollbar-width:none;padding:26px 24px 30px}.deck::-webkit-scrollbar{display:none}.dk{flex-basis:150px;margin-left:-46px;border-radius:18px}.dk:hover~.dk,.dk:focus~.dk{translate:40px 0}}
+#cats .cat,#cats .cat:hover{background:rgba(228,164,189,.55);border:1px solid rgba(255,255,255,.9);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);box-shadow:0 26px 40px -26px rgba(90,60,75,.7),inset 0 1px 0 rgba(255,255,255,.7)}
+#cats .cat h3,#cats .cat p,#cats .cat:hover h3,#cats .cat:hover p{text-shadow:0 1px 6px rgba(150,80,110,.55)}
+#cats .cat .n,#cats .cat:hover .n{background:#fff;color:var(--pink)}
+.cm span,.cat:hover .cm span{background:#fff!important;color:var(--pink)!important}
+.cm .ms{filter:drop-shadow(0 3px 0 #fff) drop-shadow(0 10px 8px rgba(90,60,75,.45))}
+.rtop{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin-bottom:14px}
+#uslugi .head .rtop .cap{margin:0}
+.rstk{position:static;rotate:-3deg;display:inline-block;margin:0}
+@media(max-width:700px){.rstk{margin:0;rotate:-3deg}}
+.comm{background:var(--chrome-bg)}
+.comm .chead h2,.comm .chead p,.comm .chead .tag{color:#fff;text-shadow:0 2px 12px rgba(80,85,95,.8)}
+.comm .chead .rl{background:var(--pink);color:#fff;text-shadow:none}
+.comm .tick{background:var(--pink);color:#fff;text-shadow:none}
+.orb{position:relative;height:clamp(380px,46vw,600px);margin:20px 0 40px;overflow:hidden}
+.ob{position:absolute;left:50%;top:50%;width:clamp(120px,15vw,200px);aspect-ratio:4/5;margin:0;border-radius:22px;overflow:hidden;border:3px solid #fff;box-shadow:0 26px 36px -20px rgba(70,75,83,.85);will-change:transform,opacity;transform:translate(-50%,-50%)}
+.ob img{width:100%;height:100%;object-fit:cover;display:block}
+.sun{position:absolute;left:50%;top:50%;width:clamp(110px,13vw,170px);aspect-ratio:1;border-radius:50%;transform:translate(-50%,-50%);z-index:500;display:grid;place-items:center;background:radial-gradient(circle at 32% 28%,#fff 0 6%,#F3C9D9 22%,#E4A4BD 55%,#C98AA5 100%);box-shadow:0 0 70px 20px rgba(228,164,189,.65),0 24px 40px -18px rgba(90,60,75,.7);color:#fff;font:600 clamp(12px,1.3vw,16px) var(--fd);text-transform:lowercase;animation:sunp 4s ease-in-out infinite}
+@keyframes sunp{50%{box-shadow:0 0 100px 34px rgba(228,164,189,.8),0 24px 40px -18px rgba(90,60,75,.7)}}
+#prace{background:var(--pink)!important}
+#prace .head h2,#prace .head p,.wmore,.wmore span{text-shadow:none}
+#prace .wmore .btn{background:#fff;color:var(--pink);border-color:#fff}
+#prace .wmore .btn.o{background:transparent;color:#fff}
+.wk{background:#fff}
+@media(prefers-reduced-motion:reduce){.sun{animation:none}}
+.sun{top:40%}
+.ralt{display:grid;grid-template-columns:auto repeat(3,minmax(0,1fr));gap:12px;align-items:stretch;margin-top:8px;background:rgba(228,164,189,.55);border:1px solid rgba(255,255,255,.9);border-radius:26px;padding:16px 18px;-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);box-shadow:0 26px 40px -26px rgba(90,60,75,.7),inset 0 1px 0 rgba(255,255,255,.7)}
+.ralt>span{margin:0;align-self:center;padding-right:10px;color:#fff;font-weight:600;font-size:14px;text-shadow:0 1px 6px rgba(150,80,110,.55)}
+.ralt .btn,.ralt .btn.o{background:#fff;color:var(--pink);border:0;border-radius:999px;text-shadow:none;justify-content:center;gap:12px;font-weight:600;min-height:48px;transition:translate .3s,background .3s,color .3s}
+.ralt .btn:hover,.ralt .btn.o:hover{background:var(--pink);color:#fff;translate:0 -3px}
+@media(max-width:900px){.ralt{grid-template-columns:1fr;border-radius:22px}.ralt>span{padding:0 0 4px}}
+.ralt .btn,.ralt .btn.o{background:var(--pink);color:#fff;border:1px solid rgba(255,255,255,.9)}
+.ralt .btn:hover,.ralt .btn.o:hover{background:#fff;color:var(--pink)}
+.orb{margin-top:-40px}
+.comm{background:#fff}
+.comm .tick{background:var(--chrome);color:#fff;text-shadow:0 1px 6px rgba(80,85,95,.85)}
+.comm .chead{align-items:start;justify-items:start}
+.comm .chead h2{display:inline-block;background:var(--chrome-bg);padding:14px 20px 18px;border-radius:22px;box-shadow:0 22px 34px -22px rgba(70,75,83,.8),inset 0 1px 0 rgba(255,255,255,.9)}
+.comm .chead>div:last-child{background:var(--chrome-bg);padding:18px 22px;border-radius:22px;box-shadow:0 22px 34px -22px rgba(70,75,83,.8),inset 0 1px 0 rgba(255,255,255,.9)}
+.comm .chead p{margin-bottom:8px}
+.comm .chead .rl{background:var(--chrome);color:#fff;text-shadow:0 1px 6px rgba(80,85,95,.85)}
+.ob{cursor:pointer;transition:box-shadow .3s}
+.ob:hover{box-shadow:0 40px 50px -22px rgba(70,75,83,.9)}
+.orb{margin-top:0;overflow:visible}
+.comm{overflow:hidden}
+.ralt{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;background:none;border:0;padding:0;border-radius:0;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none;margin-top:10px}
+.ralt>span{grid-column:1/-1;padding:0;font-size:14px;text-shadow:0 1px 8px rgba(80,85,95,.85)}
+.ralt .btn,.ralt .btn.o{background:rgba(228,164,189,.55);border:1px solid rgba(255,255,255,.9);border-radius:22px;color:#fff;min-height:64px;padding:0 18px;-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);box-shadow:0 22px 34px -24px rgba(90,60,75,.7),inset 0 1px 0 rgba(255,255,255,.7);text-shadow:0 1px 6px rgba(150,80,110,.55);justify-content:center;gap:10px;min-width:0}
+.ralt .btn em{font-style:normal;white-space:nowrap}
+.ralt .btn:hover,.ralt .btn.o:hover{background:rgba(228,164,189,.85);color:#fff;translate:0 -4px}
+@media(max-width:900px){.ralt{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.ralt .btn,.ralt .btn.o{flex-direction:column;gap:2px;padding:8px 4px;font-size:11px;border-radius:16px;min-height:58px}.ralt .btn .arr{display:none}.ralt .btn em{font-size:9.5px}}
+:root{--f:"Unbounded",system-ui,sans-serif}
+body,p,li,dd,small,em,blockquote,.v,.alead,.jtx p,.rc blockquote,.faq p,.cell p,.perk p,.chead p,#uslugi .head p,.cat p,.lcs li,.bbm b,.info .v,.mcard>span,.policy p{font-family:var(--fd);font-weight:300;letter-spacing:0}
+p,.alead,.jtx p,.chead p,#uslugi .head p,.cat p,.rc blockquote,.faq p,.cell p,.perk p{font-size:14px;line-height:1.7}
+.alead{font-size:clamp(14px,1.25vw,16px)}
+.cat p,.perk p,.cell.lc .lcn,.cell.bb .bbn{font-size:12.5px}
+.lcs li{font-size:12.5px}.bbm b{font-size:11.5px}.cbt p{font-size:13.5px}
+.ob{border:0;border-radius:20px}
+.orb{height:clamp(360px,42vw,560px)}
+#kontakt .info .v{font-size:13px;font-weight:400;overflow-wrap:normal;word-break:normal}
+#kontakt .info .v{font-size:clamp(11px,1.05vw,13px)}
+@media(max-width:700px){#kontakt .info .v{font-size:13px}}
+.comm{background:var(--pink)}
+.comm .chead{align-items:end}
+.comm .chead h2,.comm .chead>div:last-child{background:none;padding:0;border-radius:0;box-shadow:none;display:block}
+.comm .chead h2,.comm .chead p,.comm .chead .tag{text-shadow:none}
+.ob{box-shadow:0 26px 36px -20px rgba(90,60,75,.8)}
+.big em,.ralt em,.rscore em,.mcard em{font-weight:inherit}
+#prace{background:#fff!important;overflow:hidden}
+#prace .head h2{display:inline-block;background:var(--pink);color:#fff;padding:12px 20px 14px}
+#prace .head p{background:var(--pink);color:#fff;padding:14px 18px;border-radius:18px}
+.orb.sm{height:clamp(300px,34vw,460px);margin:0}
+.orb.sm .ob{width:clamp(110px,13vw,180px);aspect-ratio:3/4}
+.orb.sm+.orb.sm{margin-top:-40px}
+#prace .wmore{margin-top:10px}
+#prace .wmore span{background:var(--pink);color:#fff;padding:8px 14px;border-radius:999px}
+#prace .wmore .btn,#prace .wmore .btn.o{background:var(--pink);color:#fff;border-color:var(--pink)}
+/* intro */
+#ld{position:fixed;inset:0;z-index:9999;background:var(--pink);display:grid;place-content:center;justify-items:center;gap:18px;color:#fff;animation:ldout .7s cubic-bezier(.7,0,.2,1) 4s forwards}
+#ld b{font:700 clamp(28px,5vw,56px) var(--fd);letter-spacing:-.04em}
+#ld i{display:block;width:min(240px,50vw);height:3px;background:rgba(255,255,255,.35);overflow:hidden;border-radius:3px;position:relative}
+#ld i::after{content:"";position:absolute;inset:0;background:#fff;transform-origin:left;animation:ldbar 1.1s cubic-bezier(.4,0,.2,1) forwards}
+@keyframes ldbar{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes ldout{to{transform:translateY(-100%);visibility:hidden}}
+html.ready #ld{animation:ldout .7s cubic-bezier(.7,0,.2,1) forwards}
+.stage{min-height:calc(100svh - 66px);place-items:stretch}
+.stage-in{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;padding:clamp(20px,4svh,48px) 0 0;min-height:calc(100svh - 66px)}
+.wm{font-size:min(13.4vw,188px,26svh)}
+.grp{width:min(100%,1320px,calc((100svh - 66px) * 2.15));margin-top:min(-3vw,-8px)}
+html.intro .wm-in>span{translate:0 110%;opacity:0}
+html.intro .grp{translate:0 90px;opacity:0}
+html.intro .st-tag,html.intro .stage .btn{opacity:0}
+html.intro.ready .wm-in>span{translate:0 0;opacity:1;transition:translate .9s cubic-bezier(.2,.9,.2,1),opacity .5s;transition-delay:calc(.45s + var(--i)*60ms)}
+html.intro.ready .grp{translate:0 0;opacity:1;transition:translate 1.2s cubic-bezier(.2,.9,.2,1) 1s,opacity .8s 1s}
+html.intro.ready .st-tag,html.intro.ready .stage .btn{opacity:1;transition:opacity .8s 1.7s}
+.wm{overflow:hidden}
+html.intro .rv{opacity:0;translate:0 60px}
+html.intro .rv.in{opacity:1;translate:0 0;transition:opacity .9s ease,translate 1s cubic-bezier(.2,.9,.2,1)}
+@media(max-width:700px){.grp{width:150%;max-width:none}}
+@media(prefers-reduced-motion:reduce){#ld{display:none}}
+.wm{overflow:visible}
+.stage,.stage-in{min-height:calc(100svh - 66px - 64px)}
+.stage-in{justify-content:flex-start}
+.st-tag{margin-top:auto}
+.grp{margin-top:auto;width:min(100%,1320px,calc((100svh - 130px) * 1.9))}
+.stage .btn{bottom:22px}
+@media(max-width:700px){.grp{width:230%;max-width:none;margin-left:0;align-self:center}.wm{font-size:15.5vw}.st-tag{font-size:12px}.stage-in{padding-top:10px}}
+@media(max-width:700px){.wm{font-size:12.4vw}.grp{width:200%}}
+/* unified section headers */
+.chead{display:grid;gap:14px;align-items:start;padding-top:72px;grid-template-columns:1fr!important;max-width:760px}
+.chead .rl{display:inline-block;rotate:0deg;transform:none;background:var(--chrome-bg);color:#fff;text-shadow:0 1px 6px rgba(80,85,95,.85);font:500 11px var(--fd);letter-spacing:.14em;text-transform:uppercase;padding:8px 14px;border-radius:999px;margin-bottom:16px;box-shadow:none}
+.chead h2{font-size:clamp(32px,4.6vw,60px);line-height:1;margin:0}
+.chead h2::after{content:"."}
+#commH::after{content:"."}
+.chead p{font-size:15px;line-height:1.7;margin:0 0 10px;max-width:56ch}
+.chead .tag{font:500 12px var(--fd);letter-spacing:.04em;opacity:.9;border:0}
+#prace{background:var(--chrome-bg)!important}
+#prace .chead h2{display:block;background:none;padding:0;color:#fff;text-shadow:0 2px 12px rgba(80,85,95,.8)}
+#prace .chead p,#prace .chead .tag{background:none;padding:0;border-radius:0;color:#fff;text-shadow:0 1px 8px rgba(80,85,95,.85)}
+#prace .chead .rl{background:var(--pink);text-shadow:none}
+#prace .wmore span{background:none;padding:0;color:#fff;text-shadow:0 1px 8px rgba(80,85,95,.85)}
+@media(max-width:700px){.chead{padding-top:52px}}
+#prace{background:var(--pink)!important}
+#prace .chead h2,#prace .wmore span{text-shadow:none}
+#prace .chead{padding-top:20px}
+.olab{display:flex;align-items:center;gap:14px;max-width:1200px;margin:34px auto 0;padding:0 max(20px,env(safe-area-inset-left,0px));position:relative;z-index:3}
+.olab span{background:var(--chrome-bg);color:#fff;text-shadow:0 1px 6px rgba(80,85,95,.85);font:500 11px var(--fd);letter-spacing:.14em;text-transform:uppercase;padding:8px 14px;border-radius:999px}
+.olab i{font:300 14px var(--fd);font-style:normal;color:#fff}
+#prace .orb{margin:0}
+#prace .wmore .btn,#prace .wmore .btn.o{background:#fff;color:var(--pink);border-color:#fff}
+#prace .wmore{margin-top:20px}
+#prace .wmore .btn,#prace .wmore .btn.o{background:var(--chrome-bg);color:#fff;border:0;text-shadow:0 1px 6px rgba(80,85,95,.85)}
+#prace{padding-top:64px}
+.olab{margin-top:22px}
+#prace .orb.sm{height:clamp(280px,31vw,420px)}
+#prace .orb:not(.sm){height:clamp(330px,38vw,500px)}
+.job{background:var(--pink)!important;border-top:1px solid #fff;padding:90px 0}
+.job *{text-shadow:none!important}
+.jobin{display:grid;gap:36px;align-items:start}
+@media(min-width:900px){.jobin{grid-template-columns:1fr 1.05fr;gap:64px}}
+.job .rl{display:inline-block;background:var(--chrome-bg);color:#fff;text-shadow:0 1px 6px rgba(80,85,95,.85)!important;font:500 11px var(--fd);letter-spacing:.14em;text-transform:uppercase;padding:8px 14px;border-radius:999px;margin-bottom:18px}
+.job h2{color:#fff;font-size:clamp(34px,5vw,66px)}
+.jch{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.jch span{background:transparent;border:1px solid rgba(255,255,255,.9);color:#fff;font-weight:400;transition:background .3s,color .3s,translate .3s}
+.jch span:hover{background:#fff;color:var(--pink);translate:0 -3px}
+.jq{margin:0 0 14px;color:#fff;font:500 14px var(--fd)!important;text-transform:lowercase}
+.jro{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.jro button{font:500 13px var(--fd);text-transform:lowercase;color:#fff;background:transparent;border:1px solid #fff;border-radius:999px;padding:10px 18px;min-height:44px;cursor:pointer;transition:background .3s,color .3s,scale .3s}
+.jro button:hover{scale:1.05}
+.jro button[aria-pressed="true"]{background:var(--chrome-bg);border-color:transparent;text-shadow:0 1px 6px rgba(80,85,95,.85)!important}
+.jcard{background:rgba(255,255,255,.2);border:1px solid rgba(255,255,255,.9);border-radius:26px;padding:26px;display:grid;gap:20px;justify-items:start;box-shadow:0 26px 40px -26px rgba(90,60,75,.7)}
+.jcard p{margin:0;color:#fff;font-size:clamp(16px,1.6vw,20px)!important;line-height:1.5!important;font-weight:400!important;min-height:4.5em}
+.jcard p.sw{animation:jsw .45s cubic-bezier(.2,.9,.2,1)}
+@keyframes jsw{from{opacity:0;translate:0 14px}}
+.jcard .btn{background:var(--chrome-bg);color:#fff;border:0;text-shadow:0 1px 6px rgba(80,85,95,.85)!important}
+@media(max-width:899px){.job{padding:60px 0}}
+.stage,.stage-in{min-height:0}
+.stage{place-items:end center}
+.stage-in{display:grid;gap:10px;justify-items:center;padding:44px 0 0;width:100%}
+.st-tag{margin-top:0}
+.wm{font-size:min(13.4vw,188px)}
+.grp{width:min(100%,1180px);margin-top:min(-3.6vw,-8px);align-self:auto}
+.stage .btn{bottom:26px}
+@media(max-width:700px){.grp{width:150%;max-width:none;margin-left:-25%}.wm{font-size:13.4vw}.stage .btn{bottom:16px}.stage-in{padding-top:44px}}
+.szk{background:#fff;padding:90px 0}
+.szh{display:grid;gap:0;justify-items:start;max-width:760px;margin-bottom:34px}
+.szh .rl{display:inline-block;background:var(--chrome-bg);color:#fff;text-shadow:0 1px 6px rgba(80,85,95,.85);font:500 11px var(--fd);letter-spacing:.14em;text-transform:uppercase;padding:8px 14px;border-radius:999px;margin-bottom:18px}
+.szh h2{display:inline-block;background:var(--pink);color:#fff;font:700 clamp(30px,4.4vw,56px)/1 var(--fd);letter-spacing:-.03em;text-transform:lowercase;margin:0 0 18px;padding:12px 20px 16px;border-radius:18px}
+.szh h2::after{content:"."}
+.szh p{background:var(--pink);color:#fff;margin:0;padding:16px 20px;border-radius:18px;font-size:14.5px}
+.szc{display:grid;gap:14px}
+@media(min-width:820px){.szc{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.sz{background:var(--pink);color:#fff;border-radius:26px;padding:26px;display:grid;gap:12px;align-content:start;min-height:210px;transition:translate .35s cubic-bezier(.34,1.56,.64,1),background .35s}
+.sz:hover{translate:0 -8px;background:var(--chrome-bg)}
+.sz:hover *{text-shadow:0 1px 8px rgba(80,85,95,.85)}
+.sz b{justify-self:start;background:#fff;color:var(--pink);font:500 12px var(--fd);padding:5px 10px;border-radius:999px;text-shadow:none!important}
+.sz h3{color:#fff;font:600 22px var(--fd);text-transform:lowercase;margin:0}
+.sz h3::after{content:"."}
+.sz p{color:#fff;margin:0;font-size:13.5px}
+.szb{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.szb .btn{background:var(--pink);color:#fff;border-color:var(--pink);gap:14px}
+.szb .btn em{font-style:normal;font-weight:inherit}
+.szb .btn:hover{background:var(--chrome-bg);border-color:transparent;text-shadow:0 1px 6px rgba(80,85,95,.85)}
+@media(max-width:700px){.szk{padding:60px 0}.szb .btn{width:100%}}
+/* polish: calmer type scale and tighter rhythm */
+.head h2,.chead h2,.rleft h2,.job h2,.szh h2,.cbt h2,#kontakt .head h2,.frame h2,#uslugi .head h2{font-size:clamp(26px,3.3vw,42px)!important;line-height:1.05!important;letter-spacing:-.025em!important}
+.aboutx .big{font-size:clamp(28px,4.2vw,54px)!important;line-height:1.06!important;margin:14px 0 16px!important;max-width:18ch}
+.sec,.szk,.job,.rband{padding-top:clamp(52px,6vw,76px)!important;padding-bottom:clamp(52px,6vw,76px)!important}
+#prace{padding-top:clamp(48px,5vw,64px)!important}
+.head{gap:12px!important;margin-bottom:26px!important;align-items:end}
+.head p,.chead p,.szh p,.alead,.jtx p,.cbt p,#uslugi .head p{font-size:14px!important;line-height:1.65!important;font-weight:300!important;text-transform:none!important;max-width:58ch}
+#view-home p{text-transform:none}
+.szh h2{margin-bottom:12px;padding:10px 16px 13px;border-radius:14px}
+.szh p{padding:12px 16px;border-radius:14px}
+.szh{margin-bottom:26px}.szh .rl,.job .rl,.chead .rl{margin-bottom:12px}
+#uslugi .head h2{padding:10px 16px 13px}
+.rtop{margin-bottom:10px}
+.cat h3,.sz h3{font-size:19px!important}
+.cat p,.sz p,.perk p{font-size:12.5px!important;line-height:1.6!important}
+#cats .cat{min-height:300px}
+.wd b{font-size:clamp(22px,2.6vw,32px)}.wd{padding:14px 18px}
+.wchipz{margin-top:24px;max-width:760px}
+.perk b{font-size:clamp(34px,4.4vw,56px)!important}
+.cell h3,.cell.lc h3,.cell.bb h3{font-size:20px!important}
+.rscore b{font-size:48px}
+.rc blockquote{font-size:13.5px!important;line-height:1.6!important}
+.jcard p{font-size:15px!important;min-height:4.8em}
+.jcard{padding:22px;border-radius:22px}
+.faq summary{font-size:13.5px;min-height:56px}
+.faq p{font-size:13px!important}
+.olab{margin-top:14px}.olab i{font-size:13px}
+.btn{min-height:46px;font-size:12px}
+.tile.soc b{font-size:15px}.tile.soc{padding:20px}
+.band.sec{padding-top:44px!important;padding-bottom:44px!important}
+.job{padding-top:clamp(52px,6vw,76px)!important}
+.jcard p{min-height:3.2em}
+.jobin{align-items:center}
 /* cookies + policy */
 .cookie{position:fixed;z-index:80;left:0;right:0;bottom:calc(var(--bar) + env(safe-area-inset-bottom,0px));background:rgba(255,255,255,.96);border-top:1px solid var(--rule);padding:14px max(20px,env(safe-area-inset-right,0px)) 14px max(20px,env(safe-area-inset-left,0px));display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between}
 .cookie p{font-size:12.5px;font-weight:600;text-transform:uppercase;letter-spacing:.03em;color:var(--pink);max-width:70ch}
@@ -737,6 +1031,7 @@ body{color:var(--pink)}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
 </style>
 
+<div id="ld" aria-hidden="true"><b>sisterhood.</b><i></i></div>
 <nav class="top" aria-label="Nawigacja">
   <div class="wrap">
     <a class="logo" href="#top">sisterhood</a>
@@ -760,7 +1055,7 @@ body{color:var(--pink)}
   <div class="stage-in">
     <p class="st-tag">biała podlaska · your beauty space</p>
     <h1 class="wm" aria-label="sisterhood, salon beauty i kawiarnia w Białej Podlaskiej"><span class="wm-in" aria-hidden="true"><span style="--i:0;--k:-15">s</span><span style="--i:1;--k:-12">i</span><span style="--i:2;--k:-9">s</span><span style="--i:3;--k:-6">t</span><span style="--i:4;--k:-3">e</span><span style="--i:5;--k:0">r</span><span style="--i:6;--k:3">h</span><span style="--i:7;--k:6">o</span><span style="--i:8;--k:9">o</span><span style="--i:9;--k:12">d</span><span style="--i:10;--k:15">.</span></span></h1>
-    <img class="grp" src="__GRP__" alt="Zespół SISTERHOOD: jedenaście specjalistek w różowych koszulkach" width="2200" height="650">
+    <img class="grp" src="__GRP__" alt="Zespół SISTERHOOD: jedenaście specjalistek w różowych koszulkach" width="2400" height="650">
     <a class="btn" href="__BOOKSY__" target="_blank" rel="noopener"><span data-i18n="book2">umów wizytę</span><i class="arr"></i></a>
   </div>
 </header>
@@ -770,30 +1065,20 @@ body{color:var(--pink)}
     <div class="abt">
       <span class="cap" data-i18n="hAbout">o sisterhood</span>
       <p class="big" data-i18n="aBig">miejsce, w którym piękno spotyka <em>troskę.</em></p>
-      <p class="alead" data-i18n="aLead">Jesteśmy z wami już ponad trzy lata. Zgrany zespół dziewczyn, które kochają to, co robią. Staramy się, rozwijamy i każdego dnia dajemy z siebie wszystko, żebyś wychodziła od nas z uśmiechem.</p>
-      <div class="wchipz"><span class="wd pop"><b>3+</b><i data-i18n="fY">lata razem</i></span><span class="wd pop"><b>4.9</b><i>booksy</i></span><span class="wd pop"><b>1373</b><i data-i18n="fO">opinie</i></span><span class="wd pop"><b>8–21</b><i data-i18n="fD">codziennie</i></span></div>
-    </div>
-    <div class="bento">
-      <figure class="bt b1 pop"><img src="__W17__" alt="Paznokcie z kwiatkami na tle różowego lustra przed salonem SISTERHOOD" width="600" height="800"></figure>
-      <figure class="bt b2 pop"><img src="__L16__" alt="Wspólne selfie zespołu SISTERHOOD w różowych bluzach" loading="lazy" width="1000" height="602"></figure>
-      <figure class="bt b3 pop"><img src="__W23__" alt="Stylistki SISTERHOOD podczas manicure w salonie" loading="lazy" width="600" height="800"></figure>
-      <figure class="bt b4 pop"><img src="__W24__" alt="Zespół SISTERHOOD montuje kwiatową dekorację przed salonem" loading="lazy" width="600" height="800"></figure><figure class="bt b5 pop"><img src="__W31__" alt="Stylistka SISTERHOOD z małą klientką podczas wydarzenia" loading="lazy" width="600" height="800"></figure><figure class="bt b6 pop"><img src="__W32__" alt="Zespół SISTERHOOD na tle różowego banera" loading="lazy" width="600" height="800"></figure><figure class="bt b7 pop"><img src="__W33__" alt="Stylistka brwi SISTERHOOD przy pracy" loading="lazy" width="600" height="800"></figure>
+      <p class="alead" data-i18n="aLead">Jesteśmy tu dla ciebie już ponad trzy lata. Przyjdź, opowiedz, czego potrzebujesz, a my wysłuchamy i zrobimy wszystko, żebyś poczuła się u nas dobrze. Kochamy to, co robimy, cały czas się uczymy i rozwijamy, a każdą wizytę traktujemy z sercem.</p>
+      <div class="wchipz"><span class="wd pop"><b data-n="3" data-s="+">3+</b><i data-i18n="fY">lata razem</i></span><span class="wd pop"><b data-n="4.9" data-f="1">4.9</b><i>booksy</i></span><span class="wd pop"><b data-n="1373">1373</b><i data-i18n="fO">opinie</i></span><span class="wd pop"><b>8–21</b><i data-i18n="fD">codziennie</i></span></div>
     </div>
   </div>
 </section>
 
-<section class="rez metalsec" id="rezerwacja">
-  <div class="wrap rez-in">
-    <div><span class="cap" data-i18n="rCap">rezerwacja online · booksy</span><h2 data-i18n="rH">zarezerwuj wizytę</h2><p data-i18n="rP">Wybierz usługę, specjalistkę i termin. Zajmie ci to minutę.</p></div>
-    <div class="btns"><a class="btn big" href="__BOOKSY__" target="_blank" rel="noopener"><span data-i18n="rB">zarezerwuj w booksy</span><i class="arr"></i></a><a class="btn o big" href="tel:+48797909555">797 909 555</a></div>
-  </div>
-</section>
+
 
 <section class="sec metalsec" id="uslugi">
   <div class="wrap">
-    <div class="head" style="margin-bottom:34px"><h2 data-i18n="hCat2">usługi i zespół</h2><p data-i18n="pCat">Kliknij usługę albo od razu wybierz swoją specjalistkę. Ceny i wolne terminy sprawdzisz w Booksy.</p></div>
+    <div class="head" id="rezerwacja" style="margin-bottom:34px"><div><span class="rtop"><span class="cap" data-i18n="rCap">rezerwacja online · booksy</span><span class="rstk" data-i18n="rStk">klik i jesteś w booksy</span></span><h2 data-i18n="rH">zarezerwuj wizytę</h2></div><p data-i18n="pCat">Wybierz usługę albo od razu swoją specjalistkę. Kliknięcie przeniesie cię do Booksy, gdzie sprawdzisz ceny i wolne terminy.</p></div>
     <div class="cnav"><button type="button" id="cPrev" aria-label="Poprzednie usługi"><i class="arr"></i></button><button type="button" id="cNext" aria-label="Następne usługi"><i class="arr"></i></button></div>
     <div class="cats" id="cats"></div>
+    <div class="ralt"><span data-i18n="rAlt">wolisz inaczej? umówimy cię też przez:</span><a class="btn" href="tel:+48797909555"><span data-i18n="rTel">telefon</span><em>797 909 555</em></a><a class="btn o" href="https://www.instagram.com/sisterhood_bp/" target="_blank" rel="noopener">instagram<i class="arr"></i></a><a class="btn o" href="https://www.facebook.com/sisterhoodbp" target="_blank" rel="noopener">facebook<i class="arr"></i></a></div>
   </div>
 </section>
 
@@ -801,9 +1086,13 @@ body{color:var(--pink)}
 
 <section class="sec works" id="prace">
   <div class="wrap">
-    <div class="head" style="margin-bottom:34px"><h2 data-i18n="hWork">Nasze prace</h2><p data-i18n="pWork">Efekty, z którymi wychodzą od nas klientki. Bez filtrów, prosto z fotela.</p></div>
-    <div class="chips wchips" role="group" aria-label="Filtr prac"><button type="button" aria-pressed="true" data-f="*" data-i18n="f0">wszystko</button><button type="button" aria-pressed="false" data-f="wlosy" data-i18n="wHair">włosy</button><button type="button" aria-pressed="false" data-f="paznokcie" data-i18n="wNail">paznokcie</button><button type="button" aria-pressed="false" data-f="masaz" data-i18n="wMas">masaż</button></div>
-    <div class="wks"><a class="wk" data-c="wlosy" href="__BOOKSY__" target="_blank" rel="noopener"><img src="__W1__" alt="Stylizacja z warkoczykami i ozdobami wykonana w SISTERHOOD" loading="lazy" width="600" height="800"><span data-i18n="wHair">włosy</span></a><a class="wk" data-c="wlosy" href="__BOOKSY__" target="_blank" rel="noopener"><img src="__W2__" alt="Stylistka SISTERHOOD układa upięcie z loków" loading="lazy" width="600" height="800"><span data-i18n="wHair">włosy</span></a><a class="wk" data-c="wlosy" href="__BOOKSY__" target="_blank" rel="noopener"><img src="__W3__" alt="Gładki niski kok wykonany w SISTERHOOD" loading="lazy" width="600" height="800"><span data-i18n="wHair">włosy</span></a><a class="wk" data-c="wlosy" href="__BOOKSY__" target="_blank" rel="noopener"><img src="__W4__" alt="Upięcie w trakcie stylizacji w SISTERHOOD" loading="lazy" width="600" height="800"><span data-i18n="wHair">włosy</span></a><a class="wk" data-c="wlosy" href="__BOOKSY__" target="_blank" rel="noopener"><img src="__W5__" alt="Koloryzacja blond i fale wykonane w SISTERHOOD" loading="lazy" width="600" height="800"><span data-i18n="wHair">włosy</span></a><a class="wk" data-c="wlosy" href="__BOOKSY__" target="_blank" rel="noopener"><img src="__W18__" alt="Stylizacja włosów z warkoczykami i srebrnymi ozdobami" loading="lazy" width="600" height="800"><span data-i18n="wHair">włosy</span></a><a class="wk" data-c="paznokcie" href="__BOOKSY__" target="_blank" rel="noopener"><img src="__W6__" alt="Mleczne paznokcie z różowymi kwiatkami z cyrkonii" loading="lazy" width="600" height="800"><span data-i18n="wNail">paznokcie</span></a><a class="wk" data-c="paznokcie" href="__BOOKSY__" target="_blank" rel="noopener"><img src="__W7__" alt="Matowe pastelowe paznokcie z czarnymi drobinkami" loading="lazy" width="600" height="800"><span data-i18n="wNail">paznokcie</span></a><a class="wk" data-c="paznokcie" href="__BOOKSY__" target="_blank" rel="noopener"><img src="__W8__" alt="Migdałowe paznokcie z żółtym frenchem i złotymi kuleczkami" loading="lazy" width="600" height="800"><span data-i18n="wNail">paznokcie</span></a><a class="wk" data-c="paznokcie" href="__BOOKSY__" target="_blank" rel="noopener"><img src="__W9__" alt="Paznokcie z niebieskimi kwiatami 3D" loading="lazy" width="600" height="800"><span data-i18n="wNail">paznokcie</span></a><a class="wk" data-c="paznokcie" href="__BOOKSY__" target="_blank" rel="noopener"><img src="__W10__" alt="Naturalne krótkie paznokcie z delikatnymi gałązkami" loading="lazy" width="600" height="800"><span data-i18n="wNail">paznokcie</span></a><a class="wk" data-c="paznokcie" href="__BOOKSY__" target="_blank" rel="noopener"><img src="__W11__" alt="Stylistka SISTERHOOD przy pracy nad długimi zdobionymi paznokciami" loading="lazy" width="600" height="800"><span data-i18n="wNail">paznokcie</span></a><a class="wk" data-c="paznokcie" href="__BOOKSY__" target="_blank" rel="noopener"><img src="__W12__" alt="Długie migdałowe paznokcie z bordowym frenchem i ozdobami" loading="lazy" width="600" height="800"><span data-i18n="wNail">paznokcie</span></a><a class="wk" data-c="paznokcie" href="__BOOKSY__" target="_blank" rel="noopener"><img src="__W13__" alt="Różowe paznokcie ombre z kwiatami 3D" loading="lazy" width="600" height="800"><span data-i18n="wNail">paznokcie</span></a><a class="wk" data-c="paznokcie" href="__BOOKSY__" target="_blank" rel="noopener"><img src="__W14__" alt="Paznokcie z kolorowymi kwiatkami malowanymi ręcznie" loading="lazy" width="600" height="800"><span data-i18n="wNail">paznokcie</span></a><a class="wk" data-c="paznokcie" href="__BOOKSY__" target="_blank" rel="noopener"><img src="__W15__" alt="Krótkie paznokcie w srebrze i bordo ze zdobieniami" loading="lazy" width="600" height="800"><span data-i18n="wNail">paznokcie</span></a><a class="wk" data-c="paznokcie" href="__BOOKSY__" target="_blank" rel="noopener"><img src="__W16__" alt="Długie różowe paznokcie z ozdobami 3D" loading="lazy" width="600" height="800"><span data-i18n="wNail">paznokcie</span></a><a class="wk" data-c="paznokcie" href="__BOOKSY__" target="_blank" rel="noopener"><img src="__W23__" alt="Stylistki SISTERHOOD podczas manicure w salonie" loading="lazy" width="600" height="800"><span>manicure</span></a><a class="wk" data-c="paznokcie" href="__BOOKSY__" target="_blank" rel="noopener"><img src="__W19__" alt="Stylistka SISTERHOOD podczas pedicure w salonie" loading="lazy" width="600" height="800"><span>pedicure</span></a><a class="wk" data-c="masaz" href="__BOOKSY__" target="_blank" rel="noopener"><img src="__W20__" alt="Masaż gorącymi kamieniami w SISTERHOOD" loading="lazy" width="600" height="800"><span data-i18n="wMas">masaż</span></a></div>
+    <div class="chead ph"><div><h2 data-i18n="hWork">fototeka</h2></div></div>
+    </div>
+  <p class="olab"><span data-i18n="ol1">w salonie</span><i data-i18n="ol1b">nasze prace i codzienność</i></p>
+  <div class="orb sm" data-dir="1"><figure class="ob"><img src="__W1__" alt="Stylizacja z warkoczykami i ozdobami wykonana w SISTERHOOD" loading="lazy" width="600" height="800"></figure><figure class="ob"><img src="__W2__" alt="Stylistka SISTERHOOD układa upięcie z loków" loading="lazy" width="600" height="800"></figure><figure class="ob"><img src="__W3__" alt="Gładki niski kok wykonany w SISTERHOOD" loading="lazy" width="600" height="800"></figure><figure class="ob"><img src="__W4__" alt="Upięcie w trakcie stylizacji w SISTERHOOD" loading="lazy" width="600" height="800"></figure><figure class="ob"><img src="__W5__" alt="Koloryzacja blond i fale wykonane w SISTERHOOD" loading="lazy" width="600" height="800"></figure><figure class="ob"><img src="__W18__" alt="Stylizacja włosów z warkoczykami i srebrnymi ozdobami" loading="lazy" width="600" height="800"></figure><figure class="ob"><img src="__W6__" alt="Mleczne paznokcie z różowymi kwiatkami z cyrkonii" loading="lazy" width="600" height="800"></figure><figure class="ob"><img src="__W7__" alt="Matowe pastelowe paznokcie z czarnymi drobinkami" loading="lazy" width="600" height="800"></figure><figure class="ob"><img src="__W8__" alt="Migdałowe paznokcie z żółtym frenchem i złotymi kuleczkami" loading="lazy" width="600" height="800"></figure><figure class="ob"><img src="__W9__" alt="Paznokcie z niebieskimi kwiatami 3D" loading="lazy" width="600" height="800"></figure><figure class="ob"><img src="__W10__" alt="Naturalne krótkie paznokcie z delikatnymi gałązkami" loading="lazy" width="600" height="800"></figure><figure class="ob"><img src="__W11__" alt="Stylistka SISTERHOOD przy pracy nad długimi zdobionymi paznokciami" loading="lazy" width="600" height="800"></figure><figure class="ob"><img src="__W12__" alt="Długie migdałowe paznokcie z bordowym frenchem i ozdobami" loading="lazy" width="600" height="800"></figure><figure class="ob"><img src="__W13__" alt="Różowe paznokcie ombre z kwiatami 3D" loading="lazy" width="600" height="800"></figure></div><div class="orb sm" data-dir="-1"><figure class="ob"><img src="__W14__" alt="Paznokcie z kolorowymi kwiatkami malowanymi ręcznie" loading="lazy" width="600" height="800"></figure><figure class="ob"><img src="__W15__" alt="Krótkie paznokcie w srebrze i bordo ze zdobieniami" loading="lazy" width="600" height="800"></figure><figure class="ob"><img src="__W16__" alt="Długie różowe paznokcie z ozdobami 3D" loading="lazy" width="600" height="800"></figure><figure class="ob"><img src="__W23__" alt="Stylistki SISTERHOOD podczas manicure w salonie" loading="lazy" width="600" height="800"></figure><figure class="ob"><img src="__W19__" alt="Stylistka SISTERHOOD podczas pedicure w salonie" loading="lazy" width="600" height="800"></figure><figure class="ob"><img src="__W20__" alt="Masaż gorącymi kamieniami w SISTERHOOD" loading="lazy" width="600" height="800"></figure><figure class="ob"><img src="__W22__" alt="Klientka z czerwonymi paznokciami przy różowym lustrze SISTERHOOD" loading="lazy" width="600" height="800"></figure><figure class="ob"><img src="__W17__" alt="Paznokcie z kwiatkami na tle różowego lustra przed salonem SISTERHOOD" loading="lazy" width="600" height="800"></figure><figure class="ob"><img src="__W31__" alt="Stylistka SISTERHOOD z małą klientką podczas wydarzenia" loading="lazy" width="600" height="800"></figure><figure class="ob"><img src="__W33__" alt="Stylistka brwi SISTERHOOD przy pracy" loading="lazy" width="600" height="800"></figure><figure class="ob"><img src="__W24__" alt="Zespół SISTERHOOD montuje kwiatową dekorację przed salonem" loading="lazy" width="600" height="800"></figure><figure class="ob"><img src="__W32__" alt="Zespół SISTERHOOD na tle różowego banera" loading="lazy" width="600" height="800"></figure><figure class="ob"><img src="__W21__" alt="Dziewczyny z zespołu SISTERHOOD przy kawie przed wejściem do salonu" loading="lazy" width="600" height="800"></figure><figure class="ob"><img src="__L16__" alt="Wspólne selfie zespołu SISTERHOOD w różowych bluzach" loading="lazy" width="600" height="800"></figure></div>
+  <p class="olab"><span>real life</span><i data-i18n="ol2b">nasze życie poza salonem</i></p>
+  <div class="orb"><figure class="ob"><img src="__L11__" alt="Karaoke na imprezie zespołu SISTERHOOD" loading="lazy" width="640" height="800"></figure><figure class="ob"><img src="__L4__" alt="Zespół SISTERHOOD dekoruje wejście do salonu" loading="lazy" width="640" height="800"></figure><figure class="ob"><img src="__L8__" alt="Urodziny w zespole SISTERHOOD nad morzem" loading="lazy" width="640" height="800"></figure><figure class="ob"><img src="__L1__" alt="Selfie dziewczyn z zespołu SISTERHOOD" loading="lazy" width="640" height="800"></figure><figure class="ob"><img src="__L12__" alt="Hawajska impreza przed salonem SISTERHOOD" loading="lazy" width="640" height="800"></figure><figure class="ob"><img src="__L9__" alt="Zespół SISTERHOOD przed salonem przy kwiatowej dekoracji" loading="lazy" width="640" height="800"></figure><figure class="ob"><img src="__L14__" alt="Wspólny wyjazd zespołu SISTERHOOD w góry" loading="lazy" width="640" height="800"></figure><figure class="ob"><img src="__L6__" alt="Zespół SISTERHOOD na imprezie w salonie" loading="lazy" width="1000" height="602"></figure><figure class="ob"><img src="__L10__" alt="Croissanty w kawiarni SISTERHOOD" loading="lazy" width="640" height="800"></figure><figure class="ob"><img src="__L13__" alt="Dziewczyny z SISTERHOOD na hawajskiej imprezie" loading="lazy" width="640" height="800"></figure><figure class="ob"><img src="__L2__" alt="Zespół SISTERHOOD przed salonem z kwiatami" loading="lazy" width="640" height="800"></figure><figure class="ob"><img src="__L17__" alt="Zespół SISTERHOOD nad morzem o zachodzie słońca" loading="lazy" width="640" height="800"></figure><figure class="ob"><img src="__L7__" alt="Dziewczyny z SISTERHOOD na imprezie w srebrnych dekoracjach" loading="lazy" width="640" height="800"></figure><figure class="ob"><img src="__L5__" alt="Świąteczne spotkanie zespołu SISTERHOOD" loading="lazy" width="640" height="800"></figure><figure class="ob"><img src="__L3__" alt="Dziewczyny z SISTERHOOD z dynią przed salonem" loading="lazy" width="640" height="800"></figure><figure class="ob"><img src="__L15__" alt="Przebieranka na imprezie zespołu SISTERHOOD" loading="lazy" width="640" height="800"></figure></div>
+  <div class="wrap">
     <div class="wmore"><span data-i18n="wMore">więcej naszych prac znajdziesz tutaj</span><a class="btn" href="https://www.instagram.com/sisterhood_bp/" target="_blank" rel="noopener">instagram<i class="arr"></i></a><a class="btn o" href="__BOOKSY__" target="_blank" rel="noopener">booksy<i class="arr"></i></a></div>
   </div>
 </section>
@@ -812,24 +1101,13 @@ body{color:var(--pink)}
   <div class="wrap">
     <div class="frame">
       <div class="row head"><h2>zespół</h2><p data-i18n="pTeam">Wybierz swoją specjalistkę i umów się bezpośrednio w Booksy.</p></div>
-      <div class="row"><div class="tcards"><a class="tc" href="__BOOKSY__/staffer/516720" target="_blank" rel="noopener"><img src="__P1__" alt="Volha Kirychyk, depilacja woskiem" loading="lazy" width="320" height="343"><span class="tn">volha kirychyk</span><span class="tr">depilacja woskiem</span><span class="tg">umów się <i class="arr"></i></span></a><a class="tc" href="__BOOKSY__/staffer/884189" target="_blank" rel="noopener"><img src="__P2__" alt="Julia Wasillewska, przedłużanie włosów, hair art" loading="lazy" width="320" height="343"><span class="tn">julia wasillewska</span><span class="tr">przedłużanie włosów, hair art</span><span class="tg">umów się <i class="arr"></i></span></a><a class="tc" href="__BOOKSY__/staffer/580189" target="_blank" rel="noopener"><img src="__P3__" alt="Yana Moskalenko, stylistka paznokci" loading="lazy" width="320" height="343"><span class="tn">yana moskalenko</span><span class="tr">stylistka paznokci</span><span class="tg">umów się <i class="arr"></i></span></a><a class="tc" href="__BOOKSY__/staffer/865047" target="_blank" rel="noopener"><img src="__P4__" alt="Aksinya Kurylkina, stylistka paznokci" loading="lazy" width="320" height="343"><span class="tn">aksinya kurylkina</span><span class="tr">stylistka paznokci</span><span class="tg">umów się <i class="arr"></i></span></a><a class="tc" href="__BOOKSY__/staffer/510366" target="_blank" rel="noopener"><img src="__P5__" alt="Karolina Murawska, stylistka paznokci" loading="lazy" width="320" height="343"><span class="tn">karolina murawska</span><span class="tr">stylistka paznokci</span><span class="tg">umów się <i class="arr"></i></span></a><a class="tc" href="__BOOKSY__/staffer/766362" target="_blank" rel="noopener"><img src="__P6__" alt="Kasia Wasilewska, stylistka paznokci" loading="lazy" width="320" height="343"><span class="tn">kasia wasilewska</span><span class="tr">stylistka paznokci</span><span class="tg">umów się <i class="arr"></i></span></a><a class="tc" href="__BOOKSY__/staffer/653561" target="_blank" rel="noopener"><img src="__P7__" alt="Tatsiana Yakimovich, makijaż permanentny, brwi i rzęsy" loading="lazy" width="320" height="343"><span class="tn">tatsiana yakimovich</span><span class="tr">makijaż permanentny, brwi i rzęsy</span><span class="tg">umów się <i class="arr"></i></span></a><a class="tc" href="__BOOKSY__/staffer/602634" target="_blank" rel="noopener"><img src="__P8__" alt="Karolina Dzwonnik, masaż, epilacja laserowa" loading="lazy" width="320" height="343"><span class="tn">karolina dzwonnik</span><span class="tr">masaż, epilacja laserowa</span><span class="tg">umów się <i class="arr"></i></span></a><a class="tc" href="__BOOKSY__/staffer/478690" target="_blank" rel="noopener"><img src="__P9__" alt="Darya Kukharchuk, stylistka paznokci" loading="lazy" width="320" height="343"><span class="tn">darya kukharchuk</span><span class="tr">stylistka paznokci</span><span class="tg">umów się <i class="arr"></i></span></a><a class="tc" href="__BOOKSY__/staffer/789062" target="_blank" rel="noopener"><img src="__P10__" alt="Kasia Wladzimiruk, kosmetolog" loading="lazy" width="320" height="343"><span class="tn">kasia wladzimiruk</span><span class="tr">kosmetolog</span><span class="tg">umów się <i class="arr"></i></span></a><a class="tc" href="__BOOKSY__/staffer/861873" target="_blank" rel="noopener"><img src="__P11__" alt="Wiktoria Korniluk, stylistka rzęs" loading="lazy" width="320" height="343"><span class="tn">wiktoria korniluk</span><span class="tr">stylistka rzęs</span><span class="tg">umów się <i class="arr"></i></span></a><a class="tc ill" href="__BOOKSY__/staffer/867498" target="_blank" rel="noopener"><svg class="avs" viewBox="0 0 200 215" aria-hidden="true"><g stroke="#fff" stroke-width="18" stroke-linejoin="round" stroke-linecap="round" fill="#fff"><path d="M52 84c-6-40 20-58 48-58s54 18 48 58c-2 30 8 52 10 78H42c2-26 12-48 10-78z"/><path d="M22 215c0-46 34-66 78-66s78 20 78 66z"/><circle cx="100" cy="84" r="44"/></g><path d="M52 84c-6-40 20-58 48-58s54 18 48 58c-2 30 8 52 10 78H42c2-26 12-48 10-78z" fill="#6B4A3A"/><path d="M22 215c0-46 34-66 78-66s78 20 78 66z" fill="#E4A4BD"/><path d="M82 150c4 12 32 12 36 0v-22H82z" fill="#F6D2C0"/><circle cx="100" cy="86" r="40" fill="#F6D2C0"/><path d="M58 86c-4-36 18-52 42-52s46 16 42 52c-8-18-22-30-42-30s-34 12-42 30z" fill="#6B4A3A"/><circle cx="85" cy="90" r="3.6" fill="#5A5F67"/><circle cx="115" cy="90" r="3.6" fill="#5A5F67"/><path d="M88 105q12 9 24 0" fill="none" stroke="#C97B98" stroke-width="3.5" stroke-linecap="round"/><circle cx="76" cy="101" r="6" fill="#E4A4BD" opacity=".6"/><circle cx="124" cy="101" r="6" fill="#E4A4BD" opacity=".6"/><rect x="126" y="176" width="26" height="4" rx="2" fill="#fff" opacity=".9"/></svg><span class="tn">jowita jańczuk</span><span class="tr">stylistka brwi</span></a><a class="tc ill" href="__BOOKSY__/staffer/841476" target="_blank" rel="noopener"><svg class="avs" viewBox="0 0 200 215" aria-hidden="true"><g stroke="#fff" stroke-width="18" stroke-linejoin="round" stroke-linecap="round" fill="#fff"><path d="M56 86c-6-38 18-54 44-54s50 16 44 54c0 8-88 8-88 0zM78 30a22 20 0 1 1 44 0a22 20 0 1 1-44 0z"/><path d="M22 215c0-46 34-66 78-66s78 20 78 66z"/><circle cx="100" cy="84" r="44"/></g><path d="M56 86c-6-38 18-54 44-54s50 16 44 54c0 8-88 8-88 0zM78 30a22 20 0 1 1 44 0a22 20 0 1 1-44 0z" fill="#E9CF9A"/><path d="M22 215c0-46 34-66 78-66s78 20 78 66z" fill="#E4A4BD"/><path d="M82 150c4 12 32 12 36 0v-22H82z" fill="#F8DCCB"/><circle cx="100" cy="86" r="40" fill="#F8DCCB"/><path d="M58 86c-4-36 18-52 42-52s46 16 42 52c-8-18-22-30-42-30s-34 12-42 30z" fill="#E9CF9A"/><circle cx="85" cy="90" r="3.6" fill="#5A5F67"/><circle cx="115" cy="90" r="3.6" fill="#5A5F67"/><path d="M88 105q12 9 24 0" fill="none" stroke="#C97B98" stroke-width="3.5" stroke-linecap="round"/><circle cx="76" cy="101" r="6" fill="#E4A4BD" opacity=".6"/><circle cx="124" cy="101" r="6" fill="#E4A4BD" opacity=".6"/><rect x="126" y="176" width="26" height="4" rx="2" fill="#fff" opacity=".9"/></svg><span class="tn">kinga siłaczuk</span><span class="tr">fryzjerka, koloryzacja</span></a></div></div>
+      <div class="row"><div class="tcards"><a class="tc" href="__BOOKSY__/staffer/516720" target="_blank" rel="noopener"><img src="__P1__" alt="Volha Kirychyk, depilacja woskiem" loading="lazy" width="320" height="343"><span class="tn">volha kirychyk</span><span class="tr">depilacja woskiem</span><span class="tg">umów się <i class="arr"></i></span></a><a class="tc" href="__BOOKSY__/staffer/884189" target="_blank" rel="noopener"><img src="__P2__" alt="Julia Wasillewska, przedłużanie włosów, hair art" loading="lazy" width="320" height="343"><span class="tn">julia wasillewska</span><span class="tr">przedłużanie włosów, hair art</span><span class="tg">umów się <i class="arr"></i></span></a><a class="tc" href="__BOOKSY__/staffer/580189" target="_blank" rel="noopener"><img src="__P3__" alt="Yana Moskalenko, stylistka paznokci" loading="lazy" width="320" height="343"><span class="tn">yana moskalenko</span><span class="tr">stylistka paznokci</span><span class="tg">umów się <i class="arr"></i></span></a><a class="tc" href="__BOOKSY__/staffer/865047" target="_blank" rel="noopener"><img src="__P4__" alt="Aksinya Kurylkina, stylistka paznokci" loading="lazy" width="320" height="343"><span class="tn">aksinya kurylkina</span><span class="tr">stylistka paznokci</span><span class="tg">umów się <i class="arr"></i></span></a><a class="tc" href="__BOOKSY__/staffer/510366" target="_blank" rel="noopener"><img src="__P5__" alt="Karolina Murawska, stylistka paznokci" loading="lazy" width="320" height="343"><span class="tn">karolina murawska</span><span class="tr">stylistka paznokci</span><span class="tg">umów się <i class="arr"></i></span></a><a class="tc" href="__BOOKSY__/staffer/766362" target="_blank" rel="noopener"><img src="__P6__" alt="Kasia Wasilewska, stylistka paznokci" loading="lazy" width="320" height="343"><span class="tn">kasia wasilewska</span><span class="tr">stylistka paznokci</span><span class="tg">umów się <i class="arr"></i></span></a><a class="tc" href="__BOOKSY__/staffer/653561" target="_blank" rel="noopener"><img src="__P7__" alt="Tatsiana Yakimovich, makijaż permanentny, brwi i rzęsy" loading="lazy" width="320" height="343"><span class="tn">tatsiana yakimovich</span><span class="tr">makijaż permanentny, brwi i rzęsy</span><span class="tg">umów się <i class="arr"></i></span></a><a class="tc" href="__BOOKSY__/staffer/602634" target="_blank" rel="noopener"><img src="__P8__" alt="Karolina Dzwonnik, masaż, epilacja laserowa" loading="lazy" width="320" height="343"><span class="tn">karolina dzwonnik</span><span class="tr">masaż, epilacja laserowa</span><span class="tg">umów się <i class="arr"></i></span></a><a class="tc" href="__BOOKSY__/staffer/478690" target="_blank" rel="noopener"><img src="__P9__" alt="Darya Kukharchuk, stylistka paznokci" loading="lazy" width="320" height="343"><span class="tn">darya kukharchuk</span><span class="tr">stylistka paznokci</span><span class="tg">umów się <i class="arr"></i></span></a><a class="tc" href="__BOOKSY__/staffer/789062" target="_blank" rel="noopener"><img src="__P10__" alt="Kasia Wladzimiruk, kosmetolog" loading="lazy" width="320" height="343"><span class="tn">kasia wladzimiruk</span><span class="tr">kosmetolog</span><span class="tg">umów się <i class="arr"></i></span></a><a class="tc" href="__BOOKSY__/staffer/861873" target="_blank" rel="noopener"><img src="__P11__" alt="Wiktoria Korniluk, stylistka rzęs" loading="lazy" width="320" height="343"><span class="tn">wiktoria korniluk</span><span class="tr">stylistka rzęs</span><span class="tg">umów się <i class="arr"></i></span></a><a class="tc" href="__BOOKSY__/staffer/867498" target="_blank" rel="noopener"><img src="__P12__" alt="Jowita Jańczuk, stylistka rzęs i brwi" loading="lazy" width="320" height="343"><span class="tn">jowita jańczuk</span><span class="tr">stylistka rzęs i brwi</span></a><a class="tc ill" href="__BOOKSY__/staffer/841476" target="_blank" rel="noopener"><svg class="avs" viewBox="0 0 200 215" aria-hidden="true"><g stroke="#fff" stroke-width="18" stroke-linejoin="round" stroke-linecap="round" fill="#fff"><path d="M56 86c-6-38 18-54 44-54s50 16 44 54c0 8-88 8-88 0zM78 30a22 20 0 1 1 44 0a22 20 0 1 1-44 0z"/><path d="M22 215c0-46 34-66 78-66s78 20 78 66z"/><circle cx="100" cy="84" r="44"/></g><path d="M56 86c-6-38 18-54 44-54s50 16 44 54c0 8-88 8-88 0zM78 30a22 20 0 1 1 44 0a22 20 0 1 1-44 0z" fill="#E9CF9A"/><path d="M22 215c0-46 34-66 78-66s78 20 78 66z" fill="#E4A4BD"/><path d="M82 150c4 12 32 12 36 0v-22H82z" fill="#F8DCCB"/><circle cx="100" cy="86" r="40" fill="#F8DCCB"/><path d="M58 86c-4-36 18-52 42-52s46 16 42 52c-8-18-22-30-42-30s-34 12-42 30z" fill="#E9CF9A"/><circle cx="85" cy="90" r="3.6" fill="#5A5F67"/><circle cx="115" cy="90" r="3.6" fill="#5A5F67"/><path d="M88 105q12 9 24 0" fill="none" stroke="#C97B98" stroke-width="3.5" stroke-linecap="round"/><circle cx="76" cy="101" r="6" fill="#E4A4BD" opacity=".6"/><circle cx="124" cy="101" r="6" fill="#E4A4BD" opacity=".6"/><rect x="126" y="176" width="26" height="4" rx="2" fill="#fff" opacity=".9"/></svg><span class="tn">kinga siłaczuk</span><span class="tr">fryzjerka, koloryzacja</span></a></div></div>
       <div class="row" style="padding:0;border-bottom:0"><div class="names" id="names" style="border-left:0;border-top:0;margin-right:-1px"></div></div>
     </div>
   </div>
 </section>
 
-<section class="comm" id="community" aria-labelledby="commH">
-  <div class="tick" aria-hidden="true"><div><span>real life · real team · sisterhood community · real life · real team · sisterhood community · real life · real team · sisterhood community · </span><span>real life · real team · sisterhood community · real life · real team · sisterhood community · real life · real team · sisterhood community · </span></div></div>
-  <div class="wrap">
-    <div class="chead">
-      <div><span class="rl">real life</span><h2 id="commH">sisterhood community</h2></div>
-      <div><p data-i18n="pComm">Sisterhood to nie tylko praca. Tak wygląda nasze życie poza salonem: imprezy, wyjazdy i wspólne chwile.</p><span class="tag">#sisterhoodcommunity</span></div>
-    </div>
-    </div>
-  <div class="cgrid"><figure class="cg pop"><img src="__L11__" alt="Karaoke na imprezie zespołu SISTERHOOD" loading="lazy" width="640" height="800"></figure><figure class="cg pop"><img src="__L4__" alt="Zespół SISTERHOOD dekoruje wejście do salonu" loading="lazy" width="640" height="800"></figure><figure class="cg pop"><img src="__L8__" alt="Urodziny w zespole SISTERHOOD nad morzem" loading="lazy" width="640" height="800"></figure><figure class="cg pop"><img src="__L1__" alt="Selfie dziewczyn z zespołu SISTERHOOD" loading="lazy" width="640" height="800"></figure><figure class="cg pop"><img src="__L12__" alt="Hawajska impreza przed salonem SISTERHOOD" loading="lazy" width="640" height="800"></figure><figure class="cg pop"><img src="__L9__" alt="Zespół SISTERHOOD przed salonem przy kwiatowej dekoracji" loading="lazy" width="640" height="800"></figure><figure class="cg pop"><img src="__L14__" alt="Wspólny wyjazd zespołu SISTERHOOD w góry" loading="lazy" width="640" height="800"></figure><figure class="cg pop"><img src="__L6__" alt="Zespół SISTERHOOD na imprezie w salonie" loading="lazy" width="1000" height="602"></figure><figure class="cg pop"><img src="__L10__" alt="Croissanty w kawiarni SISTERHOOD" loading="lazy" width="640" height="800"></figure><figure class="cg pop"><img src="__L13__" alt="Dziewczyny z SISTERHOOD na hawajskiej imprezie" loading="lazy" width="640" height="800"></figure><figure class="cg pop"><img src="__L2__" alt="Zespół SISTERHOOD przed salonem z kwiatami" loading="lazy" width="640" height="800"></figure><figure class="cg pop"><img src="__L17__" alt="Zespół SISTERHOOD nad morzem o zachodzie słońca" loading="lazy" width="640" height="800"></figure><figure class="cg pop"><img src="__L7__" alt="Dziewczyny z SISTERHOOD na imprezie w srebrnych dekoracjach" loading="lazy" width="640" height="800"></figure><figure class="cg pop"><img src="__L5__" alt="Świąteczne spotkanie zespołu SISTERHOOD" loading="lazy" width="640" height="800"></figure><figure class="cg pop"><img src="__L3__" alt="Dziewczyny z SISTERHOOD z dynią przed salonem" loading="lazy" width="640" height="800"></figure><figure class="cg pop"><img src="__L15__" alt="Przebieranka na imprezie zespołu SISTERHOOD" loading="lazy" width="640" height="800"></figure></div>
-  <div class="wrap">
-  </div>
-</section>
+
 
 <section class="sec" id="club">
   <div class="wrap">
@@ -901,6 +1179,31 @@ body{color:var(--pink)}
 </section>
 
 
+<section class="szk" id="szkolenia" aria-labelledby="szkH">
+  <div class="wrap">
+    <div class="szh"><span class="rl" data-i18n="sCap">szkolenia</span><h2 id="szkH" data-i18n="sH">ucz się z nami</h2><p data-i18n="sP">Uczymy tego, co same robimy na co dzień. O terminy, program i cenę zapytaj w recepcji albo napisz do nas na Instagramie.</p></div>
+    <div class="szc">
+      <article class="sz"><b>01</b><h3 data-i18n="s1h">brwi</h3><p data-i18n="s1p">Stylizacja brwi od podstaw: dobór kształtu do twarzy, regulacja, koloryzacja i laminacja.</p></article>
+      <article class="sz"><b>02</b><h3 data-i18n="s2h">rzęsy</h3><p data-i18n="s2p">Przedłużanie rzęs: od klasycznej metody 1:1 po objętości, dobór efektu do oka i bezpieczna aplikacja.</p></article>
+      <article class="sz"><b>03</b><h3 data-i18n="s3h">laminacja rzęs</h3><p data-i18n="s3p">Laminacja i botoks rzęs krok po kroku: podkręcenie, koloryzacja i pielęgnacja naturalnych rzęs.</p></article>
+    </div>
+    <div class="szb"><a class="btn" href="tel:+48797909555"><span data-i18n="sB1">zadzwoń do recepcji</span><em>797 909 555</em></a><a class="btn" href="https://www.instagram.com/sisterhood_bp/" target="_blank" rel="noopener"><span data-i18n="jB">napisz do nas na instagramie</span><i class="arr"></i></a></div>
+  </div>
+</section>
+
+<section class="job" id="praca" aria-labelledby="jobH">
+  <div class="wrap jobin">
+    <div class="jl"><span class="rl" data-i18n="jCap">praca w sisterhood</span><h2 id="jobH" data-i18n="jH">pracuj z nami</h2>
+      <div class="jch"><span data-i18n="j1">świetne warunki</span><span data-i18n="j2">wygodny grafik</span><span data-i18n="j3">zgrany zespół</span></div></div>
+    <div class="jr">
+      <p class="jq" data-i18n="jQ">czym się zajmujesz?</p>
+      <div class="jro" role="group" aria-label="Wybierz specjalizację"><button type="button" data-k="n" aria-pressed="true" data-i18n="jr1">paznokcie</button><button type="button" data-k="l" aria-pressed="false" data-i18n="jr2">rzęsy i brwi</button><button type="button" data-k="h" aria-pressed="false" data-i18n="jr3">włosy</button><button type="button" data-k="o" aria-pressed="false" data-i18n="jr4">coś innego</button></div>
+      <div class="jcard"><p id="jmsg" aria-live="polite">Szukamy stylistek paznokci. Napisz, pokaż swoje prace i poznajmy się.</p>
+        <a class="btn" href="https://www.instagram.com/sisterhood_bp/" target="_blank" rel="noopener"><span data-i18n="jB">napisz do nas na instagramie</span><i class="arr"></i></a></div>
+    </div>
+  </div>
+</section>
+
 <section class="band sec">
   <div class="wrap">
     <div class="tiles"><a class="tile soc" href="__BOOKSY__" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><span class="tl"><b data-i18n="tBook">Rezerwuj online</b><small>booksy · 4.9</small></span><i class="arr"></i></a><a class="tile soc" href="https://www.instagram.com/sisterhood_bp/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="4.5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".9" fill="currentColor" stroke="none"/></svg><span class="tl"><b>Instagram</b><small>@sisterhood_bp</small></span><i class="arr"></i></a><a class="tile soc" href="https://www.facebook.com/sisterhoodbp" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M13.2 20.4v-7h2.4l.4-2.8h-2.8V8.9c0-.8.3-1.4 1.4-1.4H16V5.1a17 17 0 0 0-2.2-.1c-2.2 0-3.6 1.3-3.6 3.7v1.9H7.9v2.8h2.3v7"/></svg><span class="tl"><b>Facebook</b><small>/sisterhoodbp</small></span><i class="arr"></i></a></div>
@@ -924,7 +1227,7 @@ body{color:var(--pink)}
 <hr class="chrome-line">
 <footer>
   <div class="wrap">
-    <nav aria-label="Stopka"><a href="#polityka-prywatnosci">Polityka prywatności</a><a href="#o-nas">O nas</a><a href="#uslugi">Usługi</a><a href="#kontakt">Szkolenia</a><a href="#kontakt">Praca u nas</a></nav>
+    <nav aria-label="Stopka"><a href="#polityka-prywatnosci">Polityka prywatności</a><a href="#o-nas">O nas</a><a href="#uslugi">Usługi</a><a href="#szkolenia">Szkolenia</a><a href="#praca">Praca u nas</a></nav>
     <span>SISTERHOOD · NIP 5372693568</span>
   </div>
 </footer>
@@ -945,7 +1248,7 @@ body{color:var(--pink)}
 (function(){
 var B="__BOOKSY__";
 var CATS=[["Paznokcie","Manicure hybrydowy, japoński, przedłużanie, laminacja, pedicure."],["Rzęsy","Przedłużanie 1:1 do 6:1, efekty niestandardowe, laminacja i botoks."],["Brwi","Regulacja, koloryzacja, laminacja, rozjaśnianie. Total look z rzęsami."],["Fryzjer i koloryzacja","Strzyżenie, balayage, air touch, total blond, rekonstrukcja Kemon."],["Przedłużanie włosów","Zagęszczenie i pełna objętość, korekty, konsultacja."],["Depilacja, laser i wosk","Epilacja laserowa dla kobiet i mężczyzn, pakiety, wosk."],["Masaż","Klasyczny, relaksacyjny, leczniczy, gorące kamienie, kobido."],["Makijaż permanentny","Brwi, usta, kreska. Naturalny efekt i korekty."],["Kosmetologia","Oczyszczanie wodorowe, peelingi, mezoterapia, trychologia."]];
-var CM=[[2,3,4,5,8],[10,6],[6,11],[12],[1],[0,7],[7],[6],[9]];
+var CM=[[2,3,4,5,8],[10,11,6],[6,11],[12],[1],[0,7],[7],[6],[9]];
 var TC=[].slice.call(document.querySelectorAll('#zespol .tc'));
 document.getElementById('cats').innerHTML=CATS.map(function(c,i){return '<div class="cat"><a class="catl" href="'+B+'" target="_blank" rel="noopener"><span class="n">'+String(i+1).padStart(2,"0")+'</span><h3>'+c[0]+'</h3><p>'+c[1]+'</p><span class="b"><i class="arr"></i></span></a><div class="cms">'+CM[i].map(function(k){var t=TC[k];if(!t)return '';var v=t.querySelector('img,svg').cloneNode(true);v.removeAttribute('loading');v.setAttribute('class','ms');var nm=t.querySelector('.tn').textContent;if(v.tagName==='IMG')v.alt='';return '<a class="cm" href="'+t.getAttribute('href')+'" target="_blank" rel="noopener" aria-label="'+nm+', Booksy">'+v.outerHTML+'<span>'+nm.split(' ')[0]+'</span></a>'}).join('')+'</div></div>'}).join('');
 var zs=document.getElementById('zespol');if(zs)zs.remove();
@@ -997,7 +1300,7 @@ function size(){var d=Math.min(window.devicePixelRatio||1,1.5),w=Math.round(cv.c
 var vis=true;if('IntersectionObserver' in window)new IntersectionObserver(function(e){vis=e[0].isIntersecting}).observe(cv);
 function frame(t){if(vis){size();gl.uniform2f(ur,cv.width,cv.height);gl.uniform1f(ut,t/1000);gl.uniform2f(um,window.__shx||.5,window.__shy||.5);gl.drawArrays(gl.TRIANGLE_STRIP,0,4);}if(!rm)requestAnimationFrame(frame);}
 frame(0);})();
-var UA={hCat2:"послуги і команда",wMore:"більше наших робіт шукай тут",cbH:"знижки &amp; лояльність",lcH:"печатки",lcP:"Твоя цифрова картка в застосунку Booksy. Печатки нараховуються автоматично після кожного візиту.",lc1:"10 печаток",lc2:"послуга в подарунок",lc3:"записуєшся на візит у застосунку Booksy",lc4:"за візит від 120 zł отримуєш 1 печатку",lc5:"10 печаток і забираєш послугу в подарунок",lc6:"Картка дійсна 6 місяців від останнього візиту. Нагорода не поєднується з іншими акціями; за дорожчу послугу доплачуєш різницю.",bbP:"Поповни свій рахунок, а ми додамо бонус від салону. Ти отримуєш більше на всі послуги, якими хочеш скористатись.",bb1:"вносиш",bb2:"бонус від салону",bb3:"до використання",bb4:"термін дії",bb5:"8 місяців від покупки",bb6:"діє на",bb7:"усі послуги в салоні",bb8:"Запитай на рецепції про деталі й активуй свій beauty balance.",fO:"відгуки",fD:"щодня",aLead:"Ми з вами вже понад три роки. Дружна команда дівчат, які люблять те, що роблять. Ми стараємось, розвиваємось і щодня викладаємось на повну, щоб ти виходила від нас з усмішкою.",fY:"роки разом",wMas:"масаж",wNail:"нігті",hWork:"Наші роботи",pWork:"Результати, з якими від нас виходять клієнтки. Без фільтрів, просто з крісла.",wHair:"волосся",rMore:"читати повністю",rSum:"1345 з 1373 відгуків на 5 зірок у Booksy",mGo:"відкрити в картах",pc1:"вся команда в зборі.",pc2:"караоке-вечір.",pc3:"прикрашаємо вхід до осені.",pc4:"день народження біля моря.",pc5:"рожевий дрес-код.",pc6:"гавайська вечірка біля салону.",pc7:"наш квітковий вхід.",pc8:"спільна поїздка в гори.",pc9:"вечірка після роботи.",pc10:"ранок у нашій кав'ярні.",pc11:"самі усмішки.",pc12:"квіти на новий сезон.",pc13:"захід сонця разом.",pc14:"срібний вечір.",pc15:"свята в команді.",pc16:"сезон гарбузів.",pc17:"день перевтілень.",pComm:"Sisterhood це не лише робота. Так виглядає наше життя поза салоном: вечірки, поїздки і спільні моменти.",f0:"усе",f1:"у салоні",f2:"вечірки",f3:"поїздки",cIg:"більше real life в інстаграмі",n1:"Про нас",n2:"Послуги",n3:"Команда",n4:"Контакт",book:"Записатися",book2:"записатися",lead:"салон краси і кав'ярня. кава під час кожної процедури.",hCat:"послуги",pCat:"Натисни на послугу або одразу обери свою майстриню. Ціни й вільні терміни дивись у Booksy.",hAbout:"про sisterhood",hLife:"наше життя",pLife:"Sisterhood це не лише салон. Це ми, разом, у будні й на свята.",rCap:"онлайн-запис · booksy",rH:"запишись на візит",rP:"Обери послугу, спеціалістку і час. Це займе хвилину.",rB:"записатися в booksy",aBig:"місце, де краса зустрічає <em>турботу.</em>",x1h:"момент для тебе",x1p:"Догляд це більше, ніж процедура. Сповільнись, видихни й відчуй турботу.",x2h:"все в одному місці",x2p:"Нігті, вії, брови, волосся, шкіра й тіло. Понад 150 послуг під одним дахом.",x3h:"кава під час процедури",x3p:"Під час візиту запрошуємо на каву speciality або матчу з нашої кав'ярні.",a1:"Це місце передусім про тебе.",a2:"Ми віримо, що догляд це більше, ніж процедура. Це момент тільки для тебе, коли можна сповільнитись, видихнути й відчути турботу.",a3:"В одному місці подбаєш про нігті, вії, брови, волосся, шкіру й тіло. А під час візиту запрошуємо на каву speciality або матчу з нашої кав'ярні.",hRev:"Що кажуть наші клієнтки",allRev:"Усі відгуки",pTeam:"Обери свою спеціалістку і запишись напряму в Booksy.",pClub:"Ми дбаємо про тих, хто з нами. Знижки не сумуються, обираєш найвигіднішу.",hFaq:"Питання",hContact:"Де нас знайти",nav:"Маршрут",tBook:"Запис онлайн",b1:"Записатися",b2:"Подзвонити"};
+var UA={sCap:"навчання",sH:"вчися з нами",sP:"Вчимо того, що самі робимо щодня. Про дати, програму й ціну запитай на рецепції або напиши нам в Instagram.",s1h:"брови",s1p:"Стилізація брів з нуля: підбір форми до обличчя, корекція, фарбування і ламінування.",s2h:"вії",s2p:"Нарощування вій: від класичної техніки 1:1 до об'ємів, підбір ефекту до ока і безпечна аплікація.",s3h:"ламінування вій",s3p:"Ламінування і ботокс вій крок за кроком: підкручення, фарбування і догляд за натуральними віями.",sB1:"подзвони на рецепцію",jQ:"чим ти займаєшся?",jr1:"нігті",jr2:"вії та брови",jr3:"волосся",jr4:"щось інше",ol1:"у салоні",ol1b:"наші роботи і будні",ol2b:"наше життя поза салоном",phTag:"роботи · процес · салон",rStk:"клік, і ти в booksy",jCap:"робота в sisterhood",jH:"працюй з нами",jP:"Ми завжди шукаємо майстринь манікюру, вій і волосся. Робиш щось інше? Напиши, чим хочеш у нас займатись, і разом знайдемо для цього місце.",j1:"класні умови",j2:"зручний графік",j3:"дружна команда",jB:"напиши нам в інстаграм",rAlt:"зручніше інакше? запишемо тебе також через:",rTel:"телефон",hCat2:"послуги і команда",wMore:"більше наших робіт шукай тут",cbH:"знижки &amp; лояльність",lcH:"печатки",lcP:"Твоя цифрова картка в застосунку Booksy. Печатки нараховуються автоматично після кожного візиту.",lc1:"10 печаток",lc2:"послуга в подарунок",lc3:"записуєшся на візит у застосунку Booksy",lc4:"за візит від 120 zł отримуєш 1 печатку",lc5:"10 печаток і забираєш послугу в подарунок",lc6:"Картка дійсна 6 місяців від останнього візиту. Нагорода не поєднується з іншими акціями; за дорожчу послугу доплачуєш різницю.",bbP:"Поповни свій рахунок, а ми додамо бонус від салону. Ти отримуєш більше на всі послуги, якими хочеш скористатись.",bb1:"вносиш",bb2:"бонус від салону",bb3:"до використання",bb4:"термін дії",bb5:"8 місяців від покупки",bb6:"діє на",bb7:"усі послуги в салоні",bb8:"Запитай на рецепції про деталі й активуй свій beauty balance.",fO:"відгуки",fD:"щодня",aLead:"Ми тут для тебе вже понад три роки. Приходь, розкажи, чого тобі хочеться, а ми вислухаємо і зробимо все, щоб тобі було в нас добре. Ми любимо те, що робимо, постійно вчимося й розвиваємося, а до кожного візиту ставимося з душею.",fY:"роки разом",wMas:"масаж",wNail:"нігті",hWork:"фототека",pWork:"Наші роботи і закулісся щоденної роботи в салоні. Без фільтрів, просто з крісла.",wHair:"волосся",rMore:"читати повністю",rSum:"1345 з 1373 відгуків на 5 зірок у Booksy",mGo:"відкрити в картах",pc1:"вся команда в зборі.",pc2:"караоке-вечір.",pc3:"прикрашаємо вхід до осені.",pc4:"день народження біля моря.",pc5:"рожевий дрес-код.",pc6:"гавайська вечірка біля салону.",pc7:"наш квітковий вхід.",pc8:"спільна поїздка в гори.",pc9:"вечірка після роботи.",pc10:"ранок у нашій кав'ярні.",pc11:"самі усмішки.",pc12:"квіти на новий сезон.",pc13:"захід сонця разом.",pc14:"срібний вечір.",pc15:"свята в команді.",pc16:"сезон гарбузів.",pc17:"день перевтілень.",pComm:"Sisterhood це не лише робота. Так виглядає наше життя поза салоном: вечірки, поїздки і спільні моменти.",f0:"усе",f1:"у салоні",f2:"вечірки",f3:"поїздки",cIg:"більше real life в інстаграмі",n1:"Про нас",n2:"Послуги",n3:"Команда",n4:"Контакт",book:"Записатися",book2:"записатися",lead:"салон краси і кав'ярня. кава під час кожної процедури.",hCat:"послуги",pCat:"Обери послугу або одразу свою майстриню. Клік перенесе тебе в Booksy, де видно ціни й вільні терміни.",hAbout:"про sisterhood",hLife:"наше життя",pLife:"Sisterhood це не лише салон. Це ми, разом, у будні й на свята.",rCap:"онлайн-запис · booksy",rH:"запишись на візит",rP:"Обери послугу, спеціалістку і час. Це займе хвилину.",rB:"записатися в booksy",aBig:"місце, де краса зустрічає <em>турботу.</em>",x1h:"момент для тебе",x1p:"Догляд це більше, ніж процедура. Сповільнись, видихни й відчуй турботу.",x2h:"все в одному місці",x2p:"Нігті, вії, брови, волосся, шкіра й тіло. Понад 150 послуг під одним дахом.",x3h:"кава під час процедури",x3p:"Під час візиту запрошуємо на каву speciality або матчу з нашої кав'ярні.",a1:"Це місце передусім про тебе.",a2:"Ми віримо, що догляд це більше, ніж процедура. Це момент тільки для тебе, коли можна сповільнитись, видихнути й відчути турботу.",a3:"В одному місці подбаєш про нігті, вії, брови, волосся, шкіру й тіло. А під час візиту запрошуємо на каву speciality або матчу з нашої кав'ярні.",hRev:"Що кажуть наші клієнтки",allRev:"Усі відгуки",pTeam:"Обери свою спеціалістку і запишись напряму в Booksy.",pClub:"Ми дбаємо про тих, хто з нами. Знижки не сумуються, обираєш найвигіднішу.",hFaq:"Питання",hContact:"Де нас знайти",nav:"Маршрут",tBook:"Запис онлайн",b1:"Записатися",b2:"Подзвонити"};
 var nodes=document.querySelectorAll('[data-i18n]'),PL={};nodes.forEach(function(n){PL[n.dataset.i18n]=PL[n.dataset.i18n]||n.innerHTML});
 var bp=document.getElementById('l-pl'),bu=document.getElementById('l-ua');
 function lang(l){nodes.forEach(function(n){var k=n.dataset.i18n;n.innerHTML=(l==='ua'&&UA[k])?UA[k]:PL[k]});bp.setAttribute('aria-pressed',l==='pl');bu.setAttribute('aria-pressed',l==='ua');document.documentElement.lang=l==='ua'?'uk':'pl';try{localStorage.setItem('sh-lang',l)}catch(e){}}
@@ -1012,6 +1315,27 @@ r.querySelectorAll('.rc').forEach(function(c){var q=c.querySelector('blockquote'
 m.addEventListener('click',function(){var o=c.classList.toggle('open');var uk=document.documentElement.lang==='uk';m.textContent=o?(uk?'згорнути':'zwiń'):(uk?'читати повністю':'czytaj całość')})})})();</script>
 <script>(function(){var ps=document.querySelectorAll('.pop');if(!ps.length||!('IntersectionObserver' in window))return;document.documentElement.classList.add('anim');
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.15});
-ps.forEach(function(p,i){p.style.setProperty('--d',p.classList.contains('cg')?[].indexOf.call(p.parentNode.children,p)%8:i%4);io.observe(p)})})();</script>
+ps.forEach(function(p,i){p.style.setProperty('--d',(p.classList.contains('cg')||p.classList.contains('dk'))?[].indexOf.call(p.parentNode.children,p)%8:i%4);io.observe(p)})})();</script>
 <script>(function(){document.querySelectorAll('.mqt-off').forEach(function(t){[].slice.call(t.children).forEach(function(c){var n=c.cloneNode(true);n.setAttribute('aria-hidden','true');t.appendChild(n)})})})();</script>
 <script>(function(){var c=document.getElementById('cats');if(!c)return;var st=function(d){var w=c.querySelector('.cat');c.scrollBy({left:d*((w?w.offsetWidth:330)+14),behavior:'smooth'})};var a=document.getElementById('cPrev'),b=document.getElementById('cNext');if(a)a.onclick=function(){st(-1)};if(b)b.onclick=function(){st(1)}})();</script>
+<script>(function(){if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;io.unobserve(e.target);var el=e.target,n=parseFloat(el.dataset.n),f=+el.dataset.f||0,sf=el.dataset.s||'',t0=null;
+function st(t){if(!t0)t0=t;var p=Math.min((t-t0)/1400,1),v=n*(1-Math.pow(1-p,3));el.textContent=v.toFixed(f)+sf;if(p<1)requestAnimationFrame(st)}requestAnimationFrame(st)})},{threshold:.6});
+document.querySelectorAll('[data-n]').forEach(function(el){io.observe(el)})})();</script>
+<script>(function(){var rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+document.querySelectorAll('.orb').forEach(function(o){var it=[].slice.call(o.querySelectorAll('.ob')),n=it.length,dir=+o.dataset.dir||1,base=.12*dir,ang=0,spd=base,tgt=base,last=0,vis=true,hv=null;
+if('IntersectionObserver' in window)new IntersectionObserver(function(e){vis=e[0].isIntersecting}).observe(o);
+it.forEach(function(f){f.addEventListener('pointerenter',function(){hv=f;tgt=0});f.addEventListener('pointerleave',function(){if(hv===f)hv=null;tgt=base});f.addEventListener('click',function(){hv=hv===f?null:f;tgt=hv?0:base})});
+function draw(){var w=o.clientWidth,h=o.clientHeight,R=Math.min(w*.44,560),T=h*.2;
+for(var i=0;i<n;i++){var a=ang+i/n*6.28318,x=Math.sin(a)*R,z=Math.cos(a),y=z*T,sc=(.42+.63*(z+1)/2)*(it[i]===hv?1.55:1);
+var s=it[i].style;s.transform='translate(-50%,-50%) translate3d('+x.toFixed(1)+'px,'+y.toFixed(1)+'px,0) scale('+sc.toFixed(3)+')';s.zIndex=it[i]===hv?2000:Math.round(500+z*400)}}
+function fr(t){var dt=Math.min((t-last)/1000,.05);last=t;if(vis){spd+=(tgt-spd)*.05;ang+=spd*dt;draw()}requestAnimationFrame(fr)}
+draw();if(!rm)requestAnimationFrame(fr);window.addEventListener('resize',draw)})})();</script>
+<script>(function(){if(matchMedia('(prefers-reduced-motion:reduce)').matches||!('IntersectionObserver' in window))return;var h=document.documentElement;h.classList.add('intro');
+var t0=Date.now(),go=function(){setTimeout(function(){h.classList.add('ready')},Math.max(0,1200-(Date.now()-t0)))};if(document.readyState==='complete')go();else window.addEventListener('load',go);setTimeout(function(){h.classList.add('ready')},3500);
+var rs=[].slice.call(document.querySelectorAll('#view-home>section>.wrap,#view-home>section>.rgrid,#view-home>section>.orb'));rs.forEach(function(el){el.classList.add('rv')});function ck(){var H=innerHeight;rs=rs.filter(function(el){if(el.getBoundingClientRect().top<H*.94){el.classList.add('in');return false}return true})}addEventListener('scroll',ck,{passive:true});addEventListener('resize',ck);ck();setInterval(ck,600)})();</script>
+<script>(function(){var M={pl:{n:"Szukamy stylistek paznokci. Napisz, pokaż swoje prace i poznajmy się.",l:"Szukamy stylistek rzęs i brwi. Napisz, pokaż swoje prace i poznajmy się.",h:"Szukamy fryzjerek i stylistek włosów. Napisz, pokaż swoje prace i poznajmy się.",o:"Robisz coś innego? Napisz, co chcesz u nas robić, a razem znajdziemy na to miejsce."},uk:{n:"Шукаємо майстринь манікюру. Напиши, покажи свої роботи, і познайомимось.",l:"Шукаємо майстринь вій та брів. Напиши, покажи свої роботи, і познайомимось.",h:"Шукаємо перукарок і стилісток волосся. Напиши, покажи свої роботи, і познайомимось.",o:"Робиш щось інше? Напиши, чим хочеш у нас займатись, і разом знайдемо для цього місце."}};
+var bs=document.querySelectorAll('.jro button'),m=document.getElementById('jmsg'),cur='n';if(!m)return;
+function set(){var L=document.documentElement.lang==='uk'?'uk':'pl';m.textContent=M[L][cur];m.classList.remove('sw');void m.offsetWidth;m.classList.add('sw')}
+bs.forEach(function(b){b.addEventListener('click',function(){cur=b.dataset.k;bs.forEach(function(x){x.setAttribute('aria-pressed',x===b)});set()})});
+['l-pl','l-ua'].forEach(function(id){var e=document.getElementById(id);if(e)e.addEventListener('click',function(){setTimeout(set,0)})});if(document.documentElement.lang==='uk')set()})();</script>
