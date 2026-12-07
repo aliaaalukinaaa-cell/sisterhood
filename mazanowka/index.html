@@ -21,7 +21,7 @@
 <style>
 /* Wzór: moodboard (run wild / rozmyte zdjęcie z hasłem / szara karta z narożnymi etykietami / każda chwila + taśma filmowa / naklejka / save the date).
    Kolor: tylko marchewkowy zamiast czerwieni. Biel, jasna szarość, czarno-białe zdjęcia. */
-:root{--white:#fff;--grey:#e9e8e6;--ink:#1a1a1a;--soft:#6f6f6f;--line:#d8d6d2;--c:#e2621b;--cl:#f2a679}
+:root{--white:#fff;--grey:#e9e8e6;--ink:#1a1a1a;--soft:#6f6f6f;--line:#d8d6d2;--c:#9e3a26;--cl:#c48a78}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:60px}
 body{margin:0;background:var(--white);color:var(--ink);font:17px/1.65 "EB Garamond",Georgia,serif;overflow-x:clip}
@@ -62,7 +62,7 @@ header{position:sticky;top:0;z-index:20;background:#ffffffee;backdrop-filter:blu
 /* 2 · rozmyte zdjęcie + hasło */
 .blur{position:relative;min-height:min(92vh,820px);display:grid;place-items:center;overflow:hidden;background:#d9cfc4}
 .blur img{position:absolute;inset:-30px;width:calc(100% + 60px);height:calc(100% + 60px);max-width:none;object-fit:cover;object-position:50% 62%;filter:blur(5px) saturate(.75) brightness(1.05)}
-.blur::after{content:"";position:absolute;inset:0;background:#f4ede633}
+.blur::after{content:"";position:absolute;inset:0;background:#f6f0eb80}
 .blur h2{position:relative;z-index:1;font:500 clamp(22px,3.4vw,44px)/1.1 Inter,Helvetica,Arial,sans-serif;text-transform:uppercase;color:var(--c);text-align:justify;text-align-last:justify;width:min(84vw,760px);letter-spacing:.01em}
 @media(max-width:700px){.blur h2{text-align:left;text-align-last:left;font-size:26px}}
 .blur .lab{position:absolute;bottom:34px;left:0;right:0;text-align:center;z-index:1;color:var(--c)}
@@ -118,13 +118,55 @@ dialog button{position:fixed;width:46px;height:46px;border:0;background:none;fon
 .lbx{top:14px;right:14px}.lbp{left:10px;top:50%}.lbn{right:10px;top:50%}
 
 /* 6 · save the date */
-.std{background:var(--grey);text-align:center}
-.std .script{font-size:clamp(80px,12vw,180px);display:inline-block;transform:rotate(-5deg);margin-bottom:30px}
-.std input{width:min(100%,260px);font:400 18px "Courier Prime",monospace;border:0;border-bottom:1.5px solid var(--ink);background:transparent;padding:8px 0;min-height:46px;text-align:center;color:var(--ink);border-radius:0}
-.std input:focus{outline:none;border-color:var(--c)}
-.out{max-width:520px;margin:30px auto 0;min-height:130px}
-.out p{margin:0 0 .3em}
-.out a{color:var(--c)}
+.std{background:var(--grey)}
+.std .script{font-size:clamp(80px,12vw,180px);display:block;text-align:center;transform:rotate(-5deg);margin-bottom:clamp(30px,5vw,60px)}
+.std .grid{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(30px,6vw,90px);align-items:start}
+.cal .yr{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px}
+.cal .yr b{font:400 26px "Courier Prime",monospace}
+.cal .yr button,.cal .months button,.cal .days button{border:0;background:none;color:inherit;cursor:pointer;padding:0}
+.cal .yr button{width:44px;height:44px;font:400 22px Inter,sans-serif;color:var(--c)}
+.cal .yr button:disabled{opacity:.25;cursor:default}
+.months{display:grid;grid-template-columns:repeat(6,1fr);border-top:1px solid var(--ink);border-bottom:1px solid #c5c3bf;margin-bottom:18px}
+.months button{padding:12px 0 10px!important;font:700 11px Inter,sans-serif!important;letter-spacing:.08em;text-transform:uppercase;color:var(--soft)!important;position:relative}
+.months button:hover{color:var(--ink)!important}
+.months button[aria-pressed=true]{color:var(--c)!important}
+.months button[aria-pressed=true]::after{content:"";position:absolute;left:22%;right:22%;bottom:4px;height:1.5px;background:var(--c)}
+.months button:disabled{opacity:.3;cursor:default}
+.wd,.days{display:grid;grid-template-columns:repeat(7,1fr);text-align:center}
+.wd span{font:700 10.5px Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--soft);padding:6px 0}
+.wd span:nth-child(n+6){color:var(--c)}
+.days button{position:relative;aspect-ratio:1;font:400 17px "Courier Prime",monospace;display:grid;place-items:center}
+.days button::before{content:"";position:absolute;inset:12%;border:1.5px solid var(--c);border-radius:50% 46% 54% 48%/48% 54% 46% 52%;transform:scale(.4) rotate(-20deg);opacity:0;transition:transform .35s cubic-bezier(.3,1.6,.5,1),opacity .2s}
+.days button:hover::before{opacity:.45;transform:scale(1) rotate(-8deg)}
+.days button[aria-pressed=true]{color:#fff}
+.days button[aria-pressed=true]::before{opacity:1;background:var(--c);transform:scale(1) rotate(-8deg)}
+.days button.we{color:var(--c)}.days button.we[aria-pressed=true]{color:#fff}
+.days button:disabled{color:#b9b7b3;cursor:default}.days button:disabled::before{display:none}
+.days span{position:relative}
+.hint{margin-top:14px;color:var(--soft);font-size:15px}
+.inv{position:relative;background:#fff;padding:clamp(28px,4vw,46px) clamp(24px,3.5vw,40px);transform:rotate(1.5deg);min-height:460px;display:flex;flex-direction:column;gap:18px;transition:transform .5s}
+.inv.pop{animation:pop .55s cubic-bezier(.3,1.5,.5,1)}
+@keyframes pop{0%{transform:rotate(1.5deg) scale(.96)}60%{transform:rotate(-1deg) scale(1.02)}100%{transform:rotate(1.5deg)}}
+.inv .corner{display:flex;justify-content:space-between}
+.inv .s2{font-family:"Ms Madi",cursive;color:var(--c);font-size:54px;line-height:.8;transform:rotate(-6deg);margin:6px 0 0}
+.inv .big{font:500 clamp(40px,5vw,62px)/1 Inter,Helvetica,Arial,sans-serif;letter-spacing:-.01em;color:var(--c);margin:0}
+.inv .big small{display:block;font-size:.32em;letter-spacing:.08em;text-transform:uppercase;margin-top:12px;color:var(--ink)}
+.inv .count{font:400 15px "Courier Prime",monospace;text-transform:uppercase;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:10px 0;display:flex;justify-content:space-between;gap:10px}
+.inv .count b{font-weight:400;color:var(--c)}
+.inv ul{list-style:none;margin:0;padding:0;font-size:16px}
+.inv li{padding:3px 0}
+.inv li::before{content:"— ";color:var(--c)}
+.guests{display:grid;gap:6px}
+.guests .lab{display:flex;justify-content:space-between;color:var(--soft);font-weight:500}
+.guests output{color:var(--c);font:400 15px "Courier Prime",monospace}
+.guests input{appearance:none;-webkit-appearance:none;width:100%;height:24px;background:transparent;border:0;padding:0;min-height:0}
+.guests input::-webkit-slider-runnable-track{height:1.5px;background:var(--ink)}
+.guests input::-moz-range-track{height:1.5px;background:var(--ink)}
+.guests input::-webkit-slider-thumb{-webkit-appearance:none;width:18px;height:18px;border-radius:50%;background:var(--c);margin-top:-8px;cursor:grab}
+.guests input::-moz-range-thumb{width:18px;height:18px;border:0;border-radius:50%;background:var(--c);cursor:grab}
+.inv .go{align-self:flex-start;margin-top:auto}
+.inv .empty{margin:auto 0;color:var(--soft)}
+@media(max-width:860px){.std .grid{grid-template-columns:1fr}.inv{transform:none;min-height:0}}
 
 /* kontakt */
 .cgrid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(36px,7vw,110px)}
@@ -250,8 +292,16 @@ footer a{text-decoration:none}
 
 <section class="sec std" id="termin">
  <h2 class="script rv">save the date</h2>
- <div class="rv"><label><span class="lab" style="display:block;margin-bottom:8px">Wasza data</span><input type="date" id="sd"></label></div>
- <div class="out type" id="out" aria-live="polite"></div>
+ <div class="in grid">
+  <div class="cal rv" aria-label="Wybierzcie datę wesela">
+   <div class="yr"><button type="button" id="yprev" aria-label="Poprzedni rok">←</button><b id="ylab"></b><button type="button" id="ynext" aria-label="Następny rok">→</button></div>
+   <div class="months" id="months" role="group" aria-label="Miesiąc"></div>
+   <div class="wd" aria-hidden="true"><span>pn</span><span>wt</span><span>śr</span><span>cz</span><span>pt</span><span>sb</span><span>nd</span></div>
+   <div class="days" id="days" role="group" aria-label="Dzień"></div>
+   <p class="hint">Kliknijcie dzień — wolny termin potwierdzimy e-mailem razem z ofertą.</p>
+  </div>
+  <div class="inv rv" id="inv" aria-live="polite"></div>
+ </div>
 </section>
 
 <section class="sec" id="kontakt">
@@ -324,18 +374,45 @@ lb.addEventListener('click',e=>{if(e.target===lb)lb.close()});
 lb.addEventListener('keydown',e=>{if(e.key==='ArrowRight')show(cur+1);if(e.key==='ArrowLeft')show(cur-1)});
 
 const now=new Date(),pad=n=>String(n).padStart(2,'0'),today=`${now.getFullYear()}-${pad(now.getMonth()+1)}-${pad(now.getDate())}`;
-const sd=$('sd'),out=$('out'),fdate=$('f-date');sd.min=today;fdate.min=today;
+const fdate=$('f-date'),fguests=$('f-guests');fdate.min=today;
 const DAYS=['niedziela','poniedziałek','wtorek','środa','czwartek','piątek','sobota'];
 const MON=['stycznia','lutego','marca','kwietnia','maja','czerwca','lipca','sierpnia','września','października','listopada','grudnia'];
-const SEASON=['zimowa, kameralna stodoła','zimowa, kameralna stodoła','stodoła pełna świec','wiosna budzi ogród','kwitnący ogród','najdłuższe dni w roku','lato na łące, ognisko do rana','złote światło, ciepłe noce','babie lato w ogrodzie','jesień w złocie','jesienna, nastrojowa stodoła','zimowa, kameralna stodoła'];
-const draw=v=>{
- if(!v){out.innerHTML='<p class="soft">Wybierzcie datę — pokażemy, jak może wyglądać Wasz weekend.</p>';return}
- const [y,m,d]=v.split('-').map(Number),dt=new Date(y,m-1,d),days=Math.round((dt-new Date(now.getFullYear(),now.getMonth(),now.getDate()))/864e5);
- if(isNaN(days))return;if(days<0){out.innerHTML='<p>Ta data już minęła.</p>';return}
- out.innerHTML=`<p>${DAYS[dt.getDay()]}, ${d} ${MON[m-1]} ${y}</p><p>do Waszego dnia: ${days} dni</p><p>${SEASON[m-1]}</p><p>noclegi: ${m>=5&&m<=9?'dom + kampówki, 23 miejsca':'dom, 15 miejsc'}</p><p style="margin-top:18px"><a href="#kontakt" id="sdgo">zapytajcie o ten termin →</a></p>`;
- $('sdgo').addEventListener('click',()=>{fdate.value=v});
+const MS=['sty','lut','mar','kwi','maj','cze','lip','sie','wrz','paź','lis','gru'];
+const SEASON=['zimowa, kameralna stodoła','zimowa, kameralna stodoła','stodoła pełna świec','wiosna budzi ogród','kwitnący ogród, ciepłe wieczory','najdłuższe dni w roku','lato na łące, ognisko do rana','złote światło, ciepłe noce','babie lato w ogrodzie','jesień w złocie i brązie','jesienna, nastrojowa stodoła','zimowa, kameralna stodoła'];
+const t0=new Date(now.getFullYear(),now.getMonth(),now.getDate());
+let cy=now.getFullYear()+(now.getMonth()>=10?1:0),cm=now.getMonth()>=10?5:Math.max(now.getMonth(),5),sel=null,guests=100;
+if(cy===now.getFullYear()&&cm<now.getMonth())cm=now.getMonth();
+const monthsEl=$('months'),daysEl=$('days'),inv=$('inv');
+const drawCal=()=>{
+ $('ylab').textContent=cy;$('yprev').disabled=cy<=now.getFullYear();$('ynext').disabled=cy>=now.getFullYear()+3;
+ monthsEl.innerHTML=MS.map((m,i)=>`<button type="button" data-m="${i}" aria-pressed="${i===cm}" ${cy===now.getFullYear()&&i<now.getMonth()?'disabled':''}>${m}</button>`).join('');
+ const first=(new Date(cy,cm,1).getDay()+6)%7,n=new Date(cy,cm+1,0).getDate();let h='';
+ for(let i=0;i<first;i++)h+='<span></span>';
+ for(let d=1;d<=n;d++){const dt=new Date(cy,cm,d),k=`${cy}-${pad(cm+1)}-${pad(d)}`,wd=dt.getDay();
+  h+=`<button type="button" data-d="${k}" class="${wd===0||wd===6?'we':''}" aria-pressed="${sel===k}" aria-label="${d} ${MON[cm]} ${cy}, ${DAYS[wd]}" ${dt<=t0?'disabled':''}><span>${d}</span></button>`}
+ daysEl.innerHTML=h;
 };
-sd.addEventListener('change',()=>draw(sd.value));draw('');
+const drawInv=pop=>{
+ if(!sel){inv.innerHTML=`<div class="corner lab"><span>Stodoła Mazanówka</span><span>Zaproszenie</span></div><p class="s2">wasz dzień</p><p class="empty">Wybierzcie w kalendarzu dzień — tutaj powstanie Wasze „save the date”: dzień tygodnia, ile dni zostało, pora roku i noclegi dla gości.</p>`;return}
+ const [y,m,d]=sel.split('-').map(Number),dt=new Date(y,m-1,d),days=Math.round((dt-t0)/864e5),wd=dt.getDay(),camp=m>=5&&m<=9;
+ const wk=Math.floor(days/7);
+ inv.innerHTML=`<div class="corner lab"><span>Stodoła Mazanówka</span><span>${DAYS[wd]}</span></div>
+ <p class="s2">save the date</p>
+ <p class="big">${pad(d)} · ${pad(m)} · ${String(y).slice(2)}<small>${d} ${MON[m-1]} ${y}</small></p>
+ <div class="count"><span>do Waszego dnia</span><b><span id="cnt">0</span> dni</b></div>
+ <ul><li>${SEASON[m-1]}</li><li>noclegi: ${camp?'dom + kampówki na łące, 23 miejsca':'Dom Dziadka Staśka, 15 miejsc'}</li>${wd===6?'<li>sobota — zapytajcie też o poprawiny</li>':''}${m===5||m===9?'<li>chłodniejszy wieczór? parasole grzewcze</li>':''}${wk>=1?`<li>to jeszcze ${wk} ${wk===1?'tydzień':wk<5?'tygodnie':'tygodni'} na przygotowania</li>`:''}</ul>
+ <label class="guests"><span class="lab"><span>Liczba gości</span><output id="gout">${guests}</output></span><input type="range" id="gr" min="20" max="150" step="5" value="${guests}"></label>
+ <a class="send go" href="#kontakt" id="sdgo">Zapytajcie o ten termin →</a>`;
+ const c=$('cnt');if(reduce||!pop){c.textContent=days}else{const st=performance.now();const tick=t=>{const p=Math.min(1,(t-st)/700);c.textContent=Math.round(days*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(tick)};requestAnimationFrame(tick)}
+ $('gr').addEventListener('input',e=>{guests=+e.target.value;$('gout').textContent=guests+(guests>=150?' (max)':'')});
+ $('sdgo').addEventListener('click',()=>{fdate.value=sel;fguests.value=guests});
+ if(pop&&!reduce){inv.classList.remove('pop');void inv.offsetWidth;inv.classList.add('pop')}
+};
+monthsEl.addEventListener('click',e=>{const b=e.target.closest('button');if(b&&!b.disabled){cm=+b.dataset.m;drawCal()}});
+daysEl.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.disabled)return;sel=b.dataset.d;drawCal();drawInv(true);daysEl.querySelector(`[data-d="${sel}"]`).focus()});
+$('yprev').addEventListener('click',()=>{cy--;if(cy===now.getFullYear()&&cm<now.getMonth())cm=now.getMonth();drawCal()});
+$('ynext').addEventListener('click',()=>{cy++;drawCal()});
+drawCal();drawInv(false);
 
 const form=$('form'),ok=$('ok');
 form.addEventListener('submit',e=>{
