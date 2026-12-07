@@ -51,7 +51,7 @@ header{position:sticky;top:0;z-index:20;background:#ffffffee;backdrop-filter:blu
 /* 1 · run wild */
 .cover{position:relative;max-width:1180px;margin:0 auto;padding:clamp(40px,7vw,90px) max(6vw,20px) clamp(60px,8vw,110px)}
 .cover .photo{width:min(78%,880px);margin-left:auto}
-.cover .photo img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:50% 38%}
+.cover .photo img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:50% 62%}
 .cover .script{position:absolute;left:max(3vw,10px);top:clamp(150px,20vw,260px);font-size:clamp(90px,12vw,180px);line-height:.7;transform:rotate(-58deg);transform-origin:center;z-index:2;white-space:nowrap}
 .cover .script span{display:block;padding-left:.35em}
 .cover .txt{width:min(78%,880px);margin:clamp(30px,4vw,52px) 0 0 auto;display:grid;grid-template-columns:1fr 1fr;gap:28px;font-size:15.5px}
@@ -73,6 +73,8 @@ header{position:sticky;top:0;z-index:20;background:#ffffffee;backdrop-filter:blu
 .card .t{top:28px}.card .b{bottom:28px}
 .card .in{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,90px);align-items:center}
 .card .quote{font:400 clamp(16px,1.6vw,19px)/1.45 Inter,Helvetica,Arial,sans-serif;color:var(--c)}
+.card .quote{font-size:clamp(15px,1.35vw,17px)!important}
+.card .motto{font-family:"Courier Prime",monospace;text-transform:uppercase;font-size:14px;color:var(--ink);margin-top:1.6em}
 .card .quote .lab{display:block;text-align:right;margin-top:20px;color:var(--c)}
 .card img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 60%}
 @media(max-width:800px){.card .in{grid-template-columns:1fr}}
@@ -239,7 +241,7 @@ footer a{text-decoration:none}
 <main id="start">
 <section class="cover">
  <span class="script" aria-hidden="true">run<span>wild</span></span>
- <figure class="photo" style="margin-top:0;margin-bottom:0"><img class="bw" src="img/para-toast.webp" alt="Para Młoda wznosi toast w stodole, na tle starych drewnianych desek" width="1067" height="1600" fetchpriority="high"></figure>
+ <figure class="photo" style="margin-top:0;margin-bottom:0"><img class="bw" src="img/para-auto.webp" alt="Para Młoda przytula się przy turkusowym maluchu na tle zbóż" width="1067" height="1600" fetchpriority="high"></figure>
  <div class="txt">
   <h1>Stodoła Mazanówka — wesele w stodole, wśród lasów i łąk. Stodoła, ogród i noclegi na wyłączność dla 150 gości.</h1>
   <p class="soft">Ślub w plenerze pod starymi drzewami, przyjęcie pod kryształowymi żyrandolami, tańce do rana i poranek na łące.</p>
@@ -255,12 +257,14 @@ footer a{text-decoration:none}
 </section>
 
 <section class="card" id="historia">
- <div class="corner t lab"><span>Historia</span><span>Od dziadka Staśka</span></div>
+ <div class="corner t lab"><span>Nasza historia</span><span>Od dziadka Staśka</span></div>
  <div class="in rv">
   <div class="quote">
-   <p>Najpierw był dziadek Stasiek i jego gospodarstwo w Mazanówce, w gminie Tuczna. Dookoła las, łąki i cisza. Dziś w starej stodole świętują pary i rodziny, a w jego domu nocują goście.</p>
-   <p>Na miejscu jest z Wami nasz koordynator, a po przyjęciu to my sprzątamy — Wy zabieracie tylko wspomnienia.</p>
-   <span class="lab">Stodoła Mazanówka</span>
+   <p>Najpierw był dziadek Stasiek. I stodoła, w której przez lata było siano, a potem już nic. Drewno pociemniało, trawa podeszła pod same wrota. Przez szpary w deskach wchodziło światło i kładło się na klepisku wąskimi pasami. Nie zaglądał tu nikt poza wiatrem.</p>
+   <p>Potem było ich dwoje. Szukali miejsca na własny ślub i nigdzie nie poczuli, że to jest to. Wrócili do Mazanówki pod wieczór i otworzyli wrota. W środku był kurz, zapach starego drewna i cisza, której nie ma w mieście. Stali chwilę i zobaczyli to, czego jeszcze nie było widać: długie stoły na klepisku, żarówki pod belkami, muzykę, która wychodzi przez otwarte wrota i rozchodzi się po polach aż do lasu.</p>
+   <p>Tamtymi dwojgiem byliśmy my. Nasza historia zaczęła się tutaj. Od tamtej pory narodziło się tu wiele miłosnych historii i wiele szczęśliwych chwil. Mamy nadzieję, że Wy zaczniecie tu pisać swoją.</p>
+   <p class="motto">„Są miejsca, które trzeba zobaczyć, i takie, które się czuje: zapachem starego drewna, ciepłem żarówek i ciszą, jaka zostaje po ostatnim tańcu. Właśnie w takim miejscu chce się przeżyć swój najpiękniejszy dzień”</p>
+   <span class="lab">Napisz z nami swoją historię</span>
   </div>
   <img class="bw" src="img/pianino.webp" alt="Pianista przy białym fortepianie w stodole, obok kwiaty" width="1067" height="1600" loading="lazy">
  </div>
