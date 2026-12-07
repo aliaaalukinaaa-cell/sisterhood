@@ -91,8 +91,18 @@ header{position:sticky;top:0;z-index:20;background:#ffffffee;backdrop-filter:blu
 
 /* 5 · naklejka */
 .sticker{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(36px,7vw,110px);align-items:center}
-.stk{position:relative;width:100%;padding:16px;border:2.5px solid var(--c);border-radius:46% 54% 40% 60%/12% 10% 14% 12%;transform:rotate(-2deg);max-width:440px;margin:0 auto}
-.stk img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:40% 48% 34% 52%/10% 8% 12% 10%}
+.deck{position:relative;display:grid;width:100%;max-width:430px;margin:0 auto}
+.deck figure{grid-area:1/1;position:relative;margin:0;background:#fff;padding:14px 14px 0;box-shadow:0 1px 0 #00000014,0 14px 30px -18px #00000040;cursor:pointer;transition:transform .7s cubic-bezier(.3,1.2,.4,1),opacity .5s;transform-origin:50% 90%}
+.deck figure img{width:100%;aspect-ratio:4/4.3;object-fit:cover;filter:grayscale(1) contrast(1.05);transition:filter .6s}
+.deck figure[data-p="0"] img{filter:none}
+.deck figcaption{display:flex;justify-content:space-between;gap:10px;padding:14px 2px 16px;font:400 13.5px "Courier Prime",monospace;text-transform:uppercase}
+.deck figcaption b{font-weight:400;color:var(--c)}
+.deck figure:not([data-p="0"]) figcaption{visibility:hidden}
+.deck figure.out{transform:translateX(-115%) rotate(-14deg)!important;opacity:0}
+.deck .tape{position:absolute;top:-12px;left:50%;width:96px;height:26px;margin-left:-48px;background:#e9e8e6cc;transform:rotate(-3deg);z-index:2}
+.dnav{display:flex;justify-content:space-between;align-items:center;max-width:430px;margin:26px auto 0}
+.dnav button{border:0;background:none;cursor:pointer;color:var(--c);font:700 11px Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:10px 0}
+.dnav span{font:400 14px "Courier Prime",monospace;color:var(--soft)}
 .sticker .script{font-size:clamp(64px,8vw,110px);display:block;transform:rotate(-6deg);margin-bottom:40px}
 .rooms{list-style:none;margin:20px 0 0;padding:0}
 .rooms li{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid var(--line)}
@@ -268,7 +278,10 @@ footer a{text-decoration:none}
 
 <section class="sec" id="noclegi">
  <div class="in sticker">
-  <div class="stk rv"><img class="bw" src="img/kampowka-ognisko.webp" alt="Drewniana kampówka wśród drzew, przed nią ognisko z ławami z bali" width="1067" height="1600" loading="lazy"></div>
+  <div class="rv">
+   <div class="deck" id="deck" tabindex="0" aria-label="Noclegi — zdjęcia, kliknijcie, aby zobaczyć kolejne" aria-live="polite"></div>
+   <div class="dnav"><button type="button" id="dprev">← wstecz</button><span id="dcnt">01 / 06</span><button type="button" id="dnext">dalej →</button></div>
+  </div>
   <div class="rv">
    <h2 class="script">dobranoc</h2>
    <p class="soft">Goście śpią kilka kroków od stodoły. Pościel i ręczniki czekają na miejscu.</p>
@@ -339,6 +352,7 @@ footer a{text-decoration:none}
 
 <script>
 {
+const PAD=n=>String(n).padStart(2,'0');
 const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const $=id=>document.getElementById(id);
@@ -373,6 +387,16 @@ $('lbx').addEventListener('click',()=>lb.close());$('lbp').addEventListener('cli
 lb.addEventListener('click',e=>{if(e.target===lb)lb.close()});
 lb.addEventListener('keydown',e=>{if(e.key==='ArrowRight')show(cur+1);if(e.key==='ArrowLeft')show(cur-1)});
 
+
+const stay=[['kampowka-ognisko','Kampówka i ognisko','maj–wrz'],['kampowki-trzy','Kampówki na łące','4 × 2'],['pokoj-makrama','Pokój z makramą','dom'],['pokoj-zielona-narzuta','Pokój dwuosobowy','dom'],['pokoj-zelazne-lozko','Pokój z kutym łóżkiem','dom'],['okno','Poranek w Domu Dziadka','dobranoc']];
+const deck=$('deck');let top=0;
+deck.innerHTML=stay.map(([f,c,t],i)=>`<figure data-i="${i}">${i===0?'<span class="tape"></span>':''}<img src="img/${f}-s.webp" alt="${c}" loading="lazy"><figcaption><span>${c}</span><b>${t}</b></figcaption></figure>`).join('');
+const cards=[...deck.children];
+const lay=()=>{cards.forEach((el,i)=>{const p=(i-top+cards.length)%cards.length;el.dataset.p=p;el.style.zIndex=cards.length-p;const r=[-2,4,-5,3,-3,5][i]*(p?1:.5);el.style.transform=`translate(${p*6}px,${p*4}px) rotate(${r}deg)`;el.style.opacity=p>3?0:1;el.setAttribute('aria-hidden',p!==0)});$('dcnt').textContent=`${PAD(top+1)} / ${PAD(cards.length)}`};
+const go=d=>{if(d>0&&!reduce){const el=cards[top];el.classList.add('out');setTimeout(()=>el.classList.remove('out'),380);setTimeout(()=>{top=(top+1)%cards.length;lay()},220)}else{top=(top+d+cards.length)%cards.length;lay()}};
+deck.addEventListener('click',()=>go(1));$('dnext').addEventListener('click',()=>go(1));$('dprev').addEventListener('click',()=>go(-1));
+deck.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='Enter'||e.key===' '){e.preventDefault();go(1)}if(e.key==='ArrowLeft'){e.preventDefault();go(-1)}});
+lay();
 const now=new Date(),pad=n=>String(n).padStart(2,'0'),today=`${now.getFullYear()}-${pad(now.getMonth()+1)}-${pad(now.getDate())}`;
 const fdate=$('f-date'),fguests=$('f-guests');fdate.min=today;
 const DAYS=['niedziela','poniedziałek','wtorek','środa','czwartek','piątek','sobota'];
