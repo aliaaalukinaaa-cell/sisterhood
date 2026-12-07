@@ -21,7 +21,7 @@
 <style>
 /* Wzór: moodboard (run wild / rozmyte zdjęcie z hasłem / szara karta z narożnymi etykietami / każda chwila + taśma filmowa / naklejka / save the date).
    Kolor: tylko marchewkowy zamiast czerwieni. Biel, jasna szarość, czarno-białe zdjęcia. */
-:root{--white:#fff;--grey:#e9e8e6;--ink:#1a1a1a;--soft:#6f6f6f;--line:#d8d6d2;--c:#9e3a26;--cl:#c48a78}
+:root{--white:#fff;--grey:#e9e8e6;--ink:#1a1a1a;--soft:#6f6f6f;--line:#d8d6d2;--c:#c4541c;--cl:#e3a283}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:60px}
 body{margin:0;background:var(--white);color:var(--ink);font:17px/1.65 "EB Garamond",Georgia,serif;overflow-x:clip}
@@ -76,6 +76,7 @@ header{position:sticky;top:0;z-index:20;background:#ffffffee;backdrop-filter:blu
 .card .quote{font-size:clamp(15px,1.35vw,17px)!important}
 .card .motto{font-family:"Courier Prime",monospace;text-transform:uppercase;font-size:14px;color:var(--ink);margin-top:1.6em}
 .card .quote .lab{display:block;text-align:right;margin-top:20px;color:var(--c)}
+.card.solo .in{grid-template-columns:minmax(0,820px);justify-content:center}
 .card img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 60%}
 @media(max-width:800px){.card .in{grid-template-columns:1fr}}
 
@@ -256,7 +257,7 @@ footer a{text-decoration:none}
  <span class="lab">Stodoła · Ogród · Noclegi</span>
 </section>
 
-<section class="card" id="historia">
+<section class="card solo" id="historia">
  <div class="corner t lab"><span>Nasza historia</span><span>Od dziadka Staśka</span></div>
  <div class="in rv">
   <div class="quote">
@@ -266,7 +267,6 @@ footer a{text-decoration:none}
    <p class="motto">„Są miejsca, które trzeba zobaczyć, i takie, które się czuje: zapachem starego drewna, ciepłem żarówek i ciszą, jaka zostaje po ostatnim tańcu. Właśnie w takim miejscu chce się przeżyć swój najpiękniejszy dzień”</p>
    <span class="lab">Napisz z nami swoją historię</span>
   </div>
-  <img class="bw" src="img/pianino.webp" alt="Pianista przy białym fortepianie w stodole, obok kwiaty" width="1067" height="1600" loading="lazy">
  </div>
  <div class="corner b lab"><span>Mazanówka</span><span>Lubelskie</span></div>
 </section>
