@@ -13,7 +13,7 @@
 <meta property="og:title" content="Stodoła Mazanówka — wesela i przyjęcia w stodole">
 <meta property="og:description" content="Klimatyczna stodoła wśród lasów i łąk pod Białą Podlaską. Wesela, chrzciny, jubileusze, eventy. Noclegi dla 15 gości.">
 <meta property="og:url" content="https://stodolamazanowka.pl/">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"EventVenue","name":"Stodoła Mazanówka","url":"https://stodolamazanowka.pl/","telephone":"+48515249488","email":"kontakt@stodolamazanowka.pl","address":{"@type":"PostalAddress","streetAddress":"Mazanówka 13","postalCode":"21-523","addressLocality":"Mazanówka","addressRegion":"lubelskie","addressCountry":"PL"},"geo":{"@type":"GeoCoordinates","latitude":51.82,"longitude":23.38},"sameAs":["https://www.instagram.com/stodola.mazanowka/","https://www.facebook.com/stodolamazanowka/"],"amenityFeature":[{"@type":"LocationFeatureSpecification","name":"Bezpłatny parking","value":true},{"@type":"LocationFeatureSpecification","name":"Noclegi","value":true}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"EventVenue","name":"Stodoła Mazanówka","maximumAttendeeCapacity":150,"url":"https://stodolamazanowka.pl/","telephone":"+48515249488","email":"kontakt@stodolamazanowka.pl","address":{"@type":"PostalAddress","streetAddress":"Mazanówka 13","postalCode":"21-523","addressLocality":"Mazanówka","addressRegion":"lubelskie","addressCountry":"PL"},"geo":{"@type":"GeoCoordinates","latitude":51.82,"longitude":23.38},"sameAs":["https://www.instagram.com/stodola.mazanowka/","https://www.facebook.com/stodolamazanowka/"],"amenityFeature":[{"@type":"LocationFeatureSpecification","name":"Bezpłatny parking","value":true},{"@type":"LocationFeatureSpecification","name":"Noclegi","value":true}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
@@ -326,7 +326,7 @@ const art={
  event:'<rect width="300" height="150" fill="#22362a"/><path d="M60 150V70l90-40 90 40v80z" fill="#3a5434"/><circle cx="150" cy="95" r="34" fill="#ffd88a" opacity=".25"/><path d="M140 100a12 12 0 1 0 6 10V70l20 6v10l-14-4" fill="#ffe3a0"/><g fill="#ffe7a8"><circle cx="80" cy="64" r="2.5"/><circle cx="105" cy="54" r="2.5"/><circle cx="195" cy="54" r="2.5"/><circle cx="220" cy="64" r="2.5"/></g>'
 };
 const offers=[
- {a:'wesele',t:'Wesela',p:'Przyjęcie w stodole, ceremonia w plenerze na łące, noc w apartamencie dla Pary Młodej.',l:['wynajem na wyłączność','do ok. 150 gości','noclegi dla gości']},
+ {a:'wesele',t:'Wesela',p:'Przyjęcie w stodole, ceremonia w plenerze na łące, noc w apartamencie dla Pary Młodej.',l:['wynajem na wyłączność','do 150 gości','noclegi dla gości']},
  {a:'rodzina',t:'Chrzciny i komunie',p:'Rodzinny obiad w spokojnym miejscu, gdzie dzieci mają przestrzeń do zabawy na świeżym powietrzu.',l:['kameralne i większe grupy','ogród i łąka wokół']},
  {a:'jubileusz',t:'Urodziny i jubileusze',p:'Osiemnastki, okrągłe rocznice, jubileusze małżeńskie — z dekoracjami według Waszego pomysłu.',l:['własna aranżacja','catering do wyboru']},
  {a:'event',t:'Eventy i koncerty',p:'Spotkania firmowe, warsztaty, koncerty plenerowe. W stodole grała już m.in. Natalia Marczuk.',l:['imprezy integracyjne','wydarzenia kulturalne']}
@@ -335,7 +335,7 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 document.getElementById('cards').innerHTML=offers.map(o=>`<article class="card rv"><svg viewBox="0 0 300 150" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${art[o.a]}</svg><div><h3>${o.t}</h3><p>${o.p}</p><ul>${o.l.map(x=>`<li>${x}</li>`).join('')}</ul></div></article>`).join('');
 
 const faq=[
- ['Ile osób zmieści się w stodole?','Przyjmujemy przyjęcia do ok. 150 gości. Dokładny układ stołów dobieramy do liczby osób i charakteru imprezy.'],
+ ['Ile osób zmieści się w stodole?','Przyjmujemy przyjęcia do 150 gości. Dokładny układ stołów dobieramy do liczby osób i charakteru imprezy.'],
  ['Czy macie własną kuchnię?','Nie — współpracujemy z zewnętrznymi firmami cateringowymi. Na miejscu jest wyposażone zaplecze cateringowe. Chętnie polecimy sprawdzonych partnerów.'],
  ['Czy goście mogą u Was nocować?','Tak. Dom Dziadka Staśka ma 15 miejsc noclegowych w pięciu pokojach oraz apartament dla nowożeńców z prywatną łazienką. Możliwe są 2 dostawki.'],
  ['Czy można obejrzeć stodołę przed rezerwacją?','Oczywiście. Prosimy o wcześniejszy telefon, bo nie zawsze jesteśmy na miejscu: +48 515 249 488.'],
