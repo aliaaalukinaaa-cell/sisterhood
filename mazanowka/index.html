@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Stodoła Mazanówka</title>
-<meta name="description" content="Stodoła Mazanówka — wesela w stodole wśród lasów i łąk pod Białą Podlaską. Stodoła, ogród i noclegi na wyłączność dla 150 gości.">
+<meta name="description" content="Stodoła Mazanówka. Wesela w stodole wśród lasów i łąk pod Białą Podlaską. Stodoła, ogród i noclegi na wyłączność dla 150 gości.">
 <link rel="canonical" href="https://stodolamazanowka.pl/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta name="theme-color" content="#ffffff">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pl_PL">
-<meta property="og:title" content="Stodoła Mazanówka — wesele w stodole, wśród lasów i łąk">
+<meta property="og:title" content="Stodoła Mazanówka: wesele w stodole wśród lasów i łąk">
 <meta property="og:description" content="Stodoła, ogród i noclegi na wyłączność dla 150 gości.">
 <meta property="og:url" content="https://stodolamazanowka.pl/">
 <meta property="og:image" content="https://stodolamazanowka.pl/img/stodola-wnetrze.webp">
@@ -49,23 +49,21 @@ header{position:sticky;top:0;z-index:20;background:#ffffffee;backdrop-filter:blu
 @media(max-width:900px){.nav ul{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:#fff;padding:6px max(6vw,20px) 16px}.nav ul.open{display:flex}.nav ul a{padding:12px 0;font-size:13px}.burger{display:block}}
 
 /* 1 · run wild */
-.cover{position:relative;max-width:1180px;margin:0 auto;padding:clamp(40px,7vw,90px) max(6vw,20px) clamp(60px,8vw,110px)}
-.cover .photo{width:min(78%,880px);margin-left:auto}
-.cover .photo img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:50% 62%}
-.cover .script{position:absolute;left:max(3vw,10px);top:clamp(150px,20vw,260px);font-size:clamp(90px,12vw,180px);line-height:.7;transform:rotate(-58deg);transform-origin:center;z-index:2;white-space:nowrap}
-.cover .script span{display:block;padding-left:.35em}
-.cover .txt{width:min(78%,880px);margin:clamp(30px,4vw,52px) 0 0 auto;display:grid;grid-template-columns:1fr 1fr;gap:28px;font-size:15.5px}
-.cover h1{grid-column:1/-1;font:400 15.5px/1.65 "EB Garamond",serif;color:var(--soft);margin:0}
-.cover .sign{display:flex;justify-content:flex-end;width:min(78%,880px);margin:28px 0 0 auto}
-@media(max-width:700px){.cover .photo,.cover .txt,.cover .sign{width:100%}.cover .txt{grid-template-columns:1fr}.cover .script{position:relative;left:auto;top:auto;display:block;transform:rotate(-8deg);font-size:96px;margin:0 0 -30px 0}.cover .script span{display:inline;padding:0 0 0 .2em}}
-
 /* 2 · rozmyte zdjęcie + hasło */
+.hero{min-height:calc(100svh - 52px)}
+.hero .hwrap{position:relative;z-index:1;text-align:center;padding:60px max(6vw,20px)}
+.brand{margin:0;display:flex;flex-direction:column;align-items:center}
+.brand .script{font-size:clamp(110px,17vw,260px);transform:rotate(-6deg);line-height:.7;margin-bottom:-.08em}
+.brand .word{position:relative;font:500 clamp(30px,6.2vw,92px)/1 Inter,Helvetica,Arial,sans-serif;letter-spacing:.32em;margin-right:-.32em;text-transform:uppercase;color:var(--c)}
+.hero .stmt{font:500 clamp(15px,1.6vw,20px)/1.3 Inter,Helvetica,Arial,sans-serif;text-transform:uppercase;color:var(--c);max-width:560px;margin:clamp(28px,4vw,48px) auto 0;text-align:justify;text-align-last:center;letter-spacing:.02em}
+.hcorner{position:absolute;left:max(6vw,20px);right:max(6vw,20px);bottom:28px;display:flex;justify-content:space-between;gap:12px;z-index:1;color:var(--c)}
+.intro{padding:clamp(60px,8vw,110px) max(6vw,20px)}
+.intro .in{max-width:760px;display:grid;grid-template-columns:1fr 1fr;gap:28px;color:var(--soft);font-size:16px}
+.intro .lab{grid-column:1/-1;justify-self:end;color:var(--ink)}
+@media(max-width:700px){.intro .in{grid-template-columns:1fr}.hcorner{flex-direction:column;align-items:center;text-align:center}.brand .word{letter-spacing:.18em;margin-right:-.18em}}
 .blur{position:relative;min-height:min(92vh,820px);display:grid;place-items:center;overflow:hidden;background:#d9cfc4}
 .blur img{position:absolute;inset:-30px;width:calc(100% + 60px);height:calc(100% + 60px);max-width:none;object-fit:cover;object-position:50% 62%;filter:blur(5px) saturate(.75) brightness(1.05)}
 .blur::after{content:"";position:absolute;inset:0;background:#f6f0eb80}
-.blur h2{position:relative;z-index:1;font:500 clamp(22px,3.4vw,44px)/1.1 Inter,Helvetica,Arial,sans-serif;text-transform:uppercase;color:var(--c);text-align:justify;text-align-last:justify;width:min(84vw,760px);letter-spacing:.01em}
-@media(max-width:700px){.blur h2{text-align:left;text-align-last:left;font-size:26px}}
-.blur .lab{position:absolute;bottom:34px;left:0;right:0;text-align:center;z-index:1;color:var(--c)}
 
 /* 3 · szara karta z narożnymi etykietami */
 .card{position:relative;background:var(--grey);padding:clamp(70px,9vw,120px) max(6vw,20px)}
@@ -147,6 +145,18 @@ dialog button{position:fixed;width:46px;height:46px;border:0;background:none;fon
 .lbx{top:14px;right:14px}.lbp{left:10px;top:50%}.lbn{right:10px;top:50%}
 
 /* 6 · save the date */
+.how .script{font-size:clamp(64px,8vw,110px);display:block;transform:rotate(-6deg);margin-bottom:clamp(40px,6vw,70px)}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--ink)}
+.steps li{border-right:1px solid var(--line)}.steps li:last-child{border-right:0}
+.steps .st{display:block;height:100%;padding:18px 20px 28px;color:inherit;text-decoration:none}
+.steps .lab{display:block;color:var(--c)}
+.steps b{display:block;font:500 clamp(18px,1.8vw,22px)/1.2 Inter,Helvetica,Arial,sans-serif;text-transform:uppercase;margin:34px 0 12px}
+.steps p{margin:0;color:var(--soft);font:15px/1.5 "Courier Prime",monospace}
+.steps a:hover b{color:var(--c)}
+.qa{margin-top:clamp(60px,8vw,100px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:30px}
+.step3{display:block;color:var(--c);margin-bottom:22px}
+@media(max-width:860px){.steps{grid-template-columns:1fr 1fr}.steps li:nth-child(2){border-right:0}.steps li:nth-child(n+3){border-top:1px solid var(--line)}.qa{grid-template-columns:1fr}}
+@media(max-width:480px){.steps{grid-template-columns:1fr}.steps li{border-right:0;border-top:1px solid var(--line)}}
 .std{background:var(--grey)}
 .std .script{font-size:clamp(80px,12vw,180px);display:block;text-align:center;transform:rotate(-5deg);margin-bottom:clamp(30px,5vw,60px)}
 .std .grid{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(30px,6vw,90px);align-items:start}
@@ -184,7 +194,7 @@ dialog button{position:fixed;width:46px;height:46px;border:0;background:none;fon
 .inv .count b{font-weight:400;color:var(--c)}
 .inv ul{list-style:none;margin:0;padding:0;font-size:16px}
 .inv li{padding:3px 0}
-.inv li::before{content:"— ";color:var(--c)}
+.inv li::before{content:"· ";color:var(--c)}
 .guests{display:grid;gap:6px}
 .guests .lab{display:flex;justify-content:space-between;color:var(--soft);font-weight:500}
 .guests output{color:var(--c);font:400 15px "Courier Prime",monospace}
@@ -240,28 +250,28 @@ footer a{text-decoration:none}
  <nav class="nav" aria-label="Nawigacja">
   <a class="lab" href="#start">Stodoła Mazanówka</a>
   <ul id="menu" class="lab">
-   <li><a href="#historia">Historia</a></li><li><a href="#chwila">Wesele</a></li><li><a href="#noclegi">Noclegi</a></li><li><a href="#galeria">Galeria</a></li><li><a href="#termin">Save the date</a></li><li><a href="#kontakt">Kontakt</a></li>
+   <li><a href="#historia">Historia</a></li><li><a href="#chwila">Wesele</a></li><li><a href="#noclegi">Noclegi</a></li><li><a href="#galeria">Galeria</a></li><li><a href="#jak">Jak to działa</a></li><li><a href="#termin">Termin</a></li><li><a href="#kontakt">Kontakt</a></li>
   </ul>
   <button class="burger lab" id="burger" aria-expanded="false" aria-controls="menu">Menu</button>
  </nav>
 </header>
 
 <main id="start">
-<section class="cover">
- <span class="script" aria-hidden="true">run<span>wild</span></span>
- <figure class="photo" style="margin-top:0;margin-bottom:0"><img class="bw" src="img/para-auto.webp" alt="Para Młoda przytula się przy turkusowym maluchu na tle zbóż" width="1067" height="1600" fetchpriority="high"></figure>
- <div class="txt">
-  <h1>Stodoła Mazanówka — wesele w stodole, wśród lasów i łąk. Stodoła, ogród i noclegi na wyłączność dla 150 gości.</h1>
-  <p class="soft">Ślub w plenerze pod starymi drzewami, przyjęcie pod kryształowymi żyrandolami, tańce do rana i poranek na łące.</p>
-  <p class="soft">Jedno wesele w weekend — Wasze. Bez drugiej sali za ścianą, bez obcych gości. Napiszcie, a wyślemy ofertę.</p>
+<section class="blur hero" aria-label="Stodoła Mazanówka">
+ <img src="img/tort.webp" alt="" fetchpriority="high">
+ <div class="hwrap">
+  <h1 class="brand"><span class="script">Stodoła</span><span class="word">Mazanówka</span></h1>
+  <p class="stmt">Bo wesele zaczyna się tam, gdzie wszyscy goście czują się jak u siebie w domu.</p>
  </div>
- <div class="sign"><span class="lab">Mazanówka 13 · gm. Tuczna</span></div>
+ <div class="hcorner lab"><span>Wesela w stodole · 150 gości</span><span>Mazanówka 13 · gm. Tuczna</span></div>
 </section>
 
-<section class="blur" aria-label="O nas">
- <img src="img/tort.webp" alt="" loading="lazy">
- <h2 class="rv">Bo wesele zaczyna się tam, gdzie wszyscy goście czują się jak u siebie w domu.</h2>
- <span class="lab">Stodoła · Ogród · Noclegi</span>
+<section class="intro">
+ <div class="in">
+  <p>Stara stodoła dziadka Staśka, ogród pod starymi drzewami i dom, w którym goście zostają na noc. Wszystko tylko dla Was, wśród lasów i łąk, 40 km od Białej Podlaskiej.</p>
+  <p>Przysięga w ogrodzie, kolacja pod kryształowymi żyrandolami, tańce do białego rana. A rano kawa na łące, z tymi samymi ludźmi. W jeden weekend robimy jedno wesele: Wasze.</p>
+  <span class="lab">Stodoła · Ogród · Noclegi</span>
+ </div>
 </section>
 
 <section class="card story" id="historia">
@@ -286,8 +296,8 @@ footer a{text-decoration:none}
   <div class="fnav"><button type="button" id="fprev" aria-label="Poprzednie">←</button><div class="fbar"><i id="fbar"></i></div><button type="button" id="fnext" aria-label="Następne">→</button></div></div>
   <div class="row rv">
    <div class="type">
-    <p>Tańce w stodole, rozmowy przy ognisku, kawa na beli słomy. A gdy robi się późno — łóżko kilka kroków dalej.</p>
-    <ul class="facts"><li>— 150 gości · stodoła 230 m²</li><li>— taras 100 m² · ślub w plenerze</li><li>— ognisko · strefa chillout · kawiarenka</li><li>— koordynator na miejscu</li></ul>
+    <p>Tańce w stodole, rozmowy przy ognisku, kawa na beli słomy. A kiedy nogi już nie niosą, łóżko czeka kilka kroków dalej.</p>
+    <ul class="facts"><li>150 gości · stodoła 230 m²</li><li>taras 100 m² · ślub w plenerze</li><li>ognisko · strefa chillout · kawiarenka</li><li>koordynator przez cały dzień</li></ul>
    </div>
    <a class="h" href="https://www.instagram.com/stodola.mazanowka/" target="_blank" rel="noopener" style="text-decoration:none">@stodola.mazanowka</a>
   </div>
@@ -297,16 +307,16 @@ footer a{text-decoration:none}
 <section class="sec" id="noclegi">
  <div class="in sticker">
   <div class="rv">
-   <div class="deck" id="deck" tabindex="0" aria-label="Noclegi — zdjęcia, kliknijcie, aby zobaczyć kolejne" aria-live="polite"></div>
+   <div class="deck" id="deck" tabindex="0" aria-label="Noclegi. Zdjęcia, kliknijcie, aby zobaczyć kolejne" aria-live="polite"></div>
    <div class="dnav"><button type="button" id="dprev">← wstecz</button><span id="dcnt">01 / 06</span><button type="button" id="dnext">dalej →</button></div>
   </div>
   <div class="rv">
    <h2 class="script">dobranoc</h2>
-   <p class="soft">Goście śpią kilka kroków od stodoły. Pościel i ręczniki czekają na miejscu.</p>
+   <p class="soft">Nikt nie musi wracać po nocy. Goście śpią kilka kroków od stodoły, a pościel i ręczniki już na nich czekają.</p>
    <ul class="rooms">
-    <li><span>Dom Dziadka Staśka — miejsca</span><b>15</b></li>
+    <li><span>Dom Dziadka Staśka</span><b>15</b></li>
     <li><span>Pokoje i apartament Pary Młodej</span><b>5 + 1</b></li>
-    <li><span>Kampówki na łące (maj–wrzesień)</span><b>4 × 2</b></li>
+    <li><span>Kampówki na łące, od maja do września</span><b>4 × 2</b></li>
     <li><span>Razem</span><b>23</b></li>
    </ul>
   </div>
@@ -321,7 +331,21 @@ footer a{text-decoration:none}
 </section>
 <dialog id="lb" aria-label="Zdjęcie"><button type="button" class="lbx" id="lbx" aria-label="Zamknij">×</button><button type="button" class="lbp" id="lbp" aria-label="Poprzednie">←</button><img id="lbi" alt=""><button type="button" class="lbn" id="lbn" aria-label="Następne">→</button><p id="lbc"></p></dialog>
 
+<section class="sec how" id="jak">
+ <div class="in">
+  <h2 class="script rv">krok po kroku</h2>
+  <ol class="steps rv">
+   <li><div class="st"><span class="lab">01</span><b>Poznajcie nas</b><p>Zdjęcia, historia, noclegi. Wszystko, co ważne, jest na tej stronie.</p></div></li>
+   <li><a class="st" href="#termin"><span class="lab">02</span><b>Wybierzcie dzień</b><p>Zaznaczcie w kalendarzu datę, o której myślicie. To nic nie wiąże.</p></a></li>
+   <li><a class="st" href="#kontakt"><span class="lab">03</span><b>Wyślijcie ankietę</b><p>Data, liczba gości, noclegi. Minuta i gotowe.</p></a></li>
+   <li><div class="st"><span class="lab">04</span><b>Dostaniecie ofertę</b><p>Odpiszemy e-mailem i zaprosimy na spacer po stodole i ogrodzie.</p></div></li>
+  </ol>
+  <div class="qa rv"><span class="lab">Częste pytania</span><div id="faq"></div></div>
+ </div>
+</section>
+
 <section class="sec std" id="termin">
+ <span class="lab step3 rv" style="text-align:center">02 · Termin</span>
  <h2 class="script rv">save the date</h2>
  <div class="in grid">
   <div class="cal rv" aria-label="Wybierzcie datę wesela">
@@ -329,7 +353,7 @@ footer a{text-decoration:none}
    <div class="months" id="months" role="group" aria-label="Miesiąc"></div>
    <div class="wd" aria-hidden="true"><span>pn</span><span>wt</span><span>śr</span><span>cz</span><span>pt</span><span>sb</span><span>nd</span></div>
    <div class="days" id="days" role="group" aria-label="Dzień"></div>
-   <p class="hint">Kliknijcie dzień — wolny termin potwierdzimy e-mailem razem z ofertą.</p>
+   <p class="hint">Kliknijcie dzień. Czy jest wolny, napiszemy Wam razem z ofertą.</p>
   </div>
   <div class="inv rv" id="inv" aria-live="polite"></div>
  </div>
@@ -338,15 +362,15 @@ footer a{text-decoration:none}
 <section class="sec" id="kontakt">
  <div class="in cgrid">
   <div class="rv">
+   <span class="lab step3">03 · Ankieta</span>
    <h2 class="script">napiszcie</h2>
-   <p class="soft">Wszystkie pytania prosimy kierować e-mailem — w odpowiedzi wyślemy ofertę.</p>
+   <p class="soft">Kilka słów o Waszym dniu wystarczy. Odpiszemy e-mailem: sprawdzimy termin i prześlemy ofertę.</p>
    <ul class="info">
     <li><span class="lab">E-mail</span><a href="mailto:kontakt@stodolamazanowka.pl">kontakt@stodolamazanowka.pl</a></li>
     <li><span class="lab">Telefon</span><a href="tel:+48690025685">+48 690 025 685</a></li>
     <li><span class="lab">Adres</span>Mazanówka 13, 21-523, gm. Tuczna</li>
     <li><span class="lab">Instagram · Facebook</span><a href="https://www.instagram.com/stodola.mazanowka/" target="_blank" rel="noopener">@stodola.mazanowka</a> · <a href="https://www.facebook.com/stodolamazanowka/" target="_blank" rel="noopener">/stodolamazanowka</a></li>
    </ul>
-   <div id="faq" style="margin-top:36px"></div>
   </div>
   <form id="form" class="rv" name="zapytanie" method="POST" data-netlify="true" netlify-honeypot="bot" novalidate>
    <input type="hidden" name="form-name" value="zapytanie"><p hidden><label>Nie wypełniaj<input name="bot"></label></p>
@@ -376,11 +400,12 @@ const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const $=id=>document.getElementById(id);
 
 const faq=[
- ['Ilu gości zmieści się na weselu?','Do 150 osób.'],
- ['Ile kosztuje wesele?','Napiszcie na kontakt@stodolamazanowka.pl — prześlemy aktualną ofertę.'],
- ['Czy możemy wziąć własny catering?','Tak, menu wybieracie sami. Sprawdzone firmy chętnie polecimy.'],
- ['Czy można obejrzeć stodołę?','Oczywiście. Napiszcie wcześniej, żeby ktoś na Was czekał.'],
- ['Gdzie jesteście?','Mazanówka 13, gm. Tuczna — ok. 40 km od Białej Podlaskiej. Bezpłatny parking.']
+ ['Ilu gości się zmieści?','Do 150 osób przy stołach w stodole.'],
+ ['Ile kosztuje wesele?','Każde wesele jest trochę inne, dlatego ofertę wysyłamy e-mailem. Wystarczy wypełnić ankietę poniżej albo napisać na kontakt@stodolamazanowka.pl.'],
+ ['Czy goście mogą zostać na noc?','Tak, 23 miejsca: Dom Dziadka Staśka, pokoje z apartamentem dla Pary Młodej, a latem także kampówki na łące.'],
+ ['Czy możemy mieć własny catering?','Tak, menu wybieracie sami. Jeśli chcecie, polecimy sprawdzone firmy.'],
+ ['Czy można przyjechać i wszystko obejrzeć?','Jasne. Dajcie znać wcześniej, a ktoś na Was poczeka i wszystko pokaże.'],
+ ['Jak do Was dojechać?','Mazanówka 13, gm. Tuczna, ok. 40 km od Białej Podlaskiej. Parking jest na miejscu i jest bezpłatny.']
 ];
 $('faq').innerHTML=faq.map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join('');
 
@@ -417,7 +442,7 @@ let fx=null,fs=0;film.addEventListener('pointerdown',e=>{if(e.pointerType!=='mou
 addEventListener('pointermove',e=>{if(fx!==null)film.scrollLeft=fs-(e.clientX-fx)});
 addEventListener('pointerup',()=>{if(fx!==null){fx=null;film.classList.remove('drag')}});
 film.querySelectorAll('img').forEach(i=>i.addEventListener('load',fupd));fupd();
-const stay=[['kampowka-ognisko','Kampówka i ognisko','maj–wrz'],['kampowki-trzy','Kampówki na łące','4 × 2'],['pokoj-makrama','Pokój z makramą','dom'],['pokoj-zielona-narzuta','Pokój dwuosobowy','dom'],['pokoj-zelazne-lozko','Pokój z kutym łóżkiem','dom'],['okno','Poranek w Domu Dziadka','dobranoc']];
+const stay=[['kampowka-ognisko','Kampówka i ognisko','lato'],['kampowki-trzy','Kampówki na łące','4 × 2'],['pokoj-makrama','Pokój z makramą','dom'],['pokoj-zielona-narzuta','Pokój dwuosobowy','dom'],['pokoj-zelazne-lozko','Pokój z kutym łóżkiem','dom'],['okno','Poranek w Domu Dziadka','dobranoc']];
 const deck=$('deck');let top=0;
 deck.innerHTML=stay.map(([f,c,t],i)=>`<figure data-i="${i}">${i===0?'<span class="tape"></span>':''}<img src="img/${f}-s.webp" alt="${c}" loading="lazy"><figcaption><span>${c}</span><b>${t}</b></figcaption></figure>`).join('');
 const cards=[...deck.children];
@@ -446,14 +471,14 @@ const drawCal=()=>{
  daysEl.innerHTML=h;
 };
 const drawInv=pop=>{
- if(!sel){inv.innerHTML=`<div class="corner lab"><span>Stodoła Mazanówka</span><span>Zaproszenie</span></div><p class="s2">wasz dzień</p><p class="empty">Wybierzcie w kalendarzu dzień — tutaj powstanie Wasze „save the date”: dzień tygodnia, ile dni zostało, pora roku i noclegi dla gości.</p>`;return}
+ if(!sel){inv.innerHTML=`<div class="corner lab"><span>Stodoła Mazanówka</span><span>Zaproszenie</span></div><p class="s2">wasz dzień</p><p class="empty">Wybierzcie w kalendarzu dzień, a tutaj powstanie Wasze „save the date”: dzień tygodnia, ile dni zostało do ślubu, pora roku i noclegi dla gości.</p>`;return}
  const [y,m,d]=sel.split('-').map(Number),dt=new Date(y,m-1,d),days=Math.round((dt-t0)/864e5),wd=dt.getDay(),camp=m>=5&&m<=9;
  const wk=Math.floor(days/7);
  inv.innerHTML=`<div class="corner lab"><span>Stodoła Mazanówka</span><span>${DAYS[wd]}</span></div>
  <p class="s2">save the date</p>
  <p class="big">${pad(d)} · ${pad(m)} · ${String(y).slice(2)}<small>${d} ${MON[m-1]} ${y}</small></p>
  <div class="count"><span>do Waszego dnia</span><b><span id="cnt">0</span> dni</b></div>
- <ul><li>${SEASON[m-1]}</li><li>noclegi: ${camp?'dom + kampówki na łące, 23 miejsca':'Dom Dziadka Staśka, 15 miejsc'}</li>${wd===6?'<li>sobota — zapytajcie też o poprawiny</li>':''}${m===5||m===9?'<li>chłodniejszy wieczór? parasole grzewcze</li>':''}${wk>=1?`<li>to jeszcze ${wk} ${wk===1?'tydzień':wk<5?'tygodnie':'tygodni'} na przygotowania</li>`:''}</ul>
+ <ul><li>${SEASON[m-1]}</li><li>noclegi: ${camp?'dom + kampówki na łące, 23 miejsca':'Dom Dziadka Staśka, 15 miejsc'}</li>${wd===6?'<li>sobota? zapytajcie też o poprawiny</li>':''}${m===5||m===9?'<li>chłodniejszy wieczór? parasole grzewcze</li>':''}${wk>=1?`<li>to jeszcze ${wk} ${wk===1?'tydzień':wk<5?'tygodnie':'tygodni'} na przygotowania</li>`:''}</ul>
  <label class="guests"><span class="lab"><span>Liczba gości</span><output id="gout">${guests}</output></span><input type="range" id="gr" min="20" max="150" step="5" value="${guests}"></label>
  <a class="send go" href="#kontakt" id="sdgo">Zapytajcie o ten termin →</a>`;
  const c=$('cnt');if(reduce||!pop){c.textContent=days}else{const st=performance.now();const tick=t=>{const p=Math.min(1,(t-st)/700);c.textContent=Math.round(days*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(tick)};requestAnimationFrame(tick)}
@@ -471,8 +496,8 @@ const form=$('form'),ok=$('ok');
 form.addEventListener('submit',e=>{
  e.preventDefault();
  const v=id=>$(id).value.trim();
- if(!v('f-name')||!v('f-mail')){ok.className='ok show';ok.textContent='Podajcie proszę imię i e-mail — na niego wyślemy ofertę.';return}
- const txt=`Zapytanie o ofertę — Stodoła Mazanówka\nImię i nazwisko: ${v('f-name')}\nE-mail: ${v('f-mail')}\nTelefon: ${v('f-tel')||'—'}\nRodzaj: ${v('f-type')}\nData: ${v('f-date')||'—'}\nGoście: ${v('f-guests')||'—'}\nNocleg: ${v('f-stay')}\nWiadomość: ${v('f-msg')||'—'}`;
+ if(!v('f-name')||!v('f-mail')){ok.className='ok show';ok.textContent='Podajcie proszę imię i e-mail. Tam wyślemy ofertę.';return}
+ const txt=`Zapytanie o ofertę: Stodoła Mazanówka\nImię i nazwisko: ${v('f-name')}\nE-mail: ${v('f-mail')}\nTelefon: ${v('f-tel')||'-'}\nRodzaj: ${v('f-type')}\nData: ${v('f-date')||'-'}\nGoście: ${v('f-guests')||'-'}\nNocleg: ${v('f-stay')}\nWiadomość: ${v('f-msg')||'-'}`;
  const href='mailto:kontakt@stodolamazanowka.pl?subject='+encodeURIComponent('Zapytanie o ofertę: '+v('f-type')+(v('f-date')?' '+v('f-date'):''))+'&body='+encodeURIComponent(txt);
  const btn=form.querySelector('[type=submit]');btn.disabled=true;btn.textContent='Wysyłanie…';
  fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(form)).toString()})
