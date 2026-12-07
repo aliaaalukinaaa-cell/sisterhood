@@ -51,7 +51,7 @@ header{position:sticky;top:0;z-index:20;background:#ffffffee;backdrop-filter:blu
 /* 1 · run wild */
 .cover{position:relative;max-width:1180px;margin:0 auto;padding:clamp(40px,7vw,90px) max(6vw,20px) clamp(60px,8vw,110px)}
 .cover .photo{width:min(78%,880px);margin-left:auto}
-.cover .photo img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:50% 35%}
+.cover .photo img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:50% 38%}
 .cover .script{position:absolute;left:max(3vw,10px);top:clamp(150px,20vw,260px);font-size:clamp(90px,12vw,180px);line-height:.7;transform:rotate(-58deg);transform-origin:center;z-index:2;white-space:nowrap}
 .cover .script span{display:block;padding-left:.35em}
 .cover .txt{width:min(78%,880px);margin:clamp(30px,4vw,52px) 0 0 auto;display:grid;grid-template-columns:1fr 1fr;gap:28px;font-size:15.5px}
@@ -61,7 +61,7 @@ header{position:sticky;top:0;z-index:20;background:#ffffffee;backdrop-filter:blu
 
 /* 2 · rozmyte zdjęcie + hasło */
 .blur{position:relative;min-height:min(92vh,820px);display:grid;place-items:center;overflow:hidden;background:#d9cfc4}
-.blur img{position:absolute;inset:-30px;width:calc(100% + 60px);height:calc(100% + 60px);max-width:none;object-fit:cover;filter:blur(14px) saturate(.6) brightness(1.08)}
+.blur img{position:absolute;inset:-30px;width:calc(100% + 60px);height:calc(100% + 60px);max-width:none;object-fit:cover;object-position:50% 62%;filter:blur(5px) saturate(.75) brightness(1.05)}
 .blur::after{content:"";position:absolute;inset:0;background:#f4ede633}
 .blur h2{position:relative;z-index:1;font:500 clamp(22px,3.4vw,44px)/1.1 Inter,Helvetica,Arial,sans-serif;text-transform:uppercase;color:var(--c);text-align:justify;text-align-last:justify;width:min(84vw,760px);letter-spacing:.01em}
 @media(max-width:700px){.blur h2{text-align:left;text-align-last:left;font-size:26px}}
@@ -74,7 +74,7 @@ header{position:sticky;top:0;z-index:20;background:#ffffffee;backdrop-filter:blu
 .card .in{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,90px);align-items:center}
 .card .quote{font:400 clamp(16px,1.6vw,19px)/1.45 Inter,Helvetica,Arial,sans-serif;color:var(--c)}
 .card .quote .lab{display:block;text-align:right;margin-top:20px;color:var(--c)}
-.card img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.card img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 60%}
 @media(max-width:800px){.card .in{grid-template-columns:1fr}}
 
 /* 4 · każda chwila + taśma */
@@ -178,7 +178,7 @@ footer a{text-decoration:none}
 <main id="start">
 <section class="cover">
  <span class="script" aria-hidden="true">run<span>wild</span></span>
- <figure class="photo" style="margin-top:0;margin-bottom:0"><img class="bw" src="img/para-wieczor.webp" alt="Para Młoda wieczorem na beli słomy w ogrodzie, pod girlandą świateł" width="1067" height="1600" fetchpriority="high"></figure>
+ <figure class="photo" style="margin-top:0;margin-bottom:0"><img class="bw" src="img/para-toast.webp" alt="Para Młoda wznosi toast w stodole, na tle starych drewnianych desek" width="1067" height="1600" fetchpriority="high"></figure>
  <div class="txt">
   <h1>Stodoła Mazanówka — wesele w stodole, wśród lasów i łąk. Stodoła, ogród i noclegi na wyłączność dla 150 gości.</h1>
   <p class="soft">Ślub w plenerze pod starymi drzewami, przyjęcie pod kryształowymi żyrandolami, tańce do rana i poranek na łące.</p>
@@ -188,7 +188,7 @@ footer a{text-decoration:none}
 </section>
 
 <section class="blur" aria-label="O nas">
- <img src="img/stol-kwiaty.webp" alt="" loading="lazy">
+ <img src="img/tort.webp" alt="" loading="lazy">
  <h2 class="rv">Bo wesele zaczyna się tam, gdzie wszyscy goście czują się jak u siebie w domu.</h2>
  <span class="lab">Stodoła · Ogród · Noclegi</span>
 </section>
@@ -201,7 +201,7 @@ footer a{text-decoration:none}
    <p>Na miejscu jest z Wami nasz koordynator, a po przyjęciu to my sprzątamy — Wy zabieracie tylko wspomnienia.</p>
    <span class="lab">Stodoła Mazanówka</span>
   </div>
-  <img class="bw" src="img/suknia.webp" alt="Marynarka i suknia ślubna zawieszone na starych drewnianych wrotach" width="1600" height="1065" loading="lazy">
+  <img class="bw" src="img/pianino.webp" alt="Pianista przy białym fortepianie w stodole, obok kwiaty" width="1067" height="1600" loading="lazy">
  </div>
  <div class="corner b lab"><span>Mazanówka</span><span>Lubelskie</span></div>
 </section>
@@ -211,7 +211,7 @@ footer a{text-decoration:none}
   <h2 class="script rv">każda <span>chwila.</span></h2>
   <div class="film rv">
    <img class="bw" src="img/stodola-wnetrze-s.webp" alt="Wnętrze stodoły z żyrandolami i długimi stołami" width="800" height="532" loading="lazy">
-   <img class="bw" src="img/goscie-ogrod-s.webp" alt="Goście na belach słomy w ogrodzie" width="800" height="534" loading="lazy">
+   <img class="bw" src="img/para-zachod-s.webp" alt="Para Młoda o zachodzie słońca na polu" width="533" height="800" loading="lazy">
    <img class="bw" src="img/chillout-s.webp" alt="Leżaki i bele słomy w ogrodzie o zmierzchu" width="532" height="800" loading="lazy">
   </div>
   <div class="row rv">
@@ -308,8 +308,8 @@ menu.addEventListener('click',e=>{if(e.target.closest('a')){menu.classList.remov
 $('yr').textContent=new Date().getFullYear();
 
 const groups={
- 'Stodoła':[['stodola-wnetrze','Stodoła gotowa na przyjęcie'],['stol-kwiaty','Kwiaty na stołach'],['suknia','Suknia na wrotach'],['stodola-noc','Stodoła nocą']],
- 'Ogród':[['ogrod-stodolka','Ogród i altana'],['chillout','Strefa chillout'],['goscie-ogrod','Goście na belach słomy'],['para-wieczor','Para Młoda wieczorem'],['kampowka-ognisko','Ognisko']],
+ 'Stodoła':[['stodola-wnetrze','Stodoła gotowa na przyjęcie'],['tort','Tort i cukier puder'],['para-toast','Toast w stodole'],['pianino','Muzyka na żywo'],['stol-kwiaty','Kwiaty na stołach'],['suknia','Suknia na wrotach'],['stodola-noc','Stodoła nocą']],
+ 'Ogród':[['ogrod-stodolka','Ogród i altana'],['chillout','Strefa chillout'],['goscie-ogrod','Goście na belach słomy'],['para-wieczor','Para Młoda wieczorem'],['para-zachod','Zachód słońca nad polami'],['kampowka-ognisko','Ognisko']],
  'Noclegi':[['kampowki-trzy','Kampówki na łące'],['kampowki-dwie','Kampówki w słońcu'],['pokoj-makrama','Pokój z makramą'],['pokoj-zielona-narzuta','Pokój dwuosobowy'],['pokoj-dwa-lozka','Pokój z dwoma łóżkami'],['pokoj-zelazne-lozko','Pokój z kutym łóżkiem'],['korytarz','Korytarz'],['lazienka','Łazienka'],['okno','Okno na ogród']]
 };
 const chips=$('chips'),track=$('track');let photos=[];
