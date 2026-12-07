@@ -7,369 +7,274 @@
 <meta name="description" content="Stodoła Mazanówka — wesela w stodole wśród lasów i łąk pod Białą Podlaską. Stodoła, ogród i noclegi na wyłączność dla 150 gości.">
 <link rel="canonical" href="https://stodolamazanowka.pl/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<meta name="theme-color" content="#f3efe8">
+<meta name="theme-color" content="#ffffff">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pl_PL">
 <meta property="og:title" content="Stodoła Mazanówka — wesele w stodole, wśród lasów i łąk">
-<meta property="og:description" content="Stodoła, ogród i noclegi na wyłączność dla 150 gości. Ślub w plenerze, przyjęcie pod żyrandolami, poranek na łące.">
+<meta property="og:description" content="Stodoła, ogród i noclegi na wyłączność dla 150 gości.">
 <meta property="og:url" content="https://stodolamazanowka.pl/">
 <meta property="og:image" content="https://stodolamazanowka.pl/img/stodola-wnetrze.webp">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"EventVenue","name":"Stodoła Mazanówka","maximumAttendeeCapacity":150,"url":"https://stodolamazanowka.pl/","telephone":"+48690025685","email":"kontakt@stodolamazanowka.pl","address":{"@type":"PostalAddress","streetAddress":"Mazanówka 13","postalCode":"21-523","addressLocality":"Mazanówka","addressRegion":"lubelskie","addressCountry":"PL"},"geo":{"@type":"GeoCoordinates","latitude":51.82,"longitude":23.38},"sameAs":["https://www.instagram.com/stodola.mazanowka/","https://www.facebook.com/stodolamazanowka/"],"amenityFeature":[{"@type":"LocationFeatureSpecification","name":"Bezpłatny parking","value":true},{"@type":"LocationFeatureSpecification","name":"Noclegi","value":true}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"EventVenue","name":"Stodoła Mazanówka","maximumAttendeeCapacity":150,"url":"https://stodolamazanowka.pl/","telephone":"+48690025685","email":"kontakt@stodolamazanowka.pl","address":{"@type":"PostalAddress","streetAddress":"Mazanówka 13","postalCode":"21-523","addressLocality":"Mazanówka","addressRegion":"lubelskie","addressCountry":"PL"},"sameAs":["https://www.instagram.com/stodola.mazanowka/","https://www.facebook.com/stodolamazanowka/"]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Ms+Madi&family=Courier+Prime&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=EB+Garamond:wght@400;500&family=Ms+Madi&family=Courier+Prime&display=swap" rel="stylesheet">
 <style>
-/* VOICE: magazyn ślubny — spokojnie, z klasą, mało słów, dużo powietrza.
-   IDEA: rozkładówka editorial: czarno-białe zdjęcia, odręczne podpisy jak pióro na odbitce.
-   PICTURE: duże kadry w czerni i bieli, które przy dotyku odzyskują kolor; odręczne słowa nachodzą na zdjęcia.
-   COLOUR/TYPE: papier #f3efe8, atrament #1c1a17, karmel/ochra #a8722c; Archivo wersalikami, Newsreader do tekstu, Ms Madi odręcznie, Courier Prime do cytatów.
-   LAYOUT: asymetryczne siatki jak w magazynie, pełne pasy, jedna kolumna na telefonie. */
-:root{color-scheme:light dark;
---bg:light-dark(#f3efe8,#151310);--paper:light-dark(#fbf9f5,#1d1a16);--ink:light-dark(#1c1a17,#eee7db);
---soft:light-dark(#6b645a,#a9a093);--line:light-dark(#ddd5c8,#332e27);
---acc:light-dark(#a8722c,#d9a45c);--dark:#1c1a17;--cream:#f3efe8}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+/* Wzór: moodboard (run wild / rozmyte zdjęcie z hasłem / szara karta z narożnymi etykietami / każda chwila + taśma filmowa / naklejka / save the date).
+   Kolor: tylko marchewkowy zamiast czerwieni. Biel, jasna szarość, czarno-białe zdjęcia. */
+:root{--white:#fff;--grey:#e9e8e6;--ink:#1a1a1a;--soft:#6f6f6f;--line:#d8d6d2;--c:#e2621b;--cl:#f2a679}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:70px}
-body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 Newsreader,Georgia,serif;overflow-x:clip}
-h1,h2,h3{font-family:Archivo,system-ui,sans-serif;font-weight:500;text-transform:uppercase;letter-spacing:.06em;line-height:1.12;margin:0 0 .6em;text-wrap:balance}
-h1{font-size:clamp(30px,4.4vw,54px);letter-spacing:.04em}
-h2{font-size:clamp(24px,3vw,36px)}h3{font-size:17px;letter-spacing:.1em}
-p{margin:0 0 1em;max-width:60ch}a{color:inherit}
-.wrap{max-width:1240px;margin:0 auto}
-.band{padding:clamp(64px,9vw,128px) max(5vw,18px)}
-.script{font-family:"Ms Madi",cursive;font-weight:400;text-transform:none;letter-spacing:0;color:var(--acc);line-height:.8}
-.label{font:500 12.5px Archivo,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--soft)}
-.type{font-family:"Courier Prime",monospace;font-size:15.5px;line-height:1.55;text-transform:uppercase}
-.soft{color:var(--soft)}
-:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 26px;border-radius:0;font:500 13px Archivo,sans-serif;letter-spacing:.16em;text-transform:uppercase;text-decoration:none;border:1px solid var(--ink);background:var(--ink);color:var(--bg);cursor:pointer;transition:background .25s,color .25s}
-.btn:hover{background:var(--acc);border-color:var(--acc);color:#fff}
-.btn.o{background:transparent;color:var(--ink)}.btn.o:hover{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.bw img{filter:grayscale(1) contrast(1.04);transition:filter .9s ease}
-.bw:hover img,.bw:focus-within img,.bw.color img{filter:none}
+html{scroll-behavior:smooth;scroll-padding-top:60px}
+body{margin:0;background:var(--white);color:var(--ink);font:17px/1.65 "EB Garamond",Georgia,serif;overflow-x:clip}
 img{display:block;max-width:100%;height:auto}
-header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(10px)}
-.nav{display:flex;align-items:center;gap:24px;padding:14px max(5vw,18px);max-width:1340px;margin:0 auto;border-bottom:1px solid var(--line)}
-.logo{text-decoration:none;font:600 14px Archivo,sans-serif;letter-spacing:.24em;text-transform:uppercase;white-space:nowrap}
-.nav ul{display:flex;gap:4px;list-style:none;margin:0 0 0 auto;padding:0}
-.nav ul a{display:block;padding:10px 12px;text-decoration:none;font:500 12.5px Archivo,sans-serif;letter-spacing:.16em;text-transform:uppercase}
-.nav ul a:hover{color:var(--acc)}
-.nav>.btn{min-height:42px;padding:0 18px}
-.burger{display:none;margin-left:auto;width:44px;height:44px;border:0;background:none;color:inherit;cursor:pointer}
-@media(max-width:980px){.nav ul{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:var(--paper);padding:10px max(5vw,18px) 18px;border-bottom:1px solid var(--line)}
-.nav ul.open{display:flex}.nav ul a{padding:14px 4px;font-size:14px}.burger{display:block}.nav>.btn{display:none}}
-.hero{padding:clamp(28px,4vw,56px) max(5vw,18px) 0}
-.cover{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,4vw,64px);align-items:end;max-width:1240px;margin:0 auto}
-.cover .txt{padding-bottom:clamp(8px,3vw,40px)}
-.cover .script{font-size:clamp(84px,11vw,168px);display:block;margin:0 0 .04em -.04em;transform:rotate(-5deg);transform-origin:left bottom}
-.cover p{font-size:19px}
-.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
-.cover figure{margin:0}
-.cover figure img{width:100%;aspect-ratio:4/5;object-fit:cover}
-.cover figcaption{display:flex;justify-content:space-between;gap:12px;padding-top:10px}
-.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));max-width:1240px;margin:clamp(40px,6vw,72px) auto 0;border-top:1px solid var(--ink);border-bottom:1px solid var(--line)}
-.facts div{padding:20px 8px 22px;text-align:center}.facts div+div{border-left:1px solid var(--line)}
-.facts b{display:block;font:500 clamp(22px,2.6vw,30px) Archivo,sans-serif;letter-spacing:.04em}
-.facts span{font-size:15px;color:var(--soft)}
-@media(max-width:820px){.cover{grid-template-columns:minmax(0,1fr)}.cover figure{order:-1}.cover figure img{aspect-ratio:4/3}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.facts div:nth-child(3){border-left:0}.facts div:nth-child(n+3){border-top:1px solid var(--line)}}
-.manifest{position:relative;min-height:min(86vh,760px);display:grid;place-items:center;overflow:hidden;color:var(--cream);background:var(--dark);margin-top:clamp(64px,8vw,110px)}
-.manifest img{position:absolute;inset:-20px;width:calc(100% + 40px);height:calc(100% + 40px);max-width:none;object-fit:cover;filter:grayscale(1) blur(3px) brightness(.5)}
-.manifest div{position:relative;text-align:center;padding:0 max(5vw,18px);max-width:1000px}
-.manifest h2{font-size:clamp(26px,4.2vw,54px);color:#e7c48f;letter-spacing:.05em;margin:0}
-.manifest .label{color:#d6cfc3;display:block;margin-top:28px}
-.story{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(28px,6vw,96px);align-items:center}
-.story figure{margin:0}.story img{width:100%;aspect-ratio:4/5;object-fit:cover}
-.head{margin-bottom:28px}
-.head .script{font-size:clamp(64px,8vw,112px);display:block;margin-bottom:.02em;transform:rotate(-4deg);transform-origin:left bottom}
-.lead{font-size:21px;line-height:1.5}
-@media(max-width:820px){.story{grid-template-columns:minmax(0,1fr)}}
-.day{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,5vw,72px);align-items:center;margin-top:20px}
-.steps{list-style:none;margin:0;padding:0;border-top:1px solid var(--ink)}
-.steps li{border-bottom:1px solid var(--line)}
-.steps button{all:unset;box-sizing:border-box;display:grid;grid-template-columns:52px 1fr;gap:2px 10px;width:100%;padding:18px 4px;cursor:pointer}
-.steps button:focus-visible{outline:2px solid var(--acc)}
-.steps i{font:400 14px "Courier Prime",monospace;color:var(--soft);font-style:normal;padding-top:3px;grid-row:span 2}
-.steps b{font:500 16px Archivo,sans-serif;letter-spacing:.14em;text-transform:uppercase}
-.steps span{color:var(--soft);font-size:17px;display:none}
-.steps button[aria-selected=true] b,.steps button[aria-selected=true] i{color:var(--acc)}
-.steps button[aria-selected=true] span{display:block}
-.steps button:hover b{color:var(--acc)}
-.stage{position:relative;margin:0;aspect-ratio:5/4;background:var(--line);overflow:hidden}
-.stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .9s,filter .9s}
-.stage img.on{opacity:1}
-.stage figcaption{position:absolute;left:0;bottom:0;background:var(--bg);padding:10px 16px 0 0}
-@media(max-width:820px){.day{grid-template-columns:minmax(0,1fr)}.stage{order:-1}}
-.moment{background:var(--paper)}
-.moment .head.c{text-align:center}.moment .head.c .script{transform:rotate(-4deg);transform-origin:center;margin-bottom:.14em}
-.strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(8px,1.4vw,18px);background:var(--dark);padding:clamp(10px,1.6vw,22px)}
-.strip figure{margin:0;overflow:hidden}.strip img{width:100%;aspect-ratio:3/4;object-fit:cover}
-.note{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,80px);margin-top:36px;align-items:start}
-.feats{list-style:none;margin:0;padding:0;columns:2;column-gap:28px}
-.feats li{break-inside:avoid;padding:9px 0;border-bottom:1px solid var(--line);font-size:17px}
-.feats li::before{content:"— ";color:var(--acc)}
-@media(max-width:700px){.strip{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.strip figure:last-child{display:none}.note{grid-template-columns:minmax(0,1fr)}.feats{columns:1}}
-.stays{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(20px,4vw,56px);margin-top:12px;align-items:start}
-.stays article:last-child{margin-top:clamp(0px,10vw,140px)}
-.stays figure{margin:0}.stays img{width:100%;aspect-ratio:3/2;object-fit:cover}
-.stays article:last-child img{aspect-ratio:4/5}
-.stays h3{margin:20px 0 10px}
-.rooms{list-style:none;padding:0;margin:0}
-.rooms li{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid var(--line);font-size:17px}
-.rooms span{flex:1}.rooms b{flex:none;font:500 15px Archivo,sans-serif;letter-spacing:.08em;color:var(--acc);white-space:nowrap}
-@media(max-width:820px){.stays{grid-template-columns:minmax(0,1fr)}.stays article:last-child{margin-top:0}.stays article:last-child img{aspect-ratio:3/2}}
-.ghead{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap}
-.chips{display:flex;flex-wrap:wrap;border:1px solid var(--ink);width:max-content;max-width:100%;margin-top:28px}
-.chips button{min-height:44px;padding:0 18px;border:0;background:transparent;color:var(--ink);font:500 12.5px Archivo,sans-serif;letter-spacing:.14em;text-transform:uppercase;cursor:pointer}
-.chips button+button{border-left:1px solid var(--ink)}
-.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
-.gnav{display:flex;gap:8px}
-.gnav button,dialog button{width:48px;height:48px;border:1px solid var(--ink);background:transparent;color:var(--ink);font-size:18px;cursor:pointer}
-.gnav button:hover{background:var(--ink);color:var(--bg)}
-.track{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:28px 0 12px;scrollbar-width:thin;overscroll-behavior-x:contain}
-.track figure{flex:none;width:clamp(230px,27vw,350px);margin:0;scroll-snap-align:start}
-.track button{display:block;width:100%;padding:0;border:0;cursor:zoom-in;background:var(--line)}
-.track img{width:100%;aspect-ratio:3/4;object-fit:cover}
-.track figcaption{padding:10px 0 0}
-dialog{border:0;padding:0;background:transparent;max-width:min(96vw,1100px);max-height:96vh;color:var(--cream)}
-dialog::backdrop{background:#0f0e0ce8}
-dialog img{max-width:100%;max-height:84vh;margin:0 auto}
-dialog p{text-align:center;margin:12px auto 0;max-width:none;color:#d6cfc3!important}
-dialog button{position:fixed;background:#1c1a17cc;color:var(--cream);border-color:#ffffff40}
-.lbx{top:16px;right:16px}.lbp{left:16px;top:50%}.lbn{right:16px;top:50%}
-.night{margin:clamp(40px,6vw,72px) 0 0;position:relative}
-.night img{width:100%;aspect-ratio:16/7;object-fit:cover}
-.night .script{position:absolute;right:4%;bottom:8%;font-size:clamp(56px,8vw,120px);color:#e7c48f;transform:rotate(-5deg)}
-@media(max-width:700px){.night img{aspect-ratio:4/3}}
-.std{background:var(--dark);color:var(--cream)}
-.std .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,6vw,96px);align-items:center}
-.std .script{font-size:clamp(76px,10vw,150px);color:#e7c48f;display:block;transform:rotate(-6deg);transform-origin:left bottom;margin-bottom:10px}
-.std p{color:#cfc7ba}
-.std label{display:grid;gap:8px;max-width:340px;margin-top:20px}
-.std input{background:transparent;color:var(--cream);border:0;border-bottom:1px solid #f3efe880;border-radius:0;font:400 20px "Courier Prime",monospace;padding:10px 0;min-height:48px;color-scheme:dark}
-.std input:focus{outline:none;border-color:#e7c48f}
-.card{border:1px solid #f3efe833;padding:clamp(24px,4vw,44px);min-height:330px;display:flex;flex-direction:column;justify-content:space-between;gap:20px;background:#f3efe808}
-.card .big{font:500 clamp(26px,3.4vw,40px)/1.15 Archivo,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--cream);margin:6px 0 0}
-.card ul{list-style:none;margin:0;padding:0}
-.card li{padding:9px 0;border-bottom:1px solid #f3efe81f;color:#d9d2c6;font-size:17px}
-.card li b{color:#e7c48f;font-weight:500}
-.card .btn{background:var(--cream);color:var(--dark);border-color:var(--cream);align-self:flex-start}.card .btn:hover{background:#e7c48f;border-color:#e7c48f}
-.card .label{color:#a9a093}
-@media(max-width:820px){.std .wrap{grid-template-columns:minmax(0,1fr)}}
-.book{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px);margin:24px 0 0;padding:0;list-style:none;counter-reset:b}
-.book li{border-top:1px solid var(--ink);padding-top:18px}
-.book li::before{counter-increment:b;content:"0" counter(b);display:block;font:400 15px "Courier Prime",monospace;color:var(--acc);margin-bottom:12px}
-.book p{color:var(--soft);font-size:17px}
-@media(max-width:820px){.book{grid-template-columns:minmax(0,1fr)}}
-.faq{max-width:860px}
-details{border-bottom:1px solid var(--line)}details:first-of-type{border-top:1px solid var(--ink)}
-summary{list-style:none;cursor:pointer;padding:20px 44px 20px 0;font:500 15px Archivo,sans-serif;letter-spacing:.1em;text-transform:uppercase;position:relative}
+p{margin:0 0 1em}a{color:inherit}
+h1,h2,h3{margin:0;font-weight:400}
+.script{font-family:"Ms Madi",cursive;color:var(--c);line-height:.8;font-weight:400}
+.lab{font:700 11px/1.3 Inter,Helvetica,Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase}
+.sans{font-family:Inter,"Helvetica Neue",Helvetica,Arial,sans-serif}
+.type{font:400 14.5px/1.55 "Courier Prime",monospace;text-transform:uppercase;letter-spacing:.02em}
+.soft{color:var(--soft)}
+.bw{filter:grayscale(1) contrast(1.05)}
+.sec{padding:clamp(70px,10vw,140px) max(6vw,20px)}
+.grey{background:var(--grey)}
+.in{max-width:1180px;margin:0 auto}
+:focus-visible{outline:2px solid var(--c);outline-offset:3px}
+
+header{position:sticky;top:0;z-index:20;background:#ffffffee;backdrop-filter:blur(8px)}
+.nav{display:flex;align-items:center;gap:20px;padding:16px max(6vw,20px);max-width:1340px;margin:0 auto}
+.nav .lab{text-decoration:none}
+.nav ul{display:flex;gap:22px;list-style:none;margin:0 0 0 auto;padding:0}
+.nav ul a{text-decoration:none;font-weight:500;padding:8px 0;display:block}
+.nav ul a:hover{color:var(--c)}
+.burger{display:none;margin-left:auto;border:0;background:none;padding:10px 0;cursor:pointer;color:inherit}
+@media(max-width:900px){.nav ul{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:#fff;padding:6px max(6vw,20px) 16px}.nav ul.open{display:flex}.nav ul a{padding:12px 0;font-size:13px}.burger{display:block}}
+
+/* 1 · run wild */
+.cover{position:relative;max-width:1180px;margin:0 auto;padding:clamp(40px,7vw,90px) max(6vw,20px) clamp(60px,8vw,110px)}
+.cover .photo{width:min(78%,880px);margin-left:auto}
+.cover .photo img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:50% 35%}
+.cover .script{position:absolute;left:max(3vw,10px);top:clamp(150px,20vw,260px);font-size:clamp(90px,12vw,180px);line-height:.7;transform:rotate(-58deg);transform-origin:center;z-index:2;white-space:nowrap}
+.cover .script span{display:block;padding-left:.35em}
+.cover .txt{width:min(78%,880px);margin:clamp(30px,4vw,52px) 0 0 auto;display:grid;grid-template-columns:1fr 1fr;gap:28px;font-size:15.5px}
+.cover h1{grid-column:1/-1;font:400 15.5px/1.65 "EB Garamond",serif;color:var(--soft);margin:0}
+.cover .sign{display:flex;justify-content:flex-end;width:min(78%,880px);margin:28px 0 0 auto}
+@media(max-width:700px){.cover .photo,.cover .txt,.cover .sign{width:100%}.cover .txt{grid-template-columns:1fr}.cover .script{position:relative;left:auto;top:auto;display:block;transform:rotate(-8deg);font-size:96px;margin:0 0 -30px 0}.cover .script span{display:inline;padding:0 0 0 .2em}}
+
+/* 2 · rozmyte zdjęcie + hasło */
+.blur{position:relative;min-height:min(92vh,820px);display:grid;place-items:center;overflow:hidden;background:#d9cfc4}
+.blur img{position:absolute;inset:-30px;width:calc(100% + 60px);height:calc(100% + 60px);max-width:none;object-fit:cover;filter:blur(14px) saturate(.6) brightness(1.08)}
+.blur::after{content:"";position:absolute;inset:0;background:#f4ede633}
+.blur h2{position:relative;z-index:1;font:500 clamp(22px,3.4vw,44px)/1.1 Inter,Helvetica,Arial,sans-serif;text-transform:uppercase;color:var(--c);text-align:justify;text-align-last:justify;width:min(84vw,760px);letter-spacing:.01em}
+@media(max-width:700px){.blur h2{text-align:left;text-align-last:left;font-size:26px}}
+.blur .lab{position:absolute;bottom:34px;left:0;right:0;text-align:center;z-index:1;color:var(--c)}
+
+/* 3 · szara karta z narożnymi etykietami */
+.card{position:relative;background:var(--grey);padding:clamp(70px,9vw,120px) max(6vw,20px)}
+.card .corner{position:absolute;left:max(6vw,20px);right:max(6vw,20px);display:flex;justify-content:space-between}
+.card .t{top:28px}.card .b{bottom:28px}
+.card .in{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,90px);align-items:center}
+.card .quote{font:400 clamp(16px,1.6vw,19px)/1.45 Inter,Helvetica,Arial,sans-serif;color:var(--c)}
+.card .quote .lab{display:block;text-align:right;margin-top:20px;color:var(--c)}
+.card img{width:100%;aspect-ratio:4/3;object-fit:cover}
+@media(max-width:800px){.card .in{grid-template-columns:1fr}}
+
+/* 4 · każda chwila + taśma */
+.moment{background:#f7f6f3}
+.moment .script{display:block;font-size:clamp(70px,9vw,128px);line-height:.72;transform:rotate(-6deg);margin:0 0 clamp(26px,4vw,40px) clamp(0px,3vw,40px)}
+.moment .script span{display:block;padding-left:.5em}
+.film{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(8px,1.4vw,16px);padding:0 0 0 clamp(0px,4vw,60px)}
+.film::before{content:"";position:absolute;left:0;right:-6vw;top:8%;bottom:8%;background:#c9c7c3;z-index:0}
+.film img{position:relative;z-index:1;width:100%;aspect-ratio:3/4;object-fit:cover;border:6px solid #fff}
+.moment .row{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px;margin-top:clamp(30px,4vw,50px);align-items:end}
+.moment .h{color:var(--cl);font:400 15px "Courier Prime",monospace;text-align:right}
+.facts{list-style:none;margin:0;padding:0}
+@media(max-width:700px){.film{grid-template-columns:1fr 1fr}.film img:last-child{display:none}.moment .row{grid-template-columns:1fr}.moment .h{text-align:left}}
+
+/* 5 · naklejka */
+.sticker{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(36px,7vw,110px);align-items:center}
+.stk{position:relative;width:100%;padding:16px;border:2.5px solid var(--c);border-radius:46% 54% 40% 60%/12% 10% 14% 12%;transform:rotate(-2deg);max-width:440px;margin:0 auto}
+.stk img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:40% 48% 34% 52%/10% 8% 12% 10%}
+.sticker .script{font-size:clamp(64px,8vw,110px);display:block;transform:rotate(-6deg);margin-bottom:40px}
+.rooms{list-style:none;margin:20px 0 0;padding:0}
+.rooms li{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid var(--line)}
+.rooms b{font-weight:400;color:var(--c);font-family:"Courier Prime",monospace;font-size:15px;white-space:nowrap}
+@media(max-width:800px){.sticker{grid-template-columns:1fr}}
+
+/* galeria */
+.ghead{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap}
+.ghead .script{font-size:clamp(64px,8vw,110px);transform:rotate(-6deg);display:block}
+.chips{display:flex;gap:22px;flex-wrap:wrap}
+.chips button{border:0;background:none;padding:8px 0;cursor:pointer;color:var(--soft);border-bottom:1.5px solid transparent}
+.chips button[aria-pressed=true]{color:var(--c);border-color:var(--c)}
+.track{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:30px 0 10px;scrollbar-width:thin}
+.track button{flex:none;width:clamp(220px,24vw,310px);padding:0;border:0;background:none;cursor:zoom-in;scroll-snap-align:start;text-align:left;color:inherit}
+.track img{width:100%;aspect-ratio:3/4;object-fit:cover;filter:grayscale(1);transition:filter .6s}
+.track button:hover img{filter:none}
+.track .lab{display:block;margin-top:10px;font-weight:500;color:var(--soft)}
+dialog{border:0;padding:0;background:transparent;max-width:min(96vw,1100px);max-height:96vh}
+dialog::backdrop{background:#fffffff2}
+dialog img{max-height:84vh;margin:0 auto}
+dialog p{text-align:center;margin:12px 0 0;color:var(--soft)}
+dialog button{position:fixed;width:46px;height:46px;border:0;background:none;font:400 26px Inter,sans-serif;color:var(--c);cursor:pointer}
+.lbx{top:14px;right:14px}.lbp{left:10px;top:50%}.lbn{right:10px;top:50%}
+
+/* 6 · save the date */
+.std{background:var(--grey);text-align:center}
+.std .script{font-size:clamp(80px,12vw,180px);display:inline-block;transform:rotate(-5deg);margin-bottom:30px}
+.std input{width:min(100%,260px);font:400 18px "Courier Prime",monospace;border:0;border-bottom:1.5px solid var(--ink);background:transparent;padding:8px 0;min-height:46px;text-align:center;color:var(--ink);border-radius:0}
+.std input:focus{outline:none;border-color:var(--c)}
+.out{max-width:520px;margin:30px auto 0;min-height:130px}
+.out p{margin:0 0 .3em}
+.out a{color:var(--c)}
+
+/* kontakt */
+.cgrid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(36px,7vw,110px)}
+.cgrid .script{font-size:clamp(64px,8vw,110px);display:block;transform:rotate(-6deg);margin-bottom:44px}
+.info{list-style:none;margin:28px 0 0;padding:0}
+.info li{padding:10px 0;border-bottom:1px solid var(--line)}
+.info .lab{display:block;color:var(--soft);font-weight:500}
+.info a{text-decoration:none}.info a:hover{color:var(--c)}
+form{display:grid;gap:16px;align-content:start}
+.r2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+form label{display:grid;gap:2px;color:var(--soft)}
+form label>span{font:500 11px Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase}
+input,select,textarea{font:17px "EB Garamond",Georgia,serif;color:var(--ink);background:transparent;border:0;border-bottom:1px solid #9a9893;border-radius:0;padding:8px 0;min-height:44px;width:100%}
+select{appearance:none}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--c)}
+textarea{min-height:90px;resize:vertical}
+.send{justify-self:start;border:0;background:none;padding:10px 0;cursor:pointer;font:700 12px Inter,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--c);border-bottom:1.5px solid var(--c)}
+.ok{display:none;font-size:16px}.ok.show{display:block}
+.ok pre{white-space:pre-wrap;font:13.5px/1.5 "Courier Prime",monospace}
+@media(max-width:800px){.cgrid{grid-template-columns:1fr}}
+@media(max-width:520px){.r2{grid-template-columns:1fr}}
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;padding:14px 30px 14px 0;position:relative}
 summary::-webkit-details-marker{display:none}
-summary::after{content:"+";position:absolute;right:6px;top:12px;font:300 28px Archivo,sans-serif;color:var(--acc);transition:transform .25s}
-details[open] summary::after{transform:rotate(45deg)}
-details p{color:var(--soft);padding-bottom:12px}
-.contact{background:var(--paper)}
-.cgrid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(28px,6vw,96px)}
-.info{margin:28px 0 0;padding:0;list-style:none;border-top:1px solid var(--ink)}
-.info li{border-bottom:1px solid var(--line);padding:14px 0}
-.info a{text-decoration:none}.info a:hover{color:var(--acc)}
-.info .label{display:block;margin-bottom:2px}
-.info .v{font-size:19px;overflow-wrap:anywhere}
-form{display:grid;gap:18px;align-content:start}
-.row2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
-form label{display:grid;gap:4px;font:500 12px Archivo,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--soft)}
-input,select,textarea{font:17px Newsreader,Georgia,serif;color:var(--ink);background:transparent;border:0;border-bottom:1px solid var(--ink);border-radius:0;padding:10px 0;min-height:46px;width:100%;text-transform:none;letter-spacing:0}
-select{appearance:none;background:linear-gradient(45deg,transparent 50%,var(--ink) 50%) right 6px center/6px 6px no-repeat,linear-gradient(-45deg,transparent 50%,var(--ink) 50%) right 0 center/6px 6px no-repeat}
-input:focus,select:focus,textarea:focus{outline:none;border-color:var(--acc)}
-textarea{min-height:96px;resize:vertical}
-.ok{display:none;border-left:2px solid var(--acc);padding:6px 0 6px 16px;font-size:17px}
-.ok.show{display:block}.ok pre{white-space:pre-wrap;font:14px/1.5 "Courier Prime",monospace;margin:10px 0}
-@media(max-width:820px){.cgrid{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:520px){.row2{grid-template-columns:minmax(0,1fr)}}
-footer{background:var(--dark);color:#a9a093;padding:56px max(5vw,18px) 110px;font-size:16px}
-footer .wrap{display:flex;flex-wrap:wrap;gap:20px 48px;justify-content:space-between;align-items:end}
-footer .script{font-size:64px;color:#e7c48f;display:block}
-footer a{color:var(--cream)}
-.bar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:none;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(8px);border-top:1px solid var(--line)}
-.bar .btn{flex:1;padding:0 10px}
+summary::after{content:"+";position:absolute;right:0;color:var(--c)}
+details[open] summary::after{content:"–"}
+details p{color:var(--soft)}
+
+footer{padding:70px max(6vw,20px) 110px;text-align:center}
+footer .script{font-size:clamp(64px,9vw,120px);display:inline-block;transform:rotate(-5deg);margin-bottom:30px}
+footer .row{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px;max-width:1180px;margin:40px auto 0}
+footer a{text-decoration:none}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:none;justify-content:space-between;padding:14px 20px calc(14px + env(safe-area-inset-bottom));background:#ffffffee;backdrop-filter:blur(8px)}
+.bar a{text-decoration:none}.bar a:last-child{color:var(--c)}
 @media(max-width:700px){.bar{display:flex}}
-@media(hover:none){.bw.inview img{filter:none}}
-.rv{opacity:0;transform:translateY(22px);transition:opacity .9s,transform .9s}.rv.in{opacity:1;transform:none}
-@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}.bw img,.stage img,.btn{transition:none}}
+.rv{opacity:0;transform:translateY(18px);transition:opacity .9s,transform .9s}.rv.on{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 <header>
- <nav class="nav" aria-label="Główna nawigacja">
-  <a class="logo" href="#start">Stodoła Mazanówka</a>
-  <ul id="menu">
-   <li><a href="#historia">Historia</a></li><li><a href="#dzien">Wasz dzień</a></li><li><a href="#noclegi">Noclegi</a></li>
-   <li><a href="#galeria">Galeria</a></li><li><a href="#termin">Save the date</a></li><li><a href="#kontakt">Kontakt</a></li>
+ <nav class="nav" aria-label="Nawigacja">
+  <a class="lab" href="#start">Stodoła Mazanówka</a>
+  <ul id="menu" class="lab">
+   <li><a href="#historia">Historia</a></li><li><a href="#chwila">Wesele</a></li><li><a href="#noclegi">Noclegi</a></li><li><a href="#galeria">Galeria</a></li><li><a href="#termin">Save the date</a></li><li><a href="#kontakt">Kontakt</a></li>
   </ul>
-  <a class="btn" href="#kontakt">Poproś o ofertę</a>
-  <button class="burger" id="burger" aria-label="Otwórz menu" aria-expanded="false" aria-controls="menu"><svg width="26" height="26" viewBox="0 0 26 26"><path d="M3 9h20M3 17h20" stroke="currentColor" stroke-width="1.6"/></svg></button>
+  <button class="burger lab" id="burger" aria-expanded="false" aria-controls="menu">Menu</button>
  </nav>
 </header>
 
 <main id="start">
-<section class="hero">
- <div class="cover">
-  <div class="txt">
-   <span class="script" aria-hidden="true">run wild</span>
-   <h1>Wesele w stodole, wśród lasów i łąk</h1>
-   <p class="soft">Stodoła, ogród i noclegi na wyłączność — dla 150 gości. Ślub w plenerze, przyjęcie pod żyrandolami, poranek na łące.</p>
-   <div class="cta"><a class="btn" href="#kontakt">Poproście o ofertę</a><a class="btn o" href="#termin">Save the date</a></div>
+<section class="cover">
+ <span class="script" aria-hidden="true">run<span>wild</span></span>
+ <figure class="photo" style="margin-top:0;margin-bottom:0"><img class="bw" src="img/para-wieczor.webp" alt="Para Młoda wieczorem na beli słomy w ogrodzie, pod girlandą świateł" width="1067" height="1600" fetchpriority="high"></figure>
+ <div class="txt">
+  <h1>Stodoła Mazanówka — wesele w stodole, wśród lasów i łąk. Stodoła, ogród i noclegi na wyłączność dla 150 gości.</h1>
+  <p class="soft">Ślub w plenerze pod starymi drzewami, przyjęcie pod kryształowymi żyrandolami, tańce do rana i poranek na łące.</p>
+  <p class="soft">Jedno wesele w weekend — Wasze. Bez drugiej sali za ścianą, bez obcych gości. Napiszcie, a wyślemy ofertę.</p>
+ </div>
+ <div class="sign"><span class="lab">Mazanówka 13 · gm. Tuczna</span></div>
+</section>
+
+<section class="blur" aria-label="O nas">
+ <img src="img/stol-kwiaty.webp" alt="" loading="lazy">
+ <h2 class="rv">Bo wesele zaczyna się tam, gdzie wszyscy goście czują się jak u siebie w domu.</h2>
+ <span class="lab">Stodoła · Ogród · Noclegi</span>
+</section>
+
+<section class="card" id="historia">
+ <div class="corner t lab"><span>Historia</span><span>Od dziadka Staśka</span></div>
+ <div class="in rv">
+  <div class="quote">
+   <p>Najpierw był dziadek Stasiek i jego gospodarstwo w Mazanówce, w gminie Tuczna. Dookoła las, łąki i cisza. Dziś w starej stodole świętują pary i rodziny, a w jego domu nocują goście.</p>
+   <p>Na miejscu jest z Wami nasz koordynator, a po przyjęciu to my sprzątamy — Wy zabieracie tylko wspomnienia.</p>
+   <span class="lab">Stodoła Mazanówka</span>
   </div>
-  <figure class="bw">
-   <img src="img/stodola-wnetrze.webp" srcset="img/stodola-wnetrze-s.webp 800w, img/stodola-wnetrze.webp 1600w" sizes="(max-width:820px) 92vw, 680px" alt="Wnętrze stodoły przygotowane na wesele: ceglane ściany, drewniane belki, kryształowe żyrandole i długie stoły z kwiatami" width="1600" height="1065" fetchpriority="high">
-   <figcaption><span class="label">Stodoła · 230 m²</span><span class="label">Mazanówka 13</span></figcaption>
-  </figure>
+  <img class="bw" src="img/suknia.webp" alt="Marynarka i suknia ślubna zawieszone na starych drewnianych wrotach" width="1600" height="1065" loading="lazy">
  </div>
- <div class="facts">
-  <div><b>150</b><span>gości na weselu</span></div>
-  <div><b>23</b><span>miejsca noclegowe</span></div>
-  <div><b>1</b><span>wesele na weekend — Wasze</span></div>
-  <div><b>40 km</b><span>od Białej Podlaskiej</span></div>
+ <div class="corner b lab"><span>Mazanówka</span><span>Lubelskie</span></div>
+</section>
+
+<section class="sec moment" id="chwila">
+ <div class="in">
+  <h2 class="script rv">każda <span>chwila.</span></h2>
+  <div class="film rv">
+   <img class="bw" src="img/stodola-wnetrze-s.webp" alt="Wnętrze stodoły z żyrandolami i długimi stołami" width="800" height="532" loading="lazy">
+   <img class="bw" src="img/goscie-ogrod-s.webp" alt="Goście na belach słomy w ogrodzie" width="800" height="534" loading="lazy">
+   <img class="bw" src="img/chillout-s.webp" alt="Leżaki i bele słomy w ogrodzie o zmierzchu" width="532" height="800" loading="lazy">
+  </div>
+  <div class="row rv">
+   <div class="type">
+    <p>Tańce w stodole, rozmowy przy ognisku, kawa na beli słomy. A gdy robi się późno — łóżko kilka kroków dalej.</p>
+    <ul class="facts"><li>— 150 gości · stodoła 230 m²</li><li>— taras 100 m² · ślub w plenerze</li><li>— ognisko · strefa chillout · kawiarenka</li><li>— koordynator na miejscu</li></ul>
+   </div>
+   <a class="h" href="https://www.instagram.com/stodola.mazanowka/" target="_blank" rel="noopener" style="text-decoration:none">@stodola.mazanowka</a>
+  </div>
  </div>
 </section>
 
-<section class="manifest" aria-label="Wyłączność">
- <img src="img/goscie-ogrod.webp" alt="" loading="lazy">
- <div class="rv"><h2>Cała stodoła, ogród, łąka i noclegi — na ten jeden dzień należą tylko do Was.</h2><span class="label">Bez drugiej sali za ścianą · bez obcych gości</span></div>
-</section>
-
-<section class="band" id="historia">
- <div class="wrap story">
+<section class="sec" id="noclegi">
+ <div class="in sticker">
+  <div class="stk rv"><img class="bw" src="img/kampowka-ognisko.webp" alt="Drewniana kampówka wśród drzew, przed nią ognisko z ławami z bali" width="1067" height="1600" loading="lazy"></div>
   <div class="rv">
-   <div class="head"><span class="script" aria-hidden="true">od dziadka Staśka</span><h2>Historia miejsca</h2></div>
-   <p class="lead">Najpierw był dziadek Stasiek i jego gospodarstwo w Mazanówce, w gminie Tuczna. Dookoła las, łąki i cisza.</p>
-   <p class="soft">Dziś w starej stodole świętują pary i rodziny, a w jego domu nocują goście. Na miejscu jest z Wami nasz koordynator, a po przyjęciu to my sprzątamy — Wy zabieracie tylko wspomnienia.</p>
-  </div>
-  <figure class="bw rv">
-   <img src="img/kampowka-ognisko.webp" srcset="img/kampowka-ognisko-s.webp 533w, img/kampowka-ognisko.webp 1067w" sizes="(max-width:820px) 92vw, 520px" alt="Drewniana kampówka wśród drzew, przed nią miejsce na ognisko z ławami z bali i girlandą żarówek" width="1067" height="1600" loading="lazy">
-  </figure>
- </div>
-</section>
-
-<section class="band" id="dzien" style="padding-top:0">
- <div class="wrap">
-  <div class="head rv"><span class="script" aria-hidden="true">Wasz dzień</span><h2>Od przygotowań do śniadania</h2></div>
-  <div class="day rv">
-   <ol class="steps" role="tablist" aria-label="Kolejne chwile dnia wesela" id="steps"></ol>
-   <figure class="stage bw color" id="stage"></figure>
-  </div>
- </div>
-</section>
-
-<section class="band moment">
- <div class="wrap">
-  <div class="head c rv"><span class="script" aria-hidden="true">każda chwila</span><h2>Wieczór, który trwa do rana</h2></div>
-  <div class="strip rv">
-   <figure class="bw"><img src="img/stol-kwiaty-s.webp" alt="Bukiet z pampasów i róż na złotym stojaku nad stołem weselnym" width="534" height="800" loading="lazy"></figure>
-   <figure class="bw"><img src="img/para-wieczor-s.webp" alt="Para Młoda pije kawę na beli słomy pod girlandą świateł" width="534" height="800" loading="lazy"></figure>
-   <figure class="bw"><img src="img/chillout-s.webp" alt="Leżaki z logo Stodoły Mazanówka i bele słomy w ogrodzie o zmierzchu" width="532" height="800" loading="lazy"></figure>
-  </div>
-  <div class="note rv">
-   <p class="type">Tańce w stodole, rozmowy przy ognisku, kawa na beli słomy. A gdy robi się późno — łóżko kilka kroków dalej.</p>
-   <ul class="feats" aria-label="Na miejscu">
-    <li>Stodoła 230 m²</li><li>Taras 100 m²</li><li>Ślub w plenerze</li><li>Ognisko z ławami</li><li>Strefa chillout</li><li>Parasole grzewcze w maju i wrześniu</li><li>Kawiarenka w małej stodole</li><li>Koordynator na miejscu</li>
+   <h2 class="script">dobranoc</h2>
+   <p class="soft">Goście śpią kilka kroków od stodoły. Pościel i ręczniki czekają na miejscu.</p>
+   <ul class="rooms">
+    <li><span>Dom Dziadka Staśka — miejsca</span><b>15</b></li>
+    <li><span>Pokoje i apartament Pary Młodej</span><b>5 + 1</b></li>
+    <li><span>Kampówki na łące (maj–wrzesień)</span><b>4 × 2</b></li>
+    <li><span>Razem</span><b>23</b></li>
    </ul>
   </div>
  </div>
 </section>
 
-<section class="band" id="noclegi">
- <div class="wrap">
-  <div class="head rv"><span class="script" aria-hidden="true">dobranoc</span><h2>Noclegi dla gości</h2></div>
-  <p class="soft rv">Wszystko na jednym terenie, kilka kroków od stodoły. Pościel i ręczniki czekają na miejscu.</p>
-  <div class="stays">
-   <article class="rv">
-    <figure class="bw"><img src="img/pokoj-makrama.webp" srcset="img/pokoj-makrama-s.webp 640w, img/pokoj-makrama.webp 1200w" sizes="(max-width:820px) 92vw, 700px" alt="Jasny pokój z podwójnym łóżkiem, makramą na ścianie i oknem na ogród" width="1200" height="800" loading="lazy"></figure>
-    <h3>Dom Dziadka Staśka</h3>
-    <ul class="rooms"><li><span>Miejsca noclegowe</span><b>15</b></li><li><span>Pokoje i apartament dla Pary Młodej</span><b>5 + 1</b></li><li><span>Łazienki</span><b>2</b></li></ul>
-   </article>
-   <article class="rv">
-    <figure class="bw"><img src="img/kampowki-trzy.webp" srcset="img/kampowki-trzy-s.webp 800w, img/kampowki-trzy.webp 1600w" sizes="(max-width:820px) 92vw, 500px" alt="Trzy drewniane kampówki w kształcie litery A na łące, w oknach białe zasłony i zasłane łóżka" width="1600" height="1067" loading="lazy"></figure>
-    <h3>Kampówki na łące</h3>
-    <ul class="rooms"><li><span>Domki A-frame</span><b>4 × 2 łóżka</b></li><li><span>W sezonie, przy ciepłej pogodzie</span><b>maj–wrzesień</b></li></ul>
-   </article>
-  </div>
+<section class="sec" id="galeria" style="padding-top:0">
+ <div class="in">
+  <div class="ghead rv"><h2 class="script">zobaczcie</h2><div class="chips lab" id="chips" role="group" aria-label="Grupy zdjęć"></div></div>
+  <div class="track" id="track" tabindex="0" aria-label="Galeria, przewijana w poziomie"></div>
  </div>
 </section>
+<dialog id="lb" aria-label="Zdjęcie"><button type="button" class="lbx" id="lbx" aria-label="Zamknij">×</button><button type="button" class="lbp" id="lbp" aria-label="Poprzednie">←</button><img id="lbi" alt=""><button type="button" class="lbn" id="lbn" aria-label="Następne">→</button><p id="lbc"></p></dialog>
 
-<section class="band moment" id="galeria">
- <div class="wrap">
-  <div class="ghead rv">
-   <div class="head" style="margin:0"><span class="script" aria-hidden="true">zobaczcie</span><h2>Galeria</h2></div>
-   <div class="gnav"><button type="button" id="gprev" aria-label="Poprzednie zdjęcie">&#8592;</button><button type="button" id="gnext" aria-label="Następne zdjęcie">&#8594;</button></div>
-  </div>
-  <div class="chips rv" id="chips" role="group" aria-label="Wybierz grupę zdjęć"></div>
-  <div class="track" id="track" tabindex="0" aria-label="Galeria zdjęć, przewijana w poziomie"></div>
-  <figure class="night bw color rv"><img src="img/stodola-noc.webp" srcset="img/stodola-noc-s.webp 800w, img/stodola-noc.webp 1600w" sizes="(max-width:1240px) 92vw, 1240px" alt="Stodoła nocą, rozświetlona girlandami żarówek, goście tańczą w otwartych wrotach" width="1600" height="1065" loading="lazy"><span class="script" aria-hidden="true">do rana</span></figure>
- </div>
+<section class="sec std" id="termin">
+ <h2 class="script rv">save the date</h2>
+ <div class="rv"><label><span class="lab" style="display:block;margin-bottom:8px">Wasza data</span><input type="date" id="sd"></label></div>
+ <div class="out type" id="out" aria-live="polite"></div>
 </section>
 
-<dialog id="lb" aria-label="Powiększone zdjęcie"><button type="button" class="lbx" id="lbx" aria-label="Zamknij">&#215;</button><button type="button" class="lbp" id="lbp" aria-label="Poprzednie">&#8592;</button><img id="lbi" alt=""><button type="button" class="lbn" id="lbn" aria-label="Następne">&#8594;</button><p id="lbc" class="label"></p></dialog>
-
-<section class="band std" id="termin">
- <div class="wrap">
+<section class="sec" id="kontakt">
+ <div class="in cgrid">
   <div class="rv">
-   <span class="script" aria-hidden="true">save the date</span>
-   <h2>Wybierzcie swój dzień</h2>
-   <p>Zaznaczcie datę, a pokażemy, jak będzie wyglądać Wasz weekend w Mazanówce. Wolny termin potwierdzimy e-mailem razem z ofertą.</p>
-   <label><span class="label">Data wesela</span><input type="date" id="sd"></label>
-  </div>
-  <div class="card rv" id="sdcard" aria-live="polite"></div>
- </div>
-</section>
-
-<section class="band" id="rezerwacja">
- <div class="wrap">
-  <div class="head rv"><span class="script" aria-hidden="true">krok po kroku</span><h2>Jak zarezerwować termin</h2></div>
-  <ol class="book rv">
-   <li><h3>Napiszcie do nas</h3><p>Podajcie datę i liczbę gości — w odpowiedzi wyślemy ofertę i sprawdzimy, czy termin jest wolny.</p></li>
-   <li><h3>Przyjedźcie</h3><p>Pokażemy stodołę, ogród i noclegi. Umówmy się wcześniej, żeby ktoś na Was czekał.</p></li>
-   <li><h3>Umowa i zadatek</h3><p>Podpisujemy umowę, wpłacacie zadatek — termin jest Wasz.</p></li>
-  </ol>
- </div>
-</section>
-
-<section class="band" id="pytania" style="padding-top:0">
- <div class="wrap faq">
-  <h2 class="rv">Pytania</h2>
-  <div id="faq"></div>
- </div>
-</section>
-
-<section class="band contact" id="kontakt">
- <div class="wrap cgrid">
-  <div class="rv">
-   <div class="head"><span class="script" aria-hidden="true">napiszcie</span><h2>Poproście o ofertę</h2></div>
-   <p class="soft">Wszystkie pytania prosimy kierować e-mailem — w odpowiedzi wyślemy aktualną ofertę.</p>
+   <h2 class="script">napiszcie</h2>
+   <p class="soft">Wszystkie pytania prosimy kierować e-mailem — w odpowiedzi wyślemy ofertę.</p>
    <ul class="info">
-    <li><span class="label">E-mail — zapytania i oferta</span><a class="v" href="mailto:kontakt@stodolamazanowka.pl">kontakt@stodolamazanowka.pl</a></li>
-    <li><span class="label">Telefon</span><a class="v" href="tel:+48690025685">+48 690 025 685</a></li>
-    <li><span class="label">Adres</span><span class="v">Mazanówka 13, 21-523 · gm. Tuczna, woj. lubelskie</span></li>
-    <li><span class="label">Instagram · Facebook</span><span class="v"><a href="https://www.instagram.com/stodola.mazanowka/" target="_blank" rel="noopener">@stodola.mazanowka</a> · <a href="https://www.facebook.com/stodolamazanowka/" target="_blank" rel="noopener">/stodolamazanowka</a></span></li>
+    <li><span class="lab">E-mail</span><a href="mailto:kontakt@stodolamazanowka.pl">kontakt@stodolamazanowka.pl</a></li>
+    <li><span class="lab">Telefon</span><a href="tel:+48690025685">+48 690 025 685</a></li>
+    <li><span class="lab">Adres</span>Mazanówka 13, 21-523, gm. Tuczna</li>
+    <li><span class="lab">Instagram · Facebook</span><a href="https://www.instagram.com/stodola.mazanowka/" target="_blank" rel="noopener">@stodola.mazanowka</a> · <a href="https://www.facebook.com/stodolamazanowka/" target="_blank" rel="noopener">/stodolamazanowka</a></li>
    </ul>
+   <div id="faq" style="margin-top:36px"></div>
   </div>
   <form id="form" class="rv" name="zapytanie" method="POST" data-netlify="true" netlify-honeypot="bot" novalidate>
    <input type="hidden" name="form-name" value="zapytanie"><p hidden><label>Nie wypełniaj<input name="bot"></label></p>
-   <div class="row2">
-    <label>Imię i nazwisko<input id="f-name" name="name" autocomplete="name" required></label>
-    <label>E-mail<input id="f-mail" name="email" type="email" autocomplete="email" required></label>
-   </div>
-   <div class="row2">
-    <label>Telefon (opcjonalnie)<input id="f-tel" name="tel" type="tel" autocomplete="tel"></label>
-    <label>Rodzaj przyjęcia<select id="f-type" name="type"><option>Wesele</option><option>Chrzciny / Komunia</option><option>Urodziny / jubileusz</option><option>Event firmowy</option><option>Inne</option></select></label>
-   </div>
-   <div class="row2">
-    <label>Planowana data<input id="f-date" name="date" type="date"></label>
-    <label>Liczba gości<input id="f-guests" name="guests" type="number" min="1" max="250" inputmode="numeric" placeholder="np. 120"></label>
-   </div>
-   <label>Nocleg dla gości<select id="f-stay" name="stay"><option>Tak, chcemy zapytać</option><option>Nie potrzebujemy</option></select></label>
-   <label>Wiadomość<textarea id="f-msg" name="msg" placeholder="Kilka słów o Waszych planach…"></textarea></label>
-   <div><button class="btn" type="submit">Wyślij zapytanie</button></div>
+   <div class="r2"><label><span>Imię i nazwisko</span><input id="f-name" name="name" autocomplete="name" required></label><label><span>E-mail</span><input id="f-mail" name="email" type="email" autocomplete="email" required></label></div>
+   <div class="r2"><label><span>Telefon (opcjonalnie)</span><input id="f-tel" name="tel" type="tel" autocomplete="tel"></label><label><span>Rodzaj przyjęcia</span><select id="f-type" name="type"><option>Wesele</option><option>Chrzciny / Komunia</option><option>Urodziny / jubileusz</option><option>Event firmowy</option><option>Inne</option></select></label></div>
+   <div class="r2"><label><span>Planowana data</span><input id="f-date" name="date" type="date"></label><label><span>Liczba gości</span><input id="f-guests" name="guests" type="number" min="1" max="250" inputmode="numeric"></label></div>
+   <label><span>Nocleg dla gości</span><select id="f-stay" name="stay"><option>Tak, chcemy zapytać</option><option>Nie potrzebujemy</option></select></label>
+   <label><span>Wiadomość</span><textarea id="f-msg" name="msg"></textarea></label>
+   <button class="send" type="submit">Wyślij zapytanie</button>
    <div class="ok" id="ok" role="status" aria-live="polite"></div>
   </form>
  </div>
@@ -377,118 +282,78 @@ footer a{color:var(--cream)}
 </main>
 
 <footer>
- <div class="wrap">
-  <div><span class="script" aria-hidden="true">do zobaczenia</span><span class="label" style="color:#cfc7ba">Stodoła Mazanówka · Mazanówka 13, 21-523</span></div>
-  <div><a href="mailto:kontakt@stodolamazanowka.pl">kontakt@stodolamazanowka.pl</a><br><a href="tel:+48690025685">+48 690 025 685</a></div>
-  <div>© <span id="yr"></span> Stodoła Mazanówka</div>
- </div>
+ <span class="script" aria-hidden="true">do zobaczenia</span>
+ <div class="row lab"><span>Stodoła Mazanówka</span><a href="mailto:kontakt@stodolamazanowka.pl">kontakt@stodolamazanowka.pl</a><span>© <span id="yr"></span></span></div>
 </footer>
-
-<div class="bar"><a class="btn o" href="mailto:kontakt@stodolamazanowka.pl">E-mail</a><a class="btn" href="#kontakt">Poproś o ofertę</a></div>
+<div class="bar lab"><a href="mailto:kontakt@stodolamazanowka.pl">E-mail</a><a href="#kontakt">Poproś o ofertę</a></div>
 
 <script>
 {
 const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const $=id=>document.getElementById(id);
 
 const faq=[
- ['Ilu gości zmieści się na weselu?','Do 150 osób. Układ stołów dobieramy do liczby gości i Waszego pomysłu na przyjęcie.'],
- ['Ile kosztuje wesele w Mazanówce?','Cena zależy od dnia tygodnia i tego, czy planujecie poprawiny. Napiszcie na kontakt@stodolamazanowka.pl — prześlemy aktualną ofertę.'],
- ['Czy możemy wziąć własny catering?','Tak, menu wybieracie sami. Na miejscu jest zaplecze dla cateringu, a sprawdzone firmy chętnie polecimy.'],
- ['Ile osób może u Was nocować?','23 osoby: 15 w Domu Dziadka Staśka (z apartamentem dla Pary Młodej) i 8 w czterech kampówkach na łące, dostępnych w sezonie przy ciepłej pogodzie.'],
- ['Czy można przyjechać i obejrzeć stodołę?','Oczywiście. Napiszcie wcześniej e-mail, żeby ktoś na Was czekał.'],
- ['Gdzie jesteście?','Mazanówka 13, 21-523, gmina Tuczna — ok. 40 km od Białej Podlaskiej. Na miejscu bezpłatny parking.']
+ ['Ilu gości zmieści się na weselu?','Do 150 osób.'],
+ ['Ile kosztuje wesele?','Napiszcie na kontakt@stodolamazanowka.pl — prześlemy aktualną ofertę.'],
+ ['Czy możemy wziąć własny catering?','Tak, menu wybieracie sami. Sprawdzone firmy chętnie polecimy.'],
+ ['Czy można obejrzeć stodołę?','Oczywiście. Napiszcie wcześniej, żeby ktoś na Was czekał.'],
+ ['Gdzie jesteście?','Mazanówka 13, gm. Tuczna — ok. 40 km od Białej Podlaskiej. Bezpłatny parking.']
 ];
-document.getElementById('faq').innerHTML=faq.map(([q,a])=>`<details class="rv"><summary>${q}</summary><p>${a}</p></details>`).join('');
+$('faq').innerHTML=faq.map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join('');
 
-const menu=document.getElementById('menu'),bg=document.getElementById('burger');
-bg.addEventListener('click',()=>{const o=menu.classList.toggle('open');bg.setAttribute('aria-expanded',o)});
+const menu=$('menu'),bg=$('burger');
+bg.addEventListener('click',()=>bg.setAttribute('aria-expanded',menu.classList.toggle('open')));
 menu.addEventListener('click',e=>{if(e.target.closest('a')){menu.classList.remove('open');bg.setAttribute('aria-expanded','false')}});
-document.getElementById('yr').textContent=new Date().getFullYear();
-const now=new Date(),pad=n=>String(n).padStart(2,'0'),today=`${now.getFullYear()}-${pad(now.getMonth()+1)}-${pad(now.getDate())}`;
-
-const day=[
- ['Przygotowania','Przygotujecie się na miejscu — apartament dla Pary Młodej ma osobne wejście.','suknia','Marynarka i suknia ślubna zawieszone na starych drewnianych wrotach'],
- ['Ślub w plenerze','Ceremonia w ogrodzie, wśród starych drzew, lawendy i drewnianych altan.','ogrod-stodolka','Ogród z drewnianą altaną z zasłonami, starą stodółką i kampówkami w tle'],
- ['Przyjęcie','Cegła, drewniane belki i żyrandole. Do 150 gości przy stołach udekorowanych po Waszemu.','stodola-wnetrze','Wnętrze stodoły z żyrandolami i długimi stołami gotowymi na wesele'],
- ['Wieczór w ogrodzie','Leżaki, bele słomy, ognisko i girlandy świateł.','chillout','Strefa chillout w ogrodzie: leżaki, bele słomy i girlandy żarówek'],
- ['Noc i poranek','Goście śpią kilka kroków dalej — w domu i w kampówkach na łące.','kampowki-dwie','Dwie drewniane kampówki A-frame na łące w słoneczny dzień']
-];
-const steps=document.getElementById('steps'),stage=document.getElementById('stage');
-steps.innerHTML=day.map(([t,d],i)=>`<li><button type="button" role="tab" id="st${i}" aria-controls="stage" aria-selected="${i?'false':'true'}" tabindex="${i?-1:0}"><i>0${i+1}</i><b>${t}</b><span>${d}</span></button></li>`).join('');
-stage.innerHTML=day.map(([,,f,a],i)=>`<img src="img/${f}-s.webp" alt="${a}" ${i?'loading="lazy" aria-hidden="true"':'class="on"'}>`).join('')+'<figcaption class="label" id="stcap">01 / 05</figcaption>';
-stage.setAttribute('role','tabpanel');stage.setAttribute('aria-labelledby','st0');
-const tabs=[...steps.querySelectorAll('button')],imgs=[...stage.querySelectorAll('img')],cap=document.getElementById('stcap');let di=0,timer=null;
-const pick=(i,focus)=>{di=(i+day.length)%day.length;tabs.forEach((t,k)=>{t.setAttribute('aria-selected',k===di);t.tabIndex=k===di?0:-1});imgs.forEach((m,k)=>{m.classList.toggle('on',k===di);m.toggleAttribute('aria-hidden',k!==di)});stage.setAttribute('aria-labelledby','st'+di);cap.textContent=`0${di+1} / 0${day.length}`;if(focus)tabs[di].focus()};
-const stop=()=>{clearInterval(timer);timer=null};
-tabs.forEach((t,k)=>t.addEventListener('click',()=>{stop();pick(k)}));
-steps.addEventListener('keydown',e=>{const m={ArrowDown:1,ArrowRight:1,ArrowUp:-1,ArrowLeft:-1}[e.key];if(m){e.preventDefault();stop();pick(di+m,true)}});
-if(!reduce){const dio=new IntersectionObserver(([x])=>{if(x.isIntersecting){timer=setInterval(()=>pick(di+1),5000);dio.disconnect()}},{threshold:.5});dio.observe(stage)}
-stage.addEventListener('pointerenter',stop);
+$('yr').textContent=new Date().getFullYear();
 
 const groups={
- 'Stodoła':[['stodola-wnetrze','Stodoła gotowa na przyjęcie'],['stol-kwiaty','Kwiaty i złote krzesła'],['suknia','Suknia na wrotach starej stodoły'],['stodola-noc','Stodoła nocą']],
- 'Ogród':[['ogrod-stodolka','Ogród, altana i stara stodółka'],['chillout','Strefa chillout'],['goscie-ogrod','Goście na belach słomy'],['para-wieczor','Para Młoda wieczorem'],['kampowka-ognisko','Miejsce na ognisko']],
- 'Noclegi':[['kampowki-trzy','Kampówki na łące'],['kampowki-dwie','Kampówki w słońcu'],['pokoj-makrama','Pokój z makramą'],['pokoj-zielona-narzuta','Pokój z podwójnym łóżkiem'],['pokoj-dwa-lozka','Pokój z dwoma łóżkami'],['pokoj-zelazne-lozko','Pokój z kutym łóżkiem'],['korytarz','Korytarz Domu Dziadka Staśka'],['lazienka','Łazienka'],['okno','Okno na ogród']]
+ 'Stodoła':[['stodola-wnetrze','Stodoła gotowa na przyjęcie'],['stol-kwiaty','Kwiaty na stołach'],['suknia','Suknia na wrotach'],['stodola-noc','Stodoła nocą']],
+ 'Ogród':[['ogrod-stodolka','Ogród i altana'],['chillout','Strefa chillout'],['goscie-ogrod','Goście na belach słomy'],['para-wieczor','Para Młoda wieczorem'],['kampowka-ognisko','Ognisko']],
+ 'Noclegi':[['kampowki-trzy','Kampówki na łące'],['kampowki-dwie','Kampówki w słońcu'],['pokoj-makrama','Pokój z makramą'],['pokoj-zielona-narzuta','Pokój dwuosobowy'],['pokoj-dwa-lozka','Pokój z dwoma łóżkami'],['pokoj-zelazne-lozko','Pokój z kutym łóżkiem'],['korytarz','Korytarz'],['lazienka','Łazienka'],['okno','Okno na ogród']]
 };
-const chips=document.getElementById('chips'),track=document.getElementById('track');let photos=[];
-const render=g=>{photos=groups[g];track.innerHTML=photos.map(([f,c],i)=>`<figure class="bw"><button type="button" data-i="${i}" aria-label="Powiększ: ${c}"><img src="img/${f}-s.webp" alt="${c}" width="540" height="720" loading="lazy"></button><figcaption class="label">${c}</figcaption></figure>`).join('');track.scrollLeft=0;chips.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.g===g));track.querySelectorAll('.bw').forEach(el=>cio&&cio.observe(el))};
-chips.innerHTML=Object.keys(groups).map(g=>`<button type="button" data-g="${g}" aria-pressed="false">${g} · ${groups[g].length}</button>`).join('');
+const chips=$('chips'),track=$('track');let photos=[];
+const render=g=>{photos=groups[g];track.innerHTML=photos.map(([f,c],i)=>`<button type="button" data-i="${i}" aria-label="Powiększ: ${c}"><img src="img/${f}-s.webp" alt="${c}" width="540" height="720" loading="lazy"><span class="lab">${c}</span></button>`).join('');track.scrollLeft=0;chips.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.g===g))};
+chips.innerHTML=Object.keys(groups).map(g=>`<button type="button" class="lab" data-g="${g}">${g}</button>`).join('');
 chips.addEventListener('click',e=>{const b=e.target.closest('button');if(b)render(b.dataset.g)});
-const step=d=>{const f=track.querySelector('figure');track.scrollBy({left:d*(f?f.offsetWidth+18:300),behavior:reduce?'auto':'smooth'})};
-document.getElementById('gprev').addEventListener('click',()=>step(-1));
-document.getElementById('gnext').addEventListener('click',()=>step(1));
-track.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();step(1)}if(e.key==='ArrowLeft'){e.preventDefault();step(-1)}});
-const lb=document.getElementById('lb'),lbi=document.getElementById('lbi'),lbc=document.getElementById('lbc');let cur=0;
+const lb=$('lb'),lbi=$('lbi'),lbc=$('lbc');let cur=0;
 const show=i=>{cur=(i+photos.length)%photos.length;const [f,c]=photos[cur];lbi.src=`img/${f}.webp`;lbi.alt=c;lbc.textContent=c};
 track.addEventListener('click',e=>{const b=e.target.closest('button[data-i]');if(!b)return;show(+b.dataset.i);if(lb.showModal)lb.showModal()});
-document.getElementById('lbx').addEventListener('click',()=>lb.close());
-document.getElementById('lbp').addEventListener('click',()=>show(cur-1));
-document.getElementById('lbn').addEventListener('click',()=>show(cur+1));
+$('lbx').addEventListener('click',()=>lb.close());$('lbp').addEventListener('click',()=>show(cur-1));$('lbn').addEventListener('click',()=>show(cur+1));
 lb.addEventListener('click',e=>{if(e.target===lb)lb.close()});
 lb.addEventListener('keydown',e=>{if(e.key==='ArrowRight')show(cur+1);if(e.key==='ArrowLeft')show(cur-1)});
 
-const sd=document.getElementById('sd'),card=document.getElementById('sdcard'),fdate=document.getElementById('f-date');
-sd.min=today;fdate.min=today;
+const now=new Date(),pad=n=>String(n).padStart(2,'0'),today=`${now.getFullYear()}-${pad(now.getMonth()+1)}-${pad(now.getDate())}`;
+const sd=$('sd'),out=$('out'),fdate=$('f-date');sd.min=today;fdate.min=today;
 const DAYS=['niedziela','poniedziałek','wtorek','środa','czwartek','piątek','sobota'];
 const MON=['stycznia','lutego','marca','kwietnia','maja','czerwca','lipca','sierpnia','września','października','listopada','grudnia'];
-const SEASON=['zimowa, kameralna stodoła','zimowa, kameralna stodoła','przedwiośnie — stodoła pełna świec','wiosna budzi ogród','kwitnący ogród i ciepłe wieczory','najdłuższe dni w roku','lato na łące, ognisko do rana','złote światło i ciepłe noce','babie lato w ogrodzie','jesień w złocie i brązie','jesienna, nastrojowa stodoła','zimowa, kameralna stodoła'];
-const drawCard=v=>{
- if(!v){card.innerHTML=`<span class="label">Wasz weekend</span><p class="big">Wybierzcie datę</p><ul><li>Pokażemy dzień tygodnia i ile zostało dni</li><li>Podpowiemy, co daje ta pora roku</li><li>Jednym kliknięciem przeniesiecie datę do zapytania</li></ul>`;return}
- const [y,m,d]=v.split('-').map(Number),dt=new Date(y,m-1,d),t0=new Date(now.getFullYear(),now.getMonth(),now.getDate());
- const days=Math.round((dt-t0)/864e5);if(isNaN(days))return;if(days<0){card.innerHTML='<span class="label">Hmm</span><p class="big">Ta data już minęła</p>';return}
- const camp=m>=5&&m<=9,dow=dt.getDay();
- card.innerHTML=`<div><span class="label">${DAYS[dow]}</span><p class="big">${d} ${MON[m-1]} ${y}</p></div>
- <ul><li>Do Waszego dnia: <b>${days} ${days===1?'dzień':'dni'}</b></li>
- <li>Pora roku: <b>${SEASON[m-1]}</b></li>
- <li>Noclegi: <b>${camp?'dom + kampówki na łące, 23 miejsca':'Dom Dziadka Staśka, 15 miejsc'}</b></li>
- ${m===5||m===9?'<li>Chłodniejszy wieczór? <b>Parasole grzewcze w chillout</b></li>':''}
- ${dow===6?'<li>Sobota — <b>zapytajcie też o poprawiny w niedzielę</b></li>':''}</ul>
- <a class="btn" href="#kontakt" id="sdgo">Zapytaj o ten termin</a>`;
- document.getElementById('sdgo').addEventListener('click',()=>{fdate.value=v;setTimeout(()=>document.getElementById('f-name').focus({preventScroll:true}),700)});
+const SEASON=['zimowa, kameralna stodoła','zimowa, kameralna stodoła','stodoła pełna świec','wiosna budzi ogród','kwitnący ogród','najdłuższe dni w roku','lato na łące, ognisko do rana','złote światło, ciepłe noce','babie lato w ogrodzie','jesień w złocie','jesienna, nastrojowa stodoła','zimowa, kameralna stodoła'];
+const draw=v=>{
+ if(!v){out.innerHTML='<p class="soft">Wybierzcie datę — pokażemy, jak może wyglądać Wasz weekend.</p>';return}
+ const [y,m,d]=v.split('-').map(Number),dt=new Date(y,m-1,d),days=Math.round((dt-new Date(now.getFullYear(),now.getMonth(),now.getDate()))/864e5);
+ if(isNaN(days))return;if(days<0){out.innerHTML='<p>Ta data już minęła.</p>';return}
+ out.innerHTML=`<p>${DAYS[dt.getDay()]}, ${d} ${MON[m-1]} ${y}</p><p>do Waszego dnia: ${days} dni</p><p>${SEASON[m-1]}</p><p>noclegi: ${m>=5&&m<=9?'dom + kampówki, 23 miejsca':'dom, 15 miejsc'}</p><p style="margin-top:18px"><a href="#kontakt" id="sdgo">zapytajcie o ten termin →</a></p>`;
+ $('sdgo').addEventListener('click',()=>{fdate.value=v});
 };
-sd.addEventListener('change',()=>drawCard(sd.value));drawCard('');
+sd.addEventListener('change',()=>draw(sd.value));draw('');
 
-const form=document.getElementById('form'),ok=document.getElementById('ok');
+const form=$('form'),ok=$('ok');
 form.addEventListener('submit',e=>{
  e.preventDefault();
- const v=id=>document.getElementById(id).value.trim();
+ const v=id=>$(id).value.trim();
  if(!v('f-name')||!v('f-mail')){ok.className='ok show';ok.textContent='Podajcie proszę imię i e-mail — na niego wyślemy ofertę.';return}
  const txt=`Zapytanie o ofertę — Stodoła Mazanówka\nImię i nazwisko: ${v('f-name')}\nE-mail: ${v('f-mail')}\nTelefon: ${v('f-tel')||'—'}\nRodzaj: ${v('f-type')}\nData: ${v('f-date')||'—'}\nGoście: ${v('f-guests')||'—'}\nNocleg: ${v('f-stay')}\nWiadomość: ${v('f-msg')||'—'}`;
  const href='mailto:kontakt@stodolamazanowka.pl?subject='+encodeURIComponent('Zapytanie o ofertę: '+v('f-type')+(v('f-date')?' '+v('f-date'):''))+'&body='+encodeURIComponent(txt);
  const btn=form.querySelector('[type=submit]');btn.disabled=true;btn.textContent='Wysyłanie…';
  fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(form)).toString()})
- .then(r=>{if(!r.ok)throw 0;ok.className='ok show';ok.innerHTML='<b>Dziękujemy!</b> Zapytanie dotarło — ofertę wyślemy na podany e-mail.';form.reset()})
- .catch(()=>{ok.className='ok show';
-  ok.innerHTML=`Nie udało się wysłać formularza. Wyślijcie zapytanie na <b>kontakt@stodolamazanowka.pl</b>.<pre>${esc(txt)}</pre><div class="cta" style="margin-top:8px"><a class="btn" href="${href}">Otwórz e-mail</a><button type="button" class="btn o" id="cp">Kopiuj treść</button></div>`;
-  document.getElementById('cp').addEventListener('click',async ev=>{try{await navigator.clipboard.writeText(txt);ev.target.textContent='Skopiowano'}catch(_){ev.target.textContent='Zaznaczcie tekst powyżej'}})})
+ .then(r=>{if(!r.ok)throw 0;ok.className='ok show';ok.innerHTML='<b>Dziękujemy!</b> Ofertę wyślemy na podany e-mail.';form.reset()})
+ .catch(()=>{ok.className='ok show';ok.innerHTML=`Nie udało się wysłać formularza. Napiszcie na <b>kontakt@stodolamazanowka.pl</b>.<pre>${esc(txt)}</pre><a class="send" href="${href}">Otwórz e-mail</a> &nbsp; <button type="button" class="send" id="cp">Kopiuj treść</button>`;
+  $('cp').addEventListener('click',async ev=>{try{await navigator.clipboard.writeText(txt);ev.target.textContent='Skopiowano'}catch(_){ev.target.textContent='Zaznaczcie tekst powyżej'}})})
  .finally(()=>{btn.disabled=false;btn.textContent='Wyślij zapytanie'});
 });
 
-const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
-document.querySelectorAll('.rv').forEach(el=>io.observe(el));
-var cio=new IntersectionObserver(es=>es.forEach(x=>x.target.classList.toggle('inview',x.intersectionRatio>.6)),{threshold:[0,.6,1]});
-document.querySelectorAll('.bw').forEach(el=>cio.observe(el));
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('on');io.unobserve(x.target)}}),{threshold:.1});
+document.querySelectorAll('.rv').forEach(el=>reduce?el.classList.add('on'):io.observe(el));
 render('Stodoła');
 }
 </script>
