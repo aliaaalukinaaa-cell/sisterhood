@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://stodolamazanowka.pl/sitemap.xml
