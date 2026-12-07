@@ -81,10 +81,8 @@ header{position:sticky;top:0;z-index:20;background:#ffffffee;backdrop-filter:blu
 .card.story .quote p{margin:0}
 .card.story .sig{display:block;text-align:right;margin-top:16px;color:var(--c)}
 .card.story .pic{position:relative;display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:clamp(24px,4vw,56px);align-items:center;margin:clamp(-10px,-1vw,0px) auto 0;max-width:880px}
-.dream{position:relative;margin:clamp(30px,5vw,56px) 0 0;overflow:hidden;transform:rotate(-1.5deg);box-shadow:0 18px 40px -22px #00000059}
-.dream img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;filter:blur(1.2px) saturate(1.15) contrast(1.02) sepia(.12)}
-.dream .glow{position:absolute;inset:0;height:100%;filter:blur(14px) saturate(1.4) brightness(1.15);mix-blend-mode:screen;opacity:.55}
-.dream::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 45%,transparent 45%,#f4d9c466 100%);pointer-events:none}
+.dream{margin:clamp(30px,5vw,56px) 0 0}
+.dream img{display:block;width:100%;height:auto}
 .card.story .side .lab{display:block;margin-top:22px;color:var(--c)}
 .card.story .mnote{margin:14px 0 0;font:15px/1.5 "EB Garamond",Georgia,serif;color:var(--soft)}
 .card.story .motto{font:400 clamp(16px,1.5vw,19px)/1.45 "Courier Prime",monospace;text-transform:uppercase;color:var(--ink);margin:0}
@@ -281,7 +279,7 @@ footer a{text-decoration:none}
    <span class="lab sig">Napisz z nami swoją historię</span>
   </div>
   <div class="pic">
-   <figure class="dream"><img src="img/para-droga.webp" alt="Para Młoda biegnie, trzymając się za ręce, polną drogą wśród zbóż; za nimi turkusowy maluch" width="662" height="554" loading="lazy"><img src="img/para-droga.webp" alt="" aria-hidden="true" class="glow" width="662" height="554" loading="lazy"></figure>
+   <figure class="dream"><img src="img/para-droga.webp" alt="Para Młoda biegnie, trzymając się za ręce, polną drogą wśród zbóż; za nimi turkusowy maluch" width="662" height="554" loading="lazy"></figure>
    <div class="side">
     <p class="motto">Są miejsca, które się ogląda. I&nbsp;takie, które się czuje.</p>
     <p class="mnote">To my, w dniu naszego ślubu. Polną drogą, wśród zbóż, w lipcowym słońcu.</p>
