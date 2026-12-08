@@ -244,6 +244,24 @@ footer a{text-decoration:none}
 @media(max-width:700px){.bar{display:flex}}
 .rv{opacity:0;transform:translateY(18px);transition:opacity .9s,transform .9s}.rv.on{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+.story2{padding:clamp(70px,9vw,130px) max(6vw,20px)}
+.story2 .in{max-width:1180px;margin:0 auto}
+.srow{display:flex;justify-content:space-between;border-top:1px solid var(--ink);padding-top:14px}
+.srow.bot{border-top:0;border-bottom:1px solid var(--ink);padding:0 0 14px;margin-top:clamp(50px,7vw,90px)}
+.sgrid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(30px,5vw,80px);margin-top:clamp(50px,7vw,90px);align-items:start}
+.sph{grid-column:2;grid-row:1/3;margin:clamp(40px,5vw,70px) 0 0;position:sticky;top:90px}
+.sph img{display:block;width:100%;height:auto}
+.sph figcaption{margin-top:12px;text-align:right;color:var(--soft)}
+.stext{grid-column:1;grid-row:2;position:relative;z-index:2}
+.shead{grid-column:1/3;grid-row:1;position:relative;z-index:3;margin:0;pointer-events:none}
+.shead{font-size:clamp(84px,11vw,170px);line-height:.72;transform:rotate(-8deg);white-space:nowrap;margin-bottom:clamp(30px,4vw,50px)!important}
+.shead span{display:block;padding-left:1.5em}
+.stext .slead{text-align:left;font:500 clamp(20px,2vw,26px)/1.2 Inter,Helvetica,Arial,sans-serif;text-transform:uppercase;color:var(--c);margin:0 0 22px;letter-spacing:.01em}
+.stext p{font:400 17px/1.6 "EB Garamond",Georgia,serif;color:#3b3b3b;margin:0 0 16px;text-align:justify;hyphens:auto}
+.stext p:not(.slead)+p::first-letter{}
+.stext .slast{color:var(--c);font-style:italic}
+.stext .sig{display:block;text-align:right;color:var(--c);margin-top:26px}
+@media(max-width:860px){.sgrid{grid-template-columns:1fr}.shead{grid-column:1;font-size:84px}.shead span{padding-left:1em}.sph{grid-column:1;grid-row:2;position:static;margin:0}.stext{grid-row:3}}
 </style>
 </head>
 <body>
@@ -267,16 +285,22 @@ footer a{text-decoration:none}
  <div class="hcorner lab"><span>Wesela w stodole · 150 gości</span><span>Mazanówka 13 · gm. Tuczna</span></div>
 </section>
 
-<section class="card story" id="historia">
- <div class="corner t lab"><span>Nasza historia</span><span>Od dziadka Staśka</span></div>
- <div class="in rv">
-  <div class="quote">
-   <p>Najpierw był dziadek Stasiek. I stodoła, w której przez lata było siano, a potem już nic. Drewno pociemniało, trawa podeszła pod same wrota. Przez szpary w deskach wchodziło światło i kładło się na klepisku wąskimi pasami. Nie zaglądał tu nikt poza wiatrem. Potem było ich dwoje. Szukali miejsca na własny ślub i nigdzie nie poczuli, że to jest to. Wrócili do Mazanówki pod wieczór i otworzyli wrota. W środku był kurz, zapach starego drewna i cisza, której nie ma w mieście. Stali chwilę i zobaczyli to, czego jeszcze nie było widać: długie stoły na klepisku, żarówki pod belkami, muzykę, która wychodzi przez otwarte wrota i rozchodzi się po polach aż do lasu. Tamtymi dwojgiem byliśmy my. Nasza historia zaczęła się tutaj. Od tamtej pory narodziło się tu wiele miłosnych historii i wiele szczęśliwych chwil. Mamy nadzieję, że Wy zaczniecie tu pisać swoją.</p>
-   <span class="lab sig">Napisz z nami swoją historię</span>
+<section class="story2" id="historia">
+ <div class="in">
+  <div class="srow lab"><span>Nasza historia</span><span>Od dziadka Staśka</span></div>
+  <div class="sgrid">
+   <h2 class="script shead rv">nasza <span>historia</span></h2>
+   <figure class="sph rv"><img src="img/para-droga.webp" alt="Para Młoda biegnie, trzymając się za ręce, polną drogą wśród zbóż; za nimi turkusowy maluch" width="2000" height="1333" loading="lazy"><figcaption class="lab">20.07.2019 · Mazanówka</figcaption></figure>
+   <div class="stext rv">
+    <p class="slead">Najpierw był dziadek Stasiek.</p>
+    <p>I stodoła, w której przez lata było siano, a potem już nic. Drewno pociemniało, trawa podeszła pod same wrota. Przez szpary w deskach wchodziło światło i kładło się na klepisku wąskimi pasami. Nie zaglądał tu nikt poza wiatrem.</p>
+    <p>Potem było ich dwoje. Szukali miejsca na własny ślub i nigdzie nie poczuli, że to jest to. Wrócili do Mazanówki pod wieczór i otworzyli wrota. W środku był kurz, zapach starego drewna i cisza, której nie ma w mieście. Stali chwilę i zobaczyli to, czego jeszcze nie było widać: długie stoły na klepisku, żarówki pod belkami, muzykę, która wychodzi przez otwarte wrota i rozchodzi się po polach aż do lasu.</p>
+    <p class="slast">Tamtymi dwojgiem byliśmy my. Nasza historia zaczęła się tutaj. Od tamtej pory narodziło się tu wiele miłosnych historii i wiele szczęśliwych chwil. Mamy nadzieję, że Wy zaczniecie tu pisać swoją.</p>
+    <span class="lab sig">Napisz z nami swoją historię</span>
+   </div>
   </div>
-  <figure class="pic"><img src="img/para-droga.webp" alt="Para Młoda biegnie, trzymając się za ręce, polną drogą wśród zbóż; za nimi turkusowy maluch" width="2000" height="1333" loading="lazy"></figure>
+  <div class="srow lab bot"><span>Lipiec</span><span>2019</span></div>
  </div>
- <div class="corner b lab"><span>Lipiec</span><span>2019</span></div>
 </section>
 
 <section class="sec moment" id="chwila">
