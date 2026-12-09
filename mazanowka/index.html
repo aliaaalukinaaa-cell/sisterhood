@@ -372,8 +372,8 @@ header.hide{transform:translateY(-100%)}
 @keyframes scrl{to{top:100%}}
 @media(max-width:700px){.scrl{display:none}}
 /* pisane nagłówki: efekt pisania */
-.wr{clip-path:inset(-20% 100% -40% -5%);transition:clip-path 1.6s cubic-bezier(.6,.1,.2,1)}
-.wr.wr-on{clip-path:inset(-20% -5% -40% -5%)}
+.wr{-webkit-mask-image:linear-gradient(90deg,#000 45%,#0000 55%);mask-image:linear-gradient(90deg,#000 45%,#0000 55%);-webkit-mask-size:240% 100%;mask-size:240% 100%;-webkit-mask-position:100% 0;mask-position:100% 0;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;transition:-webkit-mask-position 1.8s cubic-bezier(.6,.1,.2,1),mask-position 1.8s cubic-bezier(.6,.1,.2,1)}
+.wr.wr-on{-webkit-mask-position:0 0;mask-position:0 0}
 /* zdjęcia */
 .tilt{transition:transform .5s cubic-bezier(.2,.7,.2,1);transform-style:preserve-3d;will-change:transform}
 .jph{overflow:visible}.jph img{transition:transform .8s cubic-bezier(.2,.7,.2,1),box-shadow .6s}
@@ -395,7 +395,7 @@ header.hide{transform:translateY(-100%)}
 .top circle{fill:none;stroke:var(--c);stroke-width:1.5}
 .top:hover{transform:translateY(-4px)}
 @media(max-width:700px){.top{bottom:80px;right:16px;width:46px;height:46px}}
-@media(prefers-reduced-motion:reduce){.brand .script .ch,.hero .stmt span{animation:none;opacity:1;transform:none}.wr{clip-path:none}.scrl::after{animation:none}}
+@media(prefers-reduced-motion:reduce){.brand .script .ch,.hero .stmt span{animation:none;opacity:1;transform:none}.wr{-webkit-mask-image:none;mask-image:none}.scrl::after{animation:none}}
 </style>
 </head>
 <body>
@@ -670,8 +670,9 @@ form.addEventListener('submit',e=>{
 
 const syncPills=()=>document.querySelectorAll('.pills').forEach(g=>{const val=$(g.dataset.for).value;g.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.textContent===val))});
 document.querySelectorAll('.pills').forEach(g=>g.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;$(g.dataset.for).value=b.textContent;syncPills()}));
-const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('on');io.unobserve(x.target)}}),{threshold:.1});
-document.querySelectorAll('.rv').forEach(el=>reduce?el.classList.add('on'):io.observe(el));
+let rvs=[...document.querySelectorAll('.rv')];
+const rvChk=()=>{rvs=rvs.filter(el=>{if(reduce||el.getBoundingClientRect().top<innerHeight*.94){el.classList.add('on');return false}return true});if(!rvs.length){removeEventListener('scroll',rvChk);removeEventListener('resize',rvChk)}};
+addEventListener('scroll',rvChk,{passive:true});addEventListener('resize',rvChk);rvChk();addEventListener('load',rvChk);
 render('Stodoła');
 }
 </script>
