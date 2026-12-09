@@ -53,9 +53,12 @@ header{position:sticky;top:0;z-index:20;background:#ffffffee;backdrop-filter:blu
 .hero{min-height:calc(100svh - 52px)}
 .hero .hwrap{position:relative;z-index:1;text-align:center;padding:60px max(6vw,20px)}
 .brand{margin:0;display:flex;flex-direction:column;align-items:center}
-.brand .script{font-size:clamp(50px,10.5vw,164px);transform:rotate(-4deg);line-height:1.05}
-.hero .stmt{font:500 clamp(14px,1.5vw,19px)/1.35 Inter,Helvetica,Arial,sans-serif;text-transform:uppercase;color:#fff;text-shadow:0 1px 12px #3a211755;width:min(84vw,520px);margin:clamp(30px,4.4vw,56px) auto 0;text-align:justify;text-align-last:left;letter-spacing:.01em}
-@media(max-width:700px){.hero .stmt{text-align:left;text-align-last:left;font-size:15px}}
+.brand .script{display:block;white-space:nowrap;font-size:clamp(30px,6.4vw,112px);line-height:1.1}
+@media(max-width:700px){.brand .script{font-size:8.6vw}.hero .stmt{font-size:3.6vw!important}}
+.hblock{width:fit-content;margin:0 auto}
+.hero .stmt{font:500 clamp(10.5px,2.3vw,38px)/1.4 Inter,Helvetica,Arial,sans-serif;text-transform:uppercase;color:var(--c);margin:clamp(6px,1vw,14px) 0 0;letter-spacing:.02em}
+.hero .stmt span{display:block;white-space:nowrap;text-align:left}
+.hero .brand,.hero .stmt{text-shadow:0 0 22px #fff9}
 .hcorner{position:absolute;left:max(6vw,20px);right:max(6vw,20px);bottom:28px;display:flex;justify-content:space-between;gap:12px;z-index:1;color:var(--c)}
 .intro{padding:clamp(60px,8vw,110px) max(6vw,20px)}
 .intro .in{max-width:640px;text-align:center}
@@ -329,8 +332,10 @@ footer a{text-decoration:none}
  <img src="img/tort.webp" alt="" fetchpriority="high">
  <img class="smear" src="img/tort.webp" alt="" aria-hidden="true">
  <div class="hwrap">
-  <h1 class="brand"><span class="script">Stodoła Mazanówka</span></h1>
-  <p class="stmt">Bo wesele zaczyna się tam, gdzie wszyscy goście czują się jak u siebie w domu.</p>
+  <div class="hblock">
+   <h1 class="brand"><span class="script">Stodoła Mazanówka</span></h1>
+   <p class="stmt"><span>Bo wesele zaczyna się tam, gdzie wszyscy</span> <span>goście czują się jak u siebie w domu.</span></p>
+  </div>
  </div>
  <div class="hcorner lab"><span>Wesela w stodole · 150 gości</span><span>Mazanówka 13 · gm. Tuczna</span></div>
 </section>
@@ -583,6 +588,11 @@ const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.targ
 document.querySelectorAll('.rv').forEach(el=>reduce?el.classList.add('on'):io.observe(el));
 render('Stodoła');
 }
+</script>
+<script>
+(function(){var b=document.querySelector('.hero .brand .script'),ls=document.querySelectorAll('.hero .stmt span');
+function fit(){var W=b.getBoundingClientRect().width;ls.forEach(function(e){e.style.letterSpacing='0';e.style.marginRight='0';var r=document.createRange();r.selectNodeContents(e);var w=r.getBoundingClientRect().width,n=e.textContent.length;var d=(W-w)/(n-1);e.style.letterSpacing=d+'px';e.style.marginRight=(-d)+'px'})}
+fit();(document.fonts&&document.fonts.ready||Promise.resolve()).then(fit);addEventListener('resize',fit)})();
 </script>
 </body>
 </html>
