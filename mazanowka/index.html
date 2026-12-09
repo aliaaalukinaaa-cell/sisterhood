@@ -249,8 +249,10 @@ footer a{text-decoration:none}
 .mar{font-family:Marcellus,"EB Garamond",serif;font-weight:400;text-transform:uppercase;letter-spacing:.12em;color:#3a2117}
 .journal{background:#fff;padding:clamp(70px,9vw,130px) max(5vw,16px);color:#3a2117}
 .book{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;background:#e9e5dd;position:relative}
-.jl{margin:0;position:relative;min-height:100%}
-.jl img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:46% 50%}
+.jlp{display:flex;flex-direction:column;background:#e9e5dd}
+.jl{margin:0;position:relative;aspect-ratio:3/2}
+.jlb{flex:1;display:flex;flex-direction:column;justify-content:flex-end;padding:clamp(24px,3vw,40px) clamp(40px,5vw,72px) clamp(30px,3.6vw,52px) clamp(24px,2.6vw,34px)}
+.jl img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .jr{display:flex;flex-direction:column;padding:clamp(18px,2.2vw,30px) clamp(24px,2.6vw,34px) clamp(30px,3.6vw,52px) clamp(44px,5.4vw,84px)}
 .jtop{display:flex;justify-content:space-between;color:#6f5a4d;font-size:9.5px;letter-spacing:.16em;font-weight:500}
 .jtl{position:absolute;z-index:1;top:0;left:0;right:0;padding:clamp(18px,2.2vw,30px) clamp(18px,2.4vw,32px);justify-content:flex-start;gap:clamp(30px,6vw,90px);color:#fffffff0}
@@ -262,13 +264,15 @@ footer a{text-decoration:none}
 .jtxt{max-width:470px}
 .jtxt p{font:400 14.5px/1.8 Inter,Helvetica,Arial,sans-serif;color:#4a3428;margin:0 0 1.1em}
 .jtxt .jlead{font:400 13px/1.5 Marcellus,serif;letter-spacing:.22em;text-transform:uppercase;color:var(--c);margin-bottom:1.3em}
-.jlist{list-style:none;margin:auto calc(-1 * clamp(24px,2.6vw,34px)) 0 0;padding:clamp(26px,3vw,44px) 0 0}
+.jlb .lab{color:#8a7466}
+.jlist{list-style:none;margin:0;padding:0}
+.jlist li:first-child{border-top:1px solid #c9bdb0}
 .jlist li{border-bottom:1px solid #c9bdb0;font:400 12px/1 Marcellus,serif;letter-spacing:.22em;text-transform:uppercase;color:#3a2117}
 .jlist li,.jlist a{display:flex;gap:22px;padding:15px 0}
 .jlist li:has(a){padding:0}
 .jlist a{color:var(--c);text-decoration:none;width:100%}
 .jlist span{width:22px;color:#9a8677}
-@media(max-width:860px){.book{grid-template-columns:1fr}.jl{aspect-ratio:3/2}.jl img{object-position:50% 50%}.rings{display:none}.jtl span:nth-child(2){display:none}.jr{padding:28px 22px 34px}}
+@media(max-width:860px){.book{grid-template-columns:1fr}.jlb{order:2;padding:6px 22px 30px}.jlp{display:contents}.rings{display:none}.jtl span:nth-child(2){display:none}.jr{padding:28px 22px 34px}}
 
 
 /* częste pytania — bloki */
@@ -333,7 +337,7 @@ footer a{text-decoration:none}
 
 <section class="journal" id="historia" aria-label="Nasza historia">
  <div class="book rv">
-  <figure class="jl"><div class="jtop jtl lab"><span>Stodoła Mazanówka</span><span>Nasza historia</span><span>2019</span></div><img src="img/para-droga.webp" alt="Para Młoda biegnie, trzymając się za ręce, polną drogą wśród zbóż; za nimi turkusowy maluch" width="2000" height="1333" loading="lazy"></figure>
+  <div class="jlp"><figure class="jl"><div class="jtop jtl lab"><span>Stodoła Mazanówka</span><span>Nasza historia</span><span>2019</span></div><img src="img/para-droga.webp" alt="Para Młoda biegnie, trzymając się za ręce, polną drogą wśród zbóż; za nimi turkusowy maluch" width="2000" height="1333" loading="lazy"></figure><div class="jlb"><ul class="jlist"><li><span>I</span>Od dziadka Staśka</li><li><span>II</span>Ślub · 20.07.2019</li><li><a href="#kontakt"><span>III</span>Wasza historia</a></li></ul></div></div>
   <div class="rings" aria-hidden="true"><svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="rg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbfaf7"/><stop offset=".45" stop-color="#b3aea7"/><stop offset="1" stop-color="#77726b"/></linearGradient></defs></svg><i style="top:6%"><svg viewBox="0 0 48 18"><ellipse cx="8" cy="11" rx="2.6" ry="3" fill="#3a2a22" opacity=".55"/><ellipse cx="40" cy="11" rx="2.6" ry="3" fill="#3a2a22" opacity=".55"/><path d="M8 11C8 2 40 2 40 11" fill="none" stroke="url(#rg)" stroke-width="2.4" stroke-linecap="round"/></svg></i><i style="top:12%"><svg viewBox="0 0 48 18"><ellipse cx="8" cy="11" rx="2.6" ry="3" fill="#3a2a22" opacity=".55"/><ellipse cx="40" cy="11" rx="2.6" ry="3" fill="#3a2a22" opacity=".55"/><path d="M8 11C8 2 40 2 40 11" fill="none" stroke="url(#rg)" stroke-width="2.4" stroke-linecap="round"/></svg></i><i style="top:18%"><svg viewBox="0 0 48 18"><ellipse cx="8" cy="11" rx="2.6" ry="3" fill="#3a2a22" opacity=".55"/><ellipse cx="40" cy="11" rx="2.6" ry="3" fill="#3a2a22" opacity=".55"/><path d="M8 11C8 2 40 2 40 11" fill="none" stroke="url(#rg)" stroke-width="2.4" stroke-linecap="round"/></svg></i><i style="top:42%"><svg viewBox="0 0 48 18"><ellipse cx="8" cy="11" rx="2.6" ry="3" fill="#3a2a22" opacity=".55"/><ellipse cx="40" cy="11" rx="2.6" ry="3" fill="#3a2a22" opacity=".55"/><path d="M8 11C8 2 40 2 40 11" fill="none" stroke="url(#rg)" stroke-width="2.4" stroke-linecap="round"/></svg></i><i style="top:48%"><svg viewBox="0 0 48 18"><ellipse cx="8" cy="11" rx="2.6" ry="3" fill="#3a2a22" opacity=".55"/><ellipse cx="40" cy="11" rx="2.6" ry="3" fill="#3a2a22" opacity=".55"/><path d="M8 11C8 2 40 2 40 11" fill="none" stroke="url(#rg)" stroke-width="2.4" stroke-linecap="round"/></svg></i><i style="top:54%"><svg viewBox="0 0 48 18"><ellipse cx="8" cy="11" rx="2.6" ry="3" fill="#3a2a22" opacity=".55"/><ellipse cx="40" cy="11" rx="2.6" ry="3" fill="#3a2a22" opacity=".55"/><path d="M8 11C8 2 40 2 40 11" fill="none" stroke="url(#rg)" stroke-width="2.4" stroke-linecap="round"/></svg></i><i style="top:80%"><svg viewBox="0 0 48 18"><ellipse cx="8" cy="11" rx="2.6" ry="3" fill="#3a2a22" opacity=".55"/><ellipse cx="40" cy="11" rx="2.6" ry="3" fill="#3a2a22" opacity=".55"/><path d="M8 11C8 2 40 2 40 11" fill="none" stroke="url(#rg)" stroke-width="2.4" stroke-linecap="round"/></svg></i><i style="top:86%"><svg viewBox="0 0 48 18"><ellipse cx="8" cy="11" rx="2.6" ry="3" fill="#3a2a22" opacity=".55"/><ellipse cx="40" cy="11" rx="2.6" ry="3" fill="#3a2a22" opacity=".55"/><path d="M8 11C8 2 40 2 40 11" fill="none" stroke="url(#rg)" stroke-width="2.4" stroke-linecap="round"/></svg></i></div>
   <div class="jr">
    <div class="jtop lab"><span></span><span>stodolamazanowka.pl</span></div>
@@ -342,7 +346,7 @@ footer a{text-decoration:none}
     <p class="jlead">Najpierw był dziadek Stasiek.</p>
     <p>I stodoła, w której przez lata było siano, a potem już nic. Drewno pociemniało, trawa podeszła pod same wrota. Przez szpary w deskach wchodziło światło i kładło się na klepisku wąskimi pasami. Nie zaglądał tu nikt poza wiatrem.</p><p>Potem było ich dwoje. Szukali miejsca na własny ślub i nigdzie nie poczuli, że to jest to. Wrócili do Mazanówki pod wieczór i otworzyli wrota. W środku był kurz, zapach starego drewna i cisza, której nie ma w mieście. Stali chwilę i zobaczyli to, czego jeszcze nie było widać: długie stoły na klepisku, żarówki pod belkami, muzykę, która wychodzi przez otwarte wrota i rozchodzi się po polach aż do lasu.</p><p>Tamtymi dwojgiem byliśmy my. Nasza historia zaczęła się tutaj. Od tamtej pory narodziło się tu wiele miłosnych historii i wiele szczęśliwych chwil. Mamy nadzieję, że Wy zaczniecie tu pisać swoją.</p>
    </div>
-   <ul class="jlist"><li><span>I</span>Od dziadka Staśka</li><li><span>II</span>Ślub · 20.07.2019</li><li><a href="#kontakt"><span>III</span>Wasza historia</a></li></ul>
+
   </div>
  </div>
 </section>
